@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:47:52.934Z",
+  "generatedAt": "2026-11-30T12:32:59.327Z",
   "source": "github-actions-static-refresh",
   "feedStatus": [
     {
@@ -32,34 +32,42 @@
   "entries": [
     {
       "source": "BBC World",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 29 Nov 2026 14:47:03 GMT",
-      "snippet": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "title": "Kim Jong Un to visit China, says state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 09:53:36 GMT",
+      "snippet": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 23:14:55 GMT",
-      "snippet": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 10:07:27 GMT",
+      "snippet": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 29 Nov 2026 02:17:31 GMT",
-      "snippet": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 10:37:42 GMT",
+      "snippet": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 29 Nov 2026 14:09:46 GMT",
-      "snippet": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 06:29:34 GMT",
+      "snippet": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 23:53:23 GMT",
+      "snippet": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
       "tier": 1
     },
     {
@@ -72,10 +80,42 @@
     },
     {
       "source": "BBC World",
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 08:07:46 GMT",
+      "snippet": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+      "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 09:52:09 GMT",
+      "snippet": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
       "title": "Harry Styles fan injured after falling from balcony at concert",
       "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Sun, 29 Nov 2026 21:00:57 GMT",
       "snippet": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 14:47:03 GMT",
+      "snippet": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 03:06:39 GMT",
+      "snippet": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
       "tier": 1
     },
     {
@@ -88,98 +128,34 @@
     },
     {
       "source": "BBC World",
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 29 Nov 2026 10:50:34 GMT",
-      "snippet": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 09:12:54 GMT",
+      "snippet": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 29 Nov 2026 02:00:28 GMT",
-      "snippet": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 06:03:19 GMT",
+      "snippet": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 29 Nov 2026 05:44:25 GMT",
-      "snippet": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 02:00:50 GMT",
+      "snippet": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 16:53:20 GMT",
-      "snippet": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 19:54:16 GMT",
-      "snippet": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 29 Nov 2026 02:28:05 GMT",
-      "snippet": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 18:01:05 GMT",
-      "snippet": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 10:34:58 GMT",
-      "snippet": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 20:57:51 GMT",
-      "snippet": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 11:35:34 GMT",
-      "snippet": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 14:10:01 GMT",
-      "snippet": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 28 Nov 2026 07:31:14 GMT",
-      "snippet": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 00:15:37 GMT",
+      "snippet": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
       "tier": 1
     },
     {
@@ -191,83 +167,107 @@
       "tier": 1
     },
     {
-      "source": "NPR News",
-      "title": "Voters in Spain cast ballots in hotly contested elections",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
-      "publishedAt": "Sun, 29 Nov 2026 17:23:49 -0500",
-      "snippet": "A far-right party is poised to play a key role in deciding who controls Spain&apos;s government following what many see as the most contentious election in recent memory.",
+      "source": "BBC World",
+      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+      "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 05:19:34 GMT",
+      "snippet": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 30 Nov 2026 10:17:10 GMT",
+      "snippet": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 29 Nov 2026 23:19:35 GMT",
+      "snippet": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
       "tier": 1
     },
     {
       "source": "NPR News",
-      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
-      "publishedAt": "Sun, 29 Nov 2026 13:18:29 -0500",
-      "snippet": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
+      "title": "Congress&apos; major permitting reform bill is bipartisan. Why is it so divisive?",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+      "publishedAt": "Mon, 30 Nov 2026 07:29:59 -0500",
+      "snippet": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
       "tier": 1
     },
     {
       "source": "NPR News",
-      "title": "College Board says hackers likely used AI to access student accounts",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-      "publishedAt": "Sun, 29 Nov 2026 11:32:50 -0500",
-      "snippet": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
+      "title": "Spain&apos;s conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+      "publishedAt": "Mon, 30 Nov 2026 07:20:11 -0500",
+      "snippet": "Spain&apos;s current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
       "tier": 1
     },
     {
       "source": "NPR News",
-      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
-      "publishedAt": "Sun, 29 Nov 2026 08:31:15 -0500",
-      "snippet": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR&apos;s Emily Feng visits Fia Thomas&apos;s thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+      "title": "Democrats won big in Texas. Could they loosen the state&apos;s strict bans on abortion?",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+      "publishedAt": "Mon, 30 Nov 2026 05:00:00 -0500",
+      "snippet": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things",
       "tier": 1
     },
     {
       "source": "NPR News",
-      "title": "Gov. Gavin Newsom took on homelessness. As he exits, California&apos;s crisis remains",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
-      "publishedAt": "Sun, 29 Nov 2026 07:00:00 -0500",
-      "snippet": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
+      "title": "A simple sleep hack could improve your health",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
+      "publishedAt": "Mon, 30 Nov 2026 05:00:00 -0500",
+      "snippet": "A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.",
       "tier": 1
     },
     {
       "source": "NPR News",
-      "title": "Israel&apos;s Netanyahu and Eisenkot met to discuss forming &apos;national unity government&apos;",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-      "publishedAt": "Sun, 29 Nov 2026 06:46:08 -0500",
-      "snippet": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+      "title": "Can Duterte&apos;s &apos;drug war&apos; trial restore faith in international justice?",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+      "publishedAt": "Mon, 30 Nov 2026 05:00:00 -0500",
+      "snippet": "Former Philippine President Rodrigo Duterte&apos;s trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
       "tier": 1
     },
     {
       "source": "NPR News",
-      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-      "publishedAt": "Sun, 29 Nov 2026 06:29:44 -0500",
-      "snippet": "Pakistan&apos;s military announced Sunday that it will send troops to help strengthen Saudi Arabia&apos;s defenses amid relentless attacks by Yemen&apos;s Iran-backed Houthi rebels.",
+      "title": "Who will clean up when AI data centers become obsolete?",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+      "publishedAt": "Mon, 30 Nov 2026 05:00:00 -0500",
+      "snippet": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
       "tier": 1
     },
     {
       "source": "NPR News",
-      "title": "5 ways states could expand voting access after Democrats&apos; election gains",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-      "publishedAt": "Sun, 29 Nov 2026 05:00:00 -0500",
-      "snippet": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
+      "title": "Morning news brief",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
+      "publishedAt": "Mon, 30 Nov 2026 04:39:27 -0500",
+      "snippet": "Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain&apos;s conservative party wins election, holiday spending expected to break records.",
       "tier": 1
     },
     {
       "source": "NPR News",
-      "title": "Spaniards vote in contentious election that could see far-right gains",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-      "publishedAt": "Sun, 29 Nov 2026 04:38:16 -0500",
-      "snippet": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+      "title": "Schoool buses, hazmats wouldn&apos;t have to stop at many rail crossings under DOT plan",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6051020/schoool-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+      "publishedAt": "Mon, 30 Nov 2026 04:37:22 -0500",
+      "snippet": "The U.S. Department of Transportation is considering removing a requirement that school buses, other passenger buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide. That includes trucks carrying chlorine, poison gas and flammable mat",
       "tier": 1
     },
     {
       "source": "NPR News",
-      "title": "Beach Boys co-founder Mike Love dies",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
-      "publishedAt": "Sun, 29 Nov 2026 01:29:30 -0500",
-      "snippet": "Love sang lead vocals on songs like \"Surfin&apos; U.S.A.\" and \"California Girls\" for the Beach Boys. He was 85.",
+      "title": "China&apos;s Xi Jinping to host North Korea&apos;s Kim Jong Un in state visit",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+      "publishedAt": "Mon, 30 Nov 2026 03:40:34 -0500",
+      "snippet": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+      "tier": 1
+    },
+    {
+      "source": "NPR News",
+      "title": "Aftershocks expected to continue following California&apos;s earthquakes, authorities say",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+      "publishedAt": "Mon, 30 Nov 2026 01:11:20 -0500",
+      "snippet": "Authorities warned that Southern California residents should expect ongoing but diminished aftershocks from the region&apos;s largest earthquake in more than a decade.",
       "tier": 1
     },
     {
@@ -440,6 +440,62 @@
     },
     {
       "source": "DW Top Stories",
+      "title": "Kim Jong Un to make first state visit to China&apos;s Xi Jinping in bid to strengthen ties",
+      "link": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "It is the second time North Korea&apos;s Kim Jong Un will have visited China in recent months, but this would mark his first ever state visit.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "World leaders congratulate Spanish conservatives on victory",
+      "link": "https://www.dw.com/en/world-leaders-congratulate-spanish-conservatives-on-victory/live-80088854?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Italian PM Meloni and French far-right leader Le Pen celebrated the right-wing win in the Spanish snap election, with German Chancellor Friedrich Merz looking forward to \"future cooperation.\" DW has the latest.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
+      "link": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Victims&apos; families sought justice over a crackdown that killed thousands in the Philippines. While prosecutors accuse Rodrigo Duterte of crimes against humanity, his lawyers dispute the case and his fitness for trial.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Germany news: Merz to meet Pope Leo XIV, Meloni in Rome",
+      "link": "https://www.dw.com/en/germany-news-merz-to-meet-pope-leo-xiv-meloni-in-rome/live-80094577?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Chancellor Merz is in Rome for meetings with the head of the Catholic Church as well as counterpart Giorgia Meloni. Later, Germany&apos;s high court will rule on Coronavirus vaccine damage claims. Follow DW for the latest.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Lenacapavir: HIV&apos;s &apos;game changer&apos; — but a cure remains elusive",
+      "link": "https://www.dw.com/en/lenacapavir-hiv-s-game-changer-but-a-cure-remains-elusive/a-79745569?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Two injections a year can now protect people from HIV. But the same drug can&apos;t reach the virus once it&apos;s hiding in the body. Here&apos;s what lenacapavir can and can&apos;t do.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "India news: Parliament to debate introducing a quota for female members",
+      "link": "https://www.dw.com/en/india-news-parliament-to-debate-introducing-a-quota-for-female-members/live-80094419?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "The opposition has accused the Modi government of using a proposed women&apos;s quota as a pretext to redraw the electoral map of India.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Pakistani astronaut returns from China&apos;s space station",
+      "link": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "A Pakistani national who went to China&apos;s space station for a brief stay returned to Earth on Monday. Muhammad Zeeshan Ali became the first foreign astronaut to visit China&apos;s Tiangong space station.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
       "title": "Musk&apos;s SpaceX denies report Iran used Starlink against US forces",
       "link": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
@@ -532,62 +588,6 @@
       "link": "https://www.dw.com/en/how-permanent-crisis-fuels-an-appetite-for-radical-change/a-80076740?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
       "snippet": "The crises themselves might not threaten democracy, but feelings of powerlessness and longing for easy solutions certainly do. But new research has identified ways out of this so-callled \"Krisenmodus\" or crisis mode.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Bondi beach attack hero receives Australia&apos;s civilian bravery award",
-      "link": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Ahmed Al-Amed has received the Cross of Valor for saving lives during the Bondi Beach attack in December 2025. He is just the sixth recipient of the honor.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
-      "link": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Francesca Albanese, a United Nations expert for the Palestinian territories, was denied entry to Costa Rica after immigration authorities said she was the subject of an \"alert\" over links to terrorist acts.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
-      "link": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "As Russian strikes continue, the Ukrainian authorities have announced restrictions on media outlets reporting on damage to critical infrastructure.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
-      "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Gadi Eisenkot, an Israeli prime minister hopeful, invited Benjamin Netanyahu to coalition talks after Netanyahu offered him a deal for a rotating premiership.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "UK pensions department confirms cyberattack",
-      "link": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "The UK has confirmed a cyberattack on its welfare and pension systems, forcing several online services offline. Payments continue as normal, with no evidence so far that personal data was compromised.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Afghanistan: Several killed in blast near middle school",
-      "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "An explosion near a school in eastern Afghanistan has killed at least 10 students and injured 110 people. Officials say explosives at a nearby mining depot ignited due to negligence. An investigation is ongoing.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
-      "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block.",
       "tier": 2
     }
   ]
