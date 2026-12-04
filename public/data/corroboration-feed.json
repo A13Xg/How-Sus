@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:42:11.299Z",
+  "generatedAt": "2026-12-04T01:14:30.757Z",
   "source": "github-actions-static-refresh",
   "feedStatus": [
     {
@@ -32,10 +32,74 @@
   "entries": [
     {
       "source": "BBC World",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 23:02:31 GMT",
+      "snippet": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 22:01:10 GMT",
+      "snippet": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 22:21:29 GMT",
+      "snippet": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 19:10:57 GMT",
+      "snippet": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 18:50:25 GMT",
+      "snippet": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 18:53:03 GMT",
+      "snippet": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 13:51:18 GMT",
+      "snippet": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
       "title": "Tech companies issue urgent call for advanced security over AI threat",
       "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 10:52:23 GMT",
-      "snippet": "Firms such as OpenAI and Anthropic are calling for upgrades to encryption following a warning by the NSA.",
+      "publishedAt": "Thu, 03 Dec 2026 14:55:41 GMT",
+      "snippet": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 16:46:35 GMT",
+      "snippet": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
       "tier": 1
     },
     {
@@ -48,26 +112,10 @@
     },
     {
       "source": "BBC World",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 12:24:39 GMT",
-      "snippet": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 10:18:30 GMT",
-      "snippet": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 07:16:28 GMT",
-      "snippet": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "link": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 14:52:17 GMT",
+      "snippet": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
       "tier": 1
     },
     {
@@ -82,8 +130,16 @@
       "source": "BBC World",
       "title": "Norway ousts Nobel Peace Prize chair in rare move",
       "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 10:37:57 GMT",
+      "publishedAt": "Thu, 03 Dec 2026 15:17:53 GMT",
       "snippet": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+      "link": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 14:20:47 GMT",
+      "snippet": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
       "tier": 1
     },
     {
@@ -96,18 +152,34 @@
     },
     {
       "source": "BBC World",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 23:41:16 GMT",
-      "snippet": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 12:44:57 GMT",
+      "snippet": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
       "tier": 1
     },
     {
       "source": "BBC World",
       "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
       "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 11:58:17 GMT",
+      "publishedAt": "Thu, 03 Dec 2026 13:56:25 GMT",
       "snippet": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+      "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Thu, 03 Dec 2026 23:15:32 GMT",
+      "snippet": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Wed, 02 Dec 2026 23:41:16 GMT",
+      "snippet": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
       "tier": 1
     },
     {
@@ -119,75 +191,59 @@
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
-      "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 08:10:06 GMT",
-      "snippet": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
+      "source": "NPR News",
+      "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+      "publishedAt": "Thu, 03 Dec 2026 16:55:01 -0500",
+      "snippet": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 10:18:44 GMT",
-      "snippet": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+      "source": "NPR News",
+      "title": "What we learned from Nvidia CEO Jensen Huang&apos;s Senate testimony",
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+      "publishedAt": "Thu, 03 Dec 2026 14:17:02 -0500",
+      "snippet": "Huang acknowledged for the first time that Nvidia&apos;s advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 16:57:18 GMT",
-      "snippet": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
+      "source": "NPR News",
+      "title": "Under scrutiny, Smithsonian announces new director of African American museum",
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+      "publishedAt": "Thu, 03 Dec 2026 12:48:17 -0500",
+      "snippet": "The Smithsonian has announced that acting director Shanita Brackett is the National Museum of African American History and Culture&apos;s third director.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 14:53:53 GMT",
-      "snippet": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+      "source": "NPR News",
+      "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
+      "publishedAt": "Thu, 03 Dec 2026 12:34:54 -0500",
+      "snippet": "Bahrain&apos;s fort, known as Qal&apos;at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-      "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Thu, 03 Dec 2026 11:04:20 GMT",
-      "snippet": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+      "source": "NPR News",
+      "title": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
+      "link": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
+      "publishedAt": "Thu, 03 Dec 2026 11:20:55 -0500",
+      "snippet": "Kennedy was the critically revered author of two dozen plays, including Funnyhouse of a Negro. She wrote with a lyrical quality that dove deep into the subconscious underpinnings of race and gender.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 05:04:02 GMT",
-      "snippet": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "source": "NPR News",
+      "title": "There&apos;s a better way to FaceTime with your grandkids",
+      "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
+      "publishedAt": "Thu, 03 Dec 2026 10:28:16 -0500",
+      "snippet": "Video chatting with little kids can be chaotic for everyone involved. Here&apos;s how to make it a more pleasant and meaningful experience.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-      "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 17:17:36 GMT",
-      "snippet": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Two children and police officer killed by man in New Jersey",
-      "link": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 16:11:27 GMT",
-      "snippet": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Wed, 02 Dec 2026 13:50:57 GMT",
-      "snippet": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+      "source": "NPR News",
+      "title": "India&apos;s parliament expansion draws scrutiny over gerrymandering, Modi gains",
+      "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+      "publishedAt": "Thu, 03 Dec 2026 09:26:00 -0500",
+      "snippet": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi&apos;s strongholds, despite government assurances of fairness.",
       "tier": 1
     },
     {
@@ -208,226 +264,170 @@
     },
     {
       "source": "NPR News",
-      "title": "Nvidia&apos;s Huang to tell Senate he &apos;did not see clearly&apos; China&apos;s geopolitical risks",
+      "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
       "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
       "publishedAt": "Thu, 03 Dec 2026 05:00:00 -0500",
-      "snippet": "The CEO will face questions over how his company&apos;s advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-      "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
-      "publishedAt": "Thu, 03 Dec 2026 05:00:00 -0500",
-      "snippet": "People who say they were harmed by President Trump&apos;s immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "&apos;Crazy&apos; November record heat hit levels not expected until the 2030s",
-      "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-      "publishedAt": "Thu, 03 Dec 2026 01:55:46 -0500",
-      "snippet": "Earth&apos;s average temperature for November soared to a level of warmth many climate models didn&apos;t expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
-      "link": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
-      "publishedAt": "Thu, 03 Dec 2026 01:42:51 -0500",
-      "snippet": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country&apos;s severe economic crisis.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-      "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-      "publishedAt": "Wed, 02 Dec 2026 23:32:36 -0500",
-      "snippet": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-      "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-      "publishedAt": "Wed, 02 Dec 2026 18:53:57 -0500",
-      "snippet": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "&apos;No parent should have to fight this hard&apos; says Nolan Wells&apos; mother",
-      "link": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
-      "publishedAt": "Wed, 02 Dec 2026 17:32:14 -0500",
-      "snippet": "Nolan Wells&apos; parents, Elmore Wonsley and Christine Wells-Wonsley, say the initial investigation into the death of their 18-year-old son has left them with more questions than answers",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "The El Niño storms battering California&apos;s coast are a window into its climate future",
-      "link": "https://www.npr.org/2026/12/02/nx-s1-6043186/the-el-nino-storms-battering-californias-coast-are-a-window-into-its-climate-future",
-      "publishedAt": "Wed, 02 Dec 2026 17:04:13 -0500",
-      "snippet": "Climate scientists say the unusually strong El Niño-driven storms battering California offer a glimpse into the future reality on a warming planet. But a 50 mile road trip along some of Southern California&apos;s hardest hit coastal communities shows many residents are deeply wor",
+      "snippet": "The CEO is facing questions over how his company&apos;s advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "ICE 'weakened officer readiness' by sharply cutting training for hiring spree, watchdog finds",
-      "link": "https://www.pbs.org/newshour/politics/ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree-watchdog-finds",
-      "publishedAt": "Wed, 02 Dec 2026 19:54:45 -0500",
-      "snippet": "The Department of Homeland Security moved too quickly to hire and train deportation officers after President Donald Trump returned to the White House last year, jettisoning longtime training safeguards to achieve expansion targets, according to an internal watchdog report release",
+      "title": "Washington judge halts new ban on transgender girls from girls school sports",
+      "link": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
+      "publishedAt": "Thu, 03 Dec 2026 19:27:56 -0500",
+      "snippet": "Initiative 638 passed in November with 56% of the vote, as Washington joined Arizona, Colorado and Nebraska as the first states with voter-approved measures barring transgender girls and women from some school sports competitions.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Xi and Kim agree to deepen cooperation between China and North Korea",
-      "link": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea",
-      "publishedAt": "Wed, 02 Dec 2026 19:22:27 -0500",
-      "snippet": "Relations between China and North Korea have warmed in recent months, following a period in which Kim focused more heavily on strengthening ties with Russia over its war in Ukraine.",
+      "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+      "link": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
+      "publishedAt": "Thu, 03 Dec 2026 18:55:55 -0500",
+      "snippet": "In a combative hearing on Capitol Hill, lawmakers doggedly questioned Nvidia CEO Jensen Huang, accusing him of lying about his knowledge of chip smuggling to China and his affair with an alleged spy. The first public congressional appearance for Huang left Democrats and Republica",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously",
-      "link": "https://www.pbs.org/newshour/show/willful-blindness-lawmakers-accuse-huang-of-not-taking-national-security-seriously",
-      "publishedAt": "Wed, 02 Dec 2026 18:55:43 -0500",
-      "snippet": "A day after lawmakers accused Jensen Huang of \"willful blindness\" to national security concerns during his testimony, congressional investigators continued looking at whether Nvidia exposed the U.S. to Chinese spying. Huang repeatedly denied having knowledge of key aspects of the",
+      "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+      "link": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+      "publishedAt": "Thu, 03 Dec 2026 18:50:33 -0500",
+      "snippet": "One of the senators pressing Nvidia CEO Jensen Huang on Thursday was Indiana Republican Jim Banks. The senator has long advocated tighter restrictions on the sale of advanced American technology to China, and Banks accused Huang of dismissing national security warnings. Sen. Bank",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Southern California assesses damage from powerful storm and floods",
-      "link": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods",
-      "publishedAt": "Wed, 02 Dec 2026 18:50:54 -0500",
-      "snippet": "Authorities in Southern California are assessing the damage from a powerful storm that left widespread destruction in its wake. Heavy rains triggered dangerous flooding and mudslides, prompting dramatic rescues. At least 200 people have been rescued, and crews are still searching",
+      "title": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
+      "link": "https://www.pbs.org/newshour/show/news-wrap-execution-of-fort-hood-shooter-rescheduled-to-saturday",
+      "publishedAt": "Thu, 03 Dec 2026 18:45:49 -0500",
+      "snippet": "In our news wrap Thursday, the Army said the execution of Fort Hood shooter Nidal Hasan has been rescheduled to Saturday after a federal appeals court allowed it to proceed, President Trump signed 63 pardons and commutations, including for people convicted on drug charges and Cle",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "News Wrap: Congress approves bill to force release of more Epstein records",
-      "link": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records",
-      "publishedAt": "Wed, 02 Dec 2026 18:45:17 -0500",
-      "snippet": "In our news wrap Wednesday, the House and Senate have passed a bill to force the release of more Epstein records by giving states and victims the ability to sue the federal government, Transportation Secretary Sean Duffy made his plea for an additional $50 billion to build a new ",
+      "title": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+      "link": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity",
+      "publishedAt": "Thu, 03 Dec 2026 18:40:00 -0500",
+      "snippet": "Major technology firms issued a joint warning urging companies to move toward implementing new encryption standards to protect against powerful AI hacking capabilities. That came hours after the National Security Agency warned that AI's capabilities may be nearing the point where",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
-      "link": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
-      "publishedAt": "Wed, 02 Dec 2026 18:40:16 -0500",
-      "snippet": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style semiautomatic weapons. Over two hours of arguments, the justices appeared divided over the government's authority to restrict access to those firearms. Geoff Bennett discussed the case and argument",
+      "title": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
+      "link": "https://www.pbs.org/newshour/show/yemens-ambassador-to-u-s-discusses-regions-widening-war-and-civilian-crisis",
+      "publishedAt": "Thu, 03 Dec 2026 18:35:17 -0500",
+      "snippet": "A missile fired by Iran-backed Houthi rebels in Yemen damaged an office building in the heart of Riyadh, Saudi Arabia. It's the latest attack in Yemen's civil war, which has flared up again amid the U.S. and Israeli war with Iran. Nick Schifrin looks at how the Houthis have gaine",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Rep. Chip Roy pushes for stock trading ban across all 3 branches",
-      "link": "https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches",
-      "publishedAt": "Wed, 02 Dec 2026 18:35:28 -0500",
-      "snippet": "A Republican bill to ban stock trading by lawmakers hit a roadblock on Tuesday. The measure would ban trading in new stocks, but allow members to keep stocks they own when entering Congress. Those who opposed it say they want a tougher bill and want to extend the ban to the presi",
+      "title": "Texas company melds art and medicine to create custom implants for reconstructive surgery",
+      "link": "https://www.pbs.org/newshour/show/texas-company-melds-art-and-medicine-to-create-custom-implants-for-reconstructive-surgery",
+      "publishedAt": "Thu, 03 Dec 2026 18:30:44 -0500",
+      "snippet": "Art and medicine can often complement each other. In some cases, it can produce a result greater than the sum of their parts. This synergy is on display at a company in Dallas which is mining the best practices of each discipline. Jeffrey Brown reports on this art of saving and i",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "The potential environmental impact of an energy permitting overhaul",
-      "link": "https://www.pbs.org/newshour/show/the-potential-environmental-impact-of-an-energy-permitting-overhaul",
-      "publishedAt": "Wed, 02 Dec 2026 18:30:09 -0500",
-      "snippet": "President Trump will sign the Bipartisan American Affordability and Jobs Act into law on Thursday. It's a sweeping overhaul of the federal permitting process that is set to transform how energy and infrastructure projects are built. After speaking with a supporter on Tuesday, Wil",
+      "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+      "link": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+      "publishedAt": "Thu, 03 Dec 2026 18:28:51 -0500",
+      "snippet": "Senators from both sides of the aisle grilled Nvidia CEO Jensen Huang Thursday about his knowledge of the possible diversion of his company's chips to China, the national security implications and his relationship with President Donald Trump.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Retired Adm. McRaven warns against politicizing America's military",
-      "link": "https://www.pbs.org/newshour/show/retired-adm-mcraven-warns-against-politicizing-americas-military",
-      "publishedAt": "Wed, 02 Dec 2026 18:25:47 -0500",
-      "snippet": "Nine months into the war with Iran, there's a debate over how and when American military force should be deployed. Retired Navy admiral and special operations commander William McRaven is weighing in with his essay \"The Limits of American Power.\" He lays out a history of leaders ",
+      "title": "How bringing back sea stars could help restore the Pacific's kelp forests",
+      "link": "https://www.pbs.org/newshour/show/how-bringing-back-sea-stars-could-help-restore-the-pacifics-kelp-forests",
+      "publishedAt": "Thu, 03 Dec 2026 18:25:56 -0500",
+      "snippet": "Along the Pacific coast, kelp forests have rapidly disappeared. A landmark study is underway off the coast of California in an attempt to restore kelp that is vital for marine life, protecting coastlines and pulling massive amounts of planet-warming carbon out of our atmosphere. ",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "A Brief But Spectacular take on finding resilience in service",
-      "link": "https://www.pbs.org/newshour/show/a-brief-but-spectacular-take-on-finding-resilience-in-service",
-      "publishedAt": "Wed, 02 Dec 2026 18:20:06 -0500",
-      "snippet": "Yessica Jaimes immigrated to the United States from Colombia at age five, speaking little English. Inspired by her father's military service, she went on to serve nearly four years in the U.S. Army. Today, she shares her Brief But Spectacular take on the challenges of transitioni",
+      "title": "3 things to know about ultraprocessed food",
+      "link": "https://www.pbs.org/newshour/health/3-things-to-know-about-ultraprocessed-food",
+      "publishedAt": "Thu, 03 Dec 2026 17:11:49 -0500",
+      "snippet": "Most Americans don't go a day — or often a single meal — without eating ultraprocessed foods.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
-      "link": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
-      "publishedAt": "Wed, 02 Dec 2026 18:03:11 -0500",
-      "snippet": "A federal appeals court Wednesday again cleared the way for former Army Maj. Nidal Hasan to die by firing squad over a deadly 2009 attack at Fort Hood, overturning a judge's order that had blocked the U.S. military's first scheduled execution in decades.",
+      "title": "U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news",
+      "link": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news",
+      "publishedAt": "Thu, 03 Dec 2026 15:55:17 -0500",
+      "snippet": "The U.S. general leading the international force formed to demilitarize the Gaza Strip said on Thursday that roughly 500 troops could deploy within the next 60 days.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Hours after MLB starts lockout, union head vows players will not be bullied into salary cap",
-      "link": "https://www.pbs.org/newshour/nation/hours-after-mlb-starts-lockout-union-head-vows-players-will-not-be-bullied-into-salary-cap",
-      "publishedAt": "Wed, 02 Dec 2026 17:34:53 -0500",
-      "snippet": "Hours after baseball owners started a lockout in support of their salary-cap proposal, major league players and their union head vowed to vigorously resist what they called a blatant effort by owners to \"line their pockets.\"",
+      "title": "WATCH: Trump signs energy and infrastructure permitting reform bill at Interior Department",
+      "link": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department",
+      "publishedAt": "Thu, 03 Dec 2026 15:36:48 -0500",
+      "snippet": "President Donald Trump on Thursday signed a bill to speed up the federal approval process for energy and infrastructure projects and ensure that new artificial intelligence data centers will not increase electricity bills for consumers, lauding bipartisan support for the measure ",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
-      "link": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s",
-      "publishedAt": "Wed, 02 Dec 2026 17:23:27 -0500",
-      "snippet": "Earth's average temperature for November spiked so far above normal that it not only shattered a record — it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday. Scientists called the readings \"horrify",
+      "title": "There are now more than 3,000 billionaires around the world, as their combined wealth hits nearly $20 trillion",
+      "link": "https://www.pbs.org/newshour/economy/there-are-now-more-than-3000-billionaires-around-the-world-as-their-combined-wealth-hits-nearly-20-trillion",
+      "publishedAt": "Thu, 03 Dec 2026 15:27:46 -0500",
+      "snippet": "The findings could feed an ongoing debate about inequality and income disparity at a time when many consumers, farmers, truckers and others have faced mounting costs stemming from high fuel prices.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "WATCH: Rollins and RFK Jr. unveil definition of ultraprocessed food, proposed school lunch rules",
-      "link": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules",
-      "publishedAt": "Wed, 02 Dec 2026 17:12:03 -0500",
-      "snippet": "The two moves are steps toward addressing national rates of obesity and other chronic diseases, Kennedy told reporters at a briefing in the Department of Agriculture's headquarters in downtown Washington.",
+      "title": "Why the digital locks protecting modern life may not hold forever",
+      "link": "https://www.pbs.org/newshour/science/why-the-digital-locks-protecting-modern-life-may-not-hold-forever",
+      "publishedAt": "Thu, 03 Dec 2026 13:24:06 -0500",
+      "snippet": "Tech companies and government agencies are warning that online encryption is more vulnerable than ever to advances in computing and artificial intelligence, potentially threatening the security of online banking, private messages, hospital records, critical infrastructure and mor",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
-      "link": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
-      "publishedAt": "Wed, 02 Dec 2026 17:02:06 -0500",
-      "snippet": "The United States on Wednesday warned against allowing Russia's war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the alliance's territory.",
+      "title": "WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled",
+      "link": "https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled",
+      "publishedAt": "Thu, 03 Dec 2026 13:13:09 -0500",
+      "snippet": "Nvidia CEO Jensen Huang said he believes \"computers are being smuggled with our chips in it.\"",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope",
-      "link": "https://www.pbs.org/newshour/science/billions-of-stars-are-revealed-in-latest-map-of-the-milky-way-by-the-gaia-space-telescope",
-      "publishedAt": "Wed, 02 Dec 2026 16:40:13 -0500",
-      "snippet": "Europe's retired space telescope Gaia is finally getting its due with the long-awaited release of a Milky Way map beyond compare, revealing billions of stars, thousands of potential new worlds and dozens of lightless black holes.",
+      "title": "Vatican finds that many nuns and friars in religious orders have been abused by superiors",
+      "link": "https://www.pbs.org/newshour/world/vatican-finds-that-many-nuns-and-friars-in-religious-orders-have-been-abused-by-superiors",
+      "publishedAt": "Thu, 03 Dec 2026 12:51:07 -0500",
+      "snippet": "In a highly critical in-house report, the Vatican abuse prevention commission identified Catholic religious orders as a perfect storm of potential for abuse, because nuns and priests take vows of obedience to their superiors and are often financially dependent on them.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Lead azide detonation in Iowa shows no toxic plume, says independent research team",
-      "link": "https://www.pbs.org/newshour/nation/lead-azide-detonation-in-iowa-shows-no-toxic-plume-says-independent-research-team",
-      "publishedAt": "Wed, 02 Dec 2026 16:00:44 -0500",
-      "snippet": "The detonation of 5 tons (4.54 metric tons) of dangerous lead azide did not spread a toxic plume of lead dust across southeastern Iowa as many had feared, according to the first set of findings released by a team outside of the federal government.",
+      "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, Gallup poll finds",
+      "link": "https://www.pbs.org/newshour/health/about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-gallup-poll-finds",
+      "publishedAt": "Thu, 03 Dec 2026 12:37:19 -0500",
+      "snippet": "The survey showed that about half of U.S. adults have made financial sacrifices to pay for care in the past year, including cutting back on everyday necessities like gas and groceries, paying bills late, or dipping into savings or retirement funds.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "WATCH LIVE: Nvidia's Jensen Huang expected to testify in Senate hearing after alleged spy affair",
-      "link": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair",
-      "publishedAt": "Wed, 02 Dec 2026 15:43:41 -0500",
-      "snippet": "The world-renowned innovator, who abruptly resigned from Nvidia last month under scrutiny over his affair and the diversion of chips to China, only to be swiftly reinstated after an unusual push from President Donald Trump, faces deepening tumult ahead.",
+      "title": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount",
+      "link": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+      "publishedAt": "Thu, 03 Dec 2026 12:26:50 -0500",
+      "snippet": "The National Security Agency said Wednesday that leading AI companies disclosed \"recent discoveries that impact the security\" of some cryptographic systems in current use.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "How a cryptic message from the Trump administration is keeping these TPS beneficiaries in limbo",
-      "link": "https://www.pbs.org/newshour/politics/how-a-cryptic-message-from-the-trump-administration-is-keeping-these-tps-beneficiaries-in-limbo",
-      "publishedAt": "Wed, 02 Dec 2026 15:34:55 -0500",
-      "snippet": "More than 270,000 immigrants are living in limbo, after the Trump administration failed to extend or terminate their countries' Temporary Protected Status.",
+      "title": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+      "link": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
+      "publishedAt": "Thu, 03 Dec 2026 12:18:02 -0500",
+      "snippet": "Claims have remained at historically low levels so far this year, never topping 230,000 in a single week. They've hovered around 200,000 a week since mid-September.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
-      "link": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say",
-      "publishedAt": "Wed, 02 Dec 2026 12:56:27 -0500",
-      "snippet": "As another winter approaches, Russia has stepped up its attacks on population centers, energy facilities, ports and other transportation infrastructure.",
+      "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves",
+      "link": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves",
+      "publishedAt": "Thu, 03 Dec 2026 12:04:53 -0500",
+      "snippet": "The National Security Agency said on Wednesday that AI companies told it about recent discoveries that could mean \"a significant threat to cryptographic systems protecting sensitive information\" when combined with advances in quantum computing.",
       "tier": 1
     },
     {
@@ -436,6 +436,102 @@
       "link": "https://www.dw.com/english/?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
       "snippet": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "AI to create and destroy millions of jobs by 2032, says WEF",
+      "link": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "The World Economic Forum says employers expect 217 million jobs to be created and 128 million displaced by 2032, with AI driving much of the change and increasing demand for new skills.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Gaza&apos;s embattled population struck by rains, winds",
+      "link": "https://www.dw.com/en/gaza-s-embattled-population-struck-by-rains-winds/a-80134616?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "The enclave&apos;s 2 million people saw many of their makeshift tents damaged and flooded as a result of winter rains. Gaza&apos;s rebuilding is yet to be agreed, with Israel&apos;s military still presesnt in most of the territory.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "African leaders push to end reliance on outside money",
+      "link": "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Ghanaian President John Mahama signed a number of memoranda of understanding to move toward a financially healthier Africa that&apos;s less reliant on foreign capital.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "What is behind Iran chemical weapons warning?",
+      "link": "https://www.dw.com/en/what-is-behind-iran-chemical-weapons-warning/a-80130691?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "As Netanyahu ally Israel Katz warns of a new chemical weapons threat from Iran, experts tell DW the allegations deserve scrutiny but do not yet prove an imminent danger.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Nvidia&apos;s Jensen Huang tells Senate of &apos;leakages&apos; in chip supply chain",
+      "link": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\"",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "What did North Korea&apos;s Kim get out of China state visit with Xi?",
+      "link": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "A rare state-level visit for a North Korean leader to Beijing this week came as Pyongyang is balancing its ties between China and Russia, while building up valuable diplomatic capital.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "EU says Meta failed to spot scam AI ads on Facebook and Instagram",
+      "link": "https://www.dw.com/en/eu-says-meta-failed-to-spot-scam-ai-ads-on-facebook-and-instagram/a-80129793?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "The European Commission said Meta didn&apos;t do enough to spot scam advertisements, including AI-generated content, on its platforms. The Commission threatened to fine the company over the \"deceptive advertisements.\"",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "How Monet invites us to slow down and enjoy the moment",
+      "link": "https://www.dw.com/en/how-monet-invites-us-to-slow-down-and-enjoy-the-moment/a-80051011?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "A century after the death of the \"Father of Impressionism,\" Monet&apos;s work still has plenty to teach us. He, too, lived in changing times.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Ukraine: Pistorius warns Putin over &apos;provocative&apos; strike near embassy",
+      "link": "https://www.dw.com/en/ukraine-pistorius-warns-putin-over-provocative-strike-near-embassy/live-80126045?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Germany has summoned Russia&apos;s ambassador after the German embassy in Kyiv was damaged in a Russian drone strike. At least four people were killed after fresh Russian attacks hit a Kyiv shipping mall. DW has more.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Bitcoin, crypto shares tumble after AI giants&apos; encryption warning",
+      "link": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Investors rushed to offload cryptocurrency holdings as trading ramped up on Thursday. This followed warnings from US security agencies and tech giants about the encryption standards that underpin cryptocurrencies.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82",
+      "link": "https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "A leading interpreter of the German-Jewish experience, Zimmermann was also a vocal critic of Israel&apos;s government.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Record-breaking El Nino to last through March 2027",
+      "link": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "This year&apos;s El Nino, on track to be the strongest since 1950, takes place in a world where higher temperatures and drought conditions have reshaped people&apos;s lives, economy and the planet.",
       "tier": 2
     },
     {
@@ -467,7 +563,7 @@
       "title": "Germany news: Merkel issues warning about likely AfD state premier",
       "link": "https://www.dw.com/en/germany-news-merkel-issues-warning-about-likely-afd-state-premier/live-80126284?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
-      "snippet": "The ex-chancellor called on members of her CDU not to support the far right in Saxony-Anhalt. Meanwhile, Berlin has summoned the Russian ambassador after the German embassy in Kyiv was strike by a drone. DW has more.",
+      "snippet": "The ex-chancellor called on members of her CDU not to support the far right in Saxony-Anhalt. Meanwhile, Berlin has summoned the Russian ambassador after the German embassy in Kyiv was strike by a drone.",
       "tier": 2
     },
     {
@@ -488,106 +584,10 @@
     },
     {
       "source": "DW Top Stories",
-      "title": "Ukraine: Germany summons Russian ambassador over Kyiv embassy damage",
-      "link": "https://www.dw.com/en/ukraine-germany-summons-russian-ambassador-over-kyiv-embassy-damage/live-80126045?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "A Russian drone crashed near the German Embassy in Kyiv on Wednesday, damaging the building. German Chancellor Friedrich Merz has vowed to continue support for Ukraine. DW has the latest.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
       "title": "Women&apos;s Bundesliga struggles ahead of World Cup",
       "link": "https://www.dw.com/en/women-s-bundesliga-struggles-ahead-of-world-cup/a-80114234?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
       "snippet": "Six months before the tournament in Brazil, the German women&apos;s football authority faces a stark reality: just €4.5 million from media rights, dwindling free-to-air coverage, and players leaving for England and France.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "India: Rajya Sabha approves delimitation bill after fiery debate",
-      "link": "https://www.dw.com/en/india-rajya-sabha-approves-delimitation-bill-after-fiery-debate/live-80125171?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "The delimitation bill has passed in the Rajya Sabha, garnering 177 votes in its favor. The legislation to expand India’s parliament now has a nod from both its houses. DW has more.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "How much influence does China have over Southeast Asia&apos;s billionaires?",
-      "link": "https://www.dw.com/en/how-much-influence-does-china-have-over-southeast-asia-s-billionaires/a-80118019?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Many of the wealthiest business families in Southeast Asia trace their ancestry to China, raising questions about Beijing&apos;s leverage on their longstanding commercial networks in the region.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "US court clears way for Nidal Hasan&apos;s execution by firing squad",
-      "link": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "A federal appeals court overturned a ruling that had paused the execution of the former Army major convicted of killing 13 people at Fort Hood in 2009. Hasan has appealed the US Supreme Court for a temporary stay.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Nepal declares 3,915 people dead more than three months after a flash flood devastated its Himalayan border region",
-      "link": "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Nepal has declared 3,915 people dead more than three months after they went missing in a flash flood in the Himalayas. A change in the law means families can now obtain death certificates after a 45-day wait.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
-      "link": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "November broke temperature records, with scientists warning that the world is approaching dangerous levels of global warming much sooner than expected.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Trump administration proposes new school meal rules and a research definition of ultraprocessed foods",
-      "link": "https://www.dw.com/en/trump-administration-proposes-new-school-meal-rules-and-a-research-definition-of-ultraprocessed-foods/a-80124561?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Deep frying and artificial sweeteners would be off the menu in US school cafeterias under proposed federal rules. A separate proposal would define ultraprocessed foods for researchers using ingredient lists.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Former Israeli Prime Minister Naftali Bennett rejects a government reliant on an Arab-led bloc, complicating Gadi Eisenkot&apos;s bid to oust Netanyahu",
-      "link": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Naftali Bennett has rejected a minority government that would rely on an Arab-led bloc for support. The move narrows former military chief Gadi Eisenkot&apos;s path to replacing incumbent Benjamin Netanyahu.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Syria general, Assad adviser extradited to France on war crime charges",
-      "link": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Bassam Hassan, a senior Syrian military officer and adviser to former President Bashar Assad, is in custody in France, weeks after his arrest in Lebanon. He&apos;s charged with complicity in a 2013 sarin gas attack.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "US Congress seeks further &apos;Epstein files&apos; release",
-      "link": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "The latest push that could lead to the release of further Epstein files sailed through Congress with almost no resistance from either party. That puts it on the desk of President Donald Trump, who features in the files.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "AfD&apos;s far-right European party could lose public funding",
-      "link": "https://www.dw.com/en/afd-s-far-right-european-party-could-lose-public-funding/a-80121187?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Dutch and Polish members of the far-right Europe of Sovereign Nations party have violated EU values, an EU expert group found. The party, which also includes Germany&apos;s AfD, now stands to lose millions in EU funding.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "NATO: &apos;No consensus&apos; on shooting down Russian missiles over Ukraine",
-      "link": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "NATO foreign ministers gathered in Brussels to discuss how to confront Moscow as the war in Ukraine drags on and the US challenges the alliance from within.",
       "tier": 2
     }
   ]
