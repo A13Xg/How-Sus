@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:45:47.382Z",
+  "generatedAt": "2026-12-06T12:30:17.766Z",
   "source": "github-actions-static-refresh",
   "feedStatus": [
     {
@@ -32,6 +32,22 @@
   "entries": [
     {
       "source": "BBC World",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 10:51:18 GMT",
+      "snippet": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 12:17:02 GMT",
+      "snippet": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
       "title": "US military executes Fort Hood attacker by firing squad",
       "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Sat, 05 Dec 2026 21:48:29 GMT",
@@ -40,9 +56,41 @@
     },
     {
       "source": "BBC World",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 03:04:45 GMT",
+      "snippet": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sat, 05 Dec 2026 20:46:13 GMT",
+      "snippet": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 08:58:29 GMT",
+      "snippet": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 12:09:52 GMT",
+      "snippet": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 23:09:51 GMT",
+      "publishedAt": "Sun, 06 Dec 2026 03:21:21 GMT",
       "snippet": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "tier": 1
     },
@@ -56,14 +104,6 @@
     },
     {
       "source": "BBC World",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 20:46:13 GMT",
-      "snippet": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Sat, 05 Dec 2026 19:04:15 GMT",
@@ -72,7 +112,7 @@
     },
     {
       "source": "BBC World",
-      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
       "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Sat, 05 Dec 2026 18:55:01 GMT",
       "snippet": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
@@ -120,10 +160,10 @@
     },
     {
       "source": "BBC World",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 03:44:06 GMT",
-      "snippet": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 02:39:16 GMT",
+      "snippet": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
       "tier": 1
     },
     {
@@ -151,43 +191,51 @@
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "Why are Cubans scavenging for goods on a beach?",
-      "link": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 23:00:13 GMT",
-      "snippet": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+      "source": "NPR News",
+      "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+      "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+      "publishedAt": "Sun, 06 Dec 2026 07:25:35 -0500",
+      "snippet": "Schumer told The New York Times it was \"time to pass the torch\" to the next generation.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 00:11:33 GMT",
-      "snippet": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "source": "NPR News",
+      "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+      "publishedAt": "Sun, 06 Dec 2026 07:00:00 -0500",
+      "snippet": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It&apos;s a long way from being used in humans, but there&apos;s value in looking for antivirals in nature.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 08:54:40 GMT",
-      "snippet": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
+      "source": "NPR News",
+      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+      "publishedAt": "Sun, 06 Dec 2026 05:00:00 -0500",
+      "snippet": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Fri, 04 Dec 2026 19:02:19 GMT",
-      "snippet": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "source": "NPR News",
+      "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+      "publishedAt": "Sun, 06 Dec 2026 05:00:00 -0500",
+      "snippet": "It&apos;s called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not trilled.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-      "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sat, 05 Dec 2026 06:02:51 GMT",
-      "snippet": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "source": "NPR News",
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+      "publishedAt": "Sun, 06 Dec 2026 04:20:25 -0500",
+      "snippet": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+      "tier": 1
+    },
+    {
+      "source": "NPR News",
+      "title": "Canada&apos;s Barrick suspends Pakistan mining operations after militants kill 8",
+      "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+      "publishedAt": "Sun, 06 Dec 2026 03:53:14 -0500",
+      "snippet": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
       "tier": 1
     },
     {
@@ -220,54 +268,6 @@
       "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
       "publishedAt": "Sat, 05 Dec 2026 14:27:13 -0500",
       "snippet": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-      "publishedAt": "Sat, 05 Dec 2026 13:25:34 -0500",
-      "snippet": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Communities in Atlanta are still recovering from the storm that hit Florida&apos;s coast",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-      "publishedAt": "Sat, 05 Dec 2026 09:22:41 -0500",
-      "snippet": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
-      "publishedAt": "Sat, 05 Dec 2026 07:39:58 -0500",
-      "snippet": "NPR&apos;s Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
-      "publishedAt": "Sat, 05 Dec 2026 07:00:00 -0500",
-      "snippet": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-      "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-      "publishedAt": "Sat, 05 Dec 2026 05:43:08 -0500",
-      "snippet": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "What an expert in good neighboring wishes you&apos;d do for the folks next door",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
-      "publishedAt": "Sat, 05 Dec 2026 05:02:00 -0500",
-      "snippet": "David Burton started a program to help people become better neighbors. His hot take? We don&apos;t need more \"good\" neighbors. We need engaged ones.",
       "tier": 1
     },
     {
@@ -440,10 +440,58 @@
     },
     {
       "source": "DW Top Stories",
+      "title": "Search resumes for missing MH370 plane, families say",
+      "link": "https://www.dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "An undersea search effort to locate missing flight MH370 is set to resume on Sunday. The passenger jet disappeared from radar screens 12 years ago.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Less sex, fewer children: How technology is changing our sexuality",
+      "link": "https://www.dw.com/en/less-sex-fewer-children-how-technology-is-changing-our-sexuality/a-80123709?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "People around the world are having less sex and fewer children. Researchers believe that such factors as smartphones, pornography and sex dolls may be partly to blame.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Germany is desperately seeking its fighter jet of the future",
+      "link": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Germany&apos;s military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Barrow seeking third term in Gambia&apos;s presidential election",
+      "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country&apos;s unstable electricity supply.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Human remains found after shark attack on surfer in Australia",
+      "link": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "A surfboard was also found by the search and rescue operation launched after the reported shark attack.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Iran says 5 tankers &apos;struck by explosions&apos; in Strait of Hormuz",
+      "link": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Tehran has kept the strategic strait largely closed for around ten months since the US and Israel launched their war. While some tankers have gotten through, the number is massively reduced from before the war.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
       "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
       "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
-      "snippet": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
+      "snippet": "Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
       "tier": 2
     },
     {
@@ -496,14 +544,6 @@
     },
     {
       "source": "DW Top Stories",
-      "title": "Barrow seeking third term in Gambia&apos;s presidential election",
-      "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country&apos;s unstable electricity supply.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
       "title": "The far-right AfD has a pathway to power in Saxony-Anhalt",
       "link": "https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
@@ -512,10 +552,10 @@
     },
     {
       "source": "DW Top Stories",
-      "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war",
-      "link": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-top-1022-rdf",
+      "title": "Germany news: Steinmeier calls for Middle East dialogue on final trip",
+      "link": "https://www.dw.com/en/germany-news-steinmeier-calls-for-middle-east-dialogue-on-final-trip/live-80147897?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
-      "snippet": "Ahead of an Asia trip, Foreign Minister Wadephul has called on Pakistan and China to help end Russia&apos;s war on Ukraine. Canadian Premier Mark Carney is the winner of the 2027 Charlemagne Prize. Follow DW.",
+      "snippet": "German President Frank-Walter Steinmeier has called for regional dialogue in a speech at the Doha Forum. German car manufacturers are seeing a decline as international competitors flourish, an analysis shows. Follow DW.",
       "tier": 2
     },
     {
@@ -528,10 +568,10 @@
     },
     {
       "source": "DW Top Stories",
-      "title": "Bland times for India&apos;s SpiceJet: Airline halts flights over cash woes",
-      "link": "https://www.dw.com/en/bland-times-for-india-s-spicejet-airline-halts-flights-over-cash-woes/live-80147575?maca=en-rss-en-top-1022-rdf",
+      "title": "India news: Dozens dead in Odisha after consuming illicit alcohol",
+      "link": "https://www.dw.com/en/india-news-dozens-dead-in-odisha-after-consuming-illicit-alcohol/live-80147575?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
-      "snippet": "India&apos;s SpiceJet airline is experiencing financial turbulence. Parliament will begin its winter session December 21. Political heat is likely to soar following the approval of a bill to expand the legislature. Follow DW.",
+      "snippet": "At least 34 people have died and 96 others are undergoing treatment after allegedly consuming spurious liquor in Odisha. DW has the latest.",
       "tier": 2
     },
     {
@@ -548,46 +588,6 @@
       "link": "https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
       "snippet": "The man was hospitalized and is undergoing surgery, according to police officials in San Antonio. It is the latest such incident amid the Trump administration&apos;s immigration crackdown.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "US F-16 fighter jet goes down near Strait of Hormuz",
-      "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Russia: What really happened at the nuclear research center blast?",
-      "link": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Meta bans 1.8M accounts tied to West Africa sextortion",
-      "link": "https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Sextortion networks based in Nigeria and Ivory Coast targeted thousands of victims, including teenagers, across the US, Canada and countries in Europe.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Tunisia: At least 23 people dead after migrant boat capsizes",
-      "link": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Local authorities said the people were migrants from countries in sub-Saharan Africa who were attempting to reach Italy. Four children were among the dead.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
-      "link": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world&apos;s most powerful women.",
       "tier": 2
     }
   ]
