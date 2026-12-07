@@ -158,6 +158,13 @@ function analyzeBash(code) {
       severity: 'critical',
     },
     {
+      re: /\/dev\/(?:tcp|udp)\/[\w.-]+\/\d+|\bbash\s+-i\s*>&|\bmkfifo\b[^\n]*\b(?:nc|sh)\b/g,
+      label: 'Reverse shell (/dev/tcp or fifo)',
+      explanation: 'Connects an interactive shell to a remote host.',
+      why: 'bash -i >& /dev/tcp/HOST/PORT and mkfifo+nc are classic reverse-shell one-liners.',
+      severity: 'critical',
+    },
+    {
       re: /\bcrontab\b\s+-[li]|\bsystemctl\s+enable\b/g,
       label: 'Persistence mechanism',
       explanation: 'Installs a cron job or enables a system service.',
