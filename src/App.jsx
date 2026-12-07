@@ -2460,7 +2460,7 @@ async function analyzeImage(file) {
   }
 
   // ─── 2. File Hash Fingerprint (SHA-256 via Web Crypto API) ───────────────
-  let fileHash = null;
+  let fileHash; // assigned in both try and catch
   try {
     const buffer = await file.arrayBuffer();
     const hashBuffer = await crypto.subtle.digest('SHA-256', buffer);
@@ -2473,8 +2473,8 @@ async function analyzeImage(file) {
   }
 
   // ─── 3. MIME Type Sniffing (magic bytes) ────────────────────────────────
-  let detectedMime = null;
-  let mimeMatchesExt = true;
+  let detectedMime; // assigned in both try and catch
+  let mimeMatchesExt;
   try {
     const header = await file.slice(0, 16).arrayBuffer();
     const bytes = new Uint8Array(header);
