@@ -23,7 +23,16 @@ export default defineConfig([
       },
     },
     rules: {
-      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+      // `motion` is only referenced as <motion.div> in JSX, which core
+      // no-unused-vars cannot see.
+      'no-unused-vars': ['error', { varsIgnorePattern: '^(?:[A-Z_]|motion$)' }],
+    },
+  },
+  {
+    // Node-side files: build config, scripts and tests
+    files: ['vite.config.js', 'scripts/**/*.{js,mjs}', 'test/**/*.js'],
+    languageOptions: {
+      globals: globals.node,
     },
   },
 ])

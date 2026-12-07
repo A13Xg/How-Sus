@@ -3087,6 +3087,27 @@ Reply in JSON only with this shape:
   }
 }
 
+/** Input types a share link may restore. */
+const SHAREABLE_INPUT_TYPES = ['url', 'text', 'code'];
+
+/**
+ * readShareLinkInput — decodes a `#share=<base64>` hash into partial inputData.
+ * Returns {} when there is no (valid) share link.
+ */
+function readShareLinkInput() {
+  try {
+    const hash = typeof window !== 'undefined' ? window.location.hash : '';
+    if (!hash.startsWith('#share=')) return {};
+    const data = JSON.parse(decodeURIComponent(atob(hash.slice(7))));
+    if (SHAREABLE_INPUT_TYPES.includes(data?.t) && typeof data.v === 'string' && data.v) {
+      return { type: data.t, value: data.v.slice(0, 5000) };
+    }
+  } catch (err) {
+    logger.warn('Malformed or stale share link — ignoring', { error: err?.message });
+  }
+  return {};
+}
+
 // ─── Root component ───────────────────────────────────────────────────────────
 function App() {
   // ── State ──────────────────────────────────────────────────────────────────
@@ -3095,13 +3116,16 @@ function App() {
     provider: 'auto',
     model: '',
   });
-  const [inputData, setInputData] = useState({
+  // Initial input is seeded from a `#share=` link when present (decoded once,
+  // synchronously, so no setState is needed inside an effect).
+  const [inputData, setInputData] = useState(() => ({
     type: 'url',
     value: '',
     dateFrom: '',
     dateTo: '',
     file: null,
-  });
+    ...readShareLinkInput(),
+  }));
   // 'idle' | 'scanning' | 'complete' | 'error'
   const [scanPhase, setScanPhase] = useState('idle');
   const [scanProgress, setScanProgress] = useState(0);
@@ -3137,19 +3161,9 @@ function App() {
         }
       });
 
-    // Decode share link from URL hash on initial load
-    try {
-      const hash = window.location.hash;
-      if (hash.startsWith('#share=')) {
-        const data = JSON.parse(decodeURIComponent(atob(hash.slice(7))));
-        if (data.t && data.v) {
-          setInputData((prev) => ({ ...prev, type: data.t, value: data.v }));
-        }
-        // Remove hash so the page can be refreshed cleanly
-        history.replaceState(null, '', window.location.pathname + window.location.search);
-      }
-    } catch (err) {
-      logger.warn('Malformed or stale share link — ignoring', { error: err?.message });
+    // Remove a consumed share hash so the page can be refreshed cleanly
+    if (window.location.hash.startsWith('#share=')) {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
     }
 
     return () => {

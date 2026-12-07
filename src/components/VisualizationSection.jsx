@@ -54,7 +54,7 @@ function SubCardSkeleton({ rows = 4 }) {
   return (
     <div className="skeleton-group">
       {Array.from({ length: rows }).map((_, i) => (
-        <Skeleton key={i} height={14} width={`${75 + Math.random() * 20}%`} style={{ marginBottom: 8 }} />
+        <Skeleton key={i} height={14} width={`${75 + ((i * 37) % 20)}%`} style={{ marginBottom: 8 }} />
       ))}
     </div>
   );
