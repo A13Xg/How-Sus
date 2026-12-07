@@ -143,10 +143,15 @@ Add new RSS sources to `scripts/refresh-corroboration-feed.mjs`.
 
 ## Testing
 
-No automated test suite currently. Run lint before submitting PRs:
+Unit tests use Node's built-in test runner (no extra dependencies) and live in `test/`. They cover the pure modules in `src/lib/` (sentiment, readability, dark patterns, formality, code analyzer, domain matching, feed normalisation, HTML escaping).
+
 ```bash
 npm run lint
+npm test
+npm run build
 ```
+
+CI (`.github/workflows/ci.yml`) runs all three on every push and pull request.
 
 Manual testing checklist:
 - [ ] URL analysis (trusted domain, suspicious domain, IP address, HTTP)

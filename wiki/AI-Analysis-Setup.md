@@ -24,7 +24,7 @@ HowSus supports optional AI analysis using OpenAI or Google Gemini. The AI provi
 
 ### Google Gemini
 - Key format: `AIza...`
-- Default model: `gemini-1.5-flash`
+- Default model: `gemini-2.0-flash`
 - [Get an API key](https://aistudio.google.com/app/apikey)
 
 ## Privacy
@@ -39,8 +39,8 @@ HowSus supports optional AI analysis using OpenAI or Google Gemini. The AI provi
 
 You can override the default model in the AI settings modal. Examples:
 - OpenAI: `gpt-4o`, `gpt-4-turbo`, `gpt-3.5-turbo`
-- Google: `gemini-1.0-pro`, `gemini-1.5-pro`
+- Google: `gemini-2.0-flash-lite`, `gemini-2.5-flash-preview-05-20`, `gemini-1.5-pro` (legacy)
 
 ## Cost
 
-AI analysis is billed to your account at the API provider's standard rates. `gpt-4o-mini` and `gemini-1.5-flash` are the most cost-effective options.
+AI analysis is billed to your account at the API provider's standard rates. `gpt-4o-mini` and `gemini-2.0-flash` (or `gemini-2.0-flash-lite`) are the most cost-effective options.
