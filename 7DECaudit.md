@@ -56,6 +56,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Evidence:** Reading the code: `'bbc.com.evil.xyz'.includes('bbc.com') === true`.
 - **Recommended action:** Match exact domains or `.`-bounded suffixes, strip only a leading `www.`, and check TLDs with a leading dot.
 - **Plan:** Auto-fix in PR (pure logic, covered by new unit tests).
+- **Status:** Fixed in 33f494a (new `src/lib/domain.js`, unit-tested in `test/domain.test.js`)
 
 ### SEC-02: HTML report export interpolates unescaped content
 - **Severity:** Medium
@@ -64,6 +65,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Evidence:** ``row([... `${f.label}` ..., `${f.value}`])``, `<p>${results.aiAnalysis.summary}</p>`, `<strong>Input:</strong> ${inputLabel}`.
 - **Recommended action:** HTML-escape every interpolated value. Also delay `URL.revokeObjectURL` until after the download starts (`ResultsPanel.jsx:828`, `App.jsx:3372`).
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed in 60bacc7 (`src/lib/html.js` escapeHtml; delayed revoke also in the CSV export, 33f494a)
 
 ### SEC-03: Privacy claims are inaccurate
 - **Severity:** Medium
@@ -72,6 +74,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Evidence:** `fetch(\`https://api.microlink.io/?url=...\`)` runs unconditionally for URL scans.
 - **Recommended action:** Correct the footer and README wording. Whether to make the Microlink screenshot opt-in is a product decision, so it stays a recommendation.
 - **Plan:** Auto-fix the wording in PR. Opt-in screenshot: Recommend only.
+- **Status:** Partially fixed in cf139e8 (footer) and 3dd4d28 (README Privacy section). Deferred: making Microlink opt-in is a product decision
 
 ### DEP-01: Vulnerable dependencies
 - **Severity:** High (1 critical, 9 high in total)
@@ -80,6 +83,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Evidence:** See the Baseline section.
 - **Recommended action:** Fold in #9–#20, then run `npm audit fix` for the remaining ones (cross-spawn, zod, @babel/core, and dompurify ≥ patched).
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed: PRs #9–#20 folded in, then bec35a5 (`npm audit fix`, dompurify 3.5.1). `npm audit` now reports 0 vulnerabilities
 
 ### DEP-02: Major upgrades available
 - **Severity:** Low
@@ -87,6 +91,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** framer-motion 12→15, eslint/@eslint/js 9→10. Both are majors with API or config changes. The animation changes can only be checked visually.
 - **Recommended action:** Apply in-range minor updates now. Try eslint 10 if peer dependencies allow it, and leave framer-motion 15 for a human to check visually.
 - **Plan:** In-range updates: Auto-fix. Majors: Recommend only, unless they verify cleanly.
+- **Status:** Partially fixed: in-range updates in bec35a5; ESLint 10 in 63d5755. Deferred: framer-motion 15 (major, animations can only be checked visually)
 
 ### BUG-01: Feed entry fields never match, so freshness and source links are dead
 - **Severity:** Medium
@@ -95,6 +100,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Evidence:** `Object.keys(feed.entries[0])` gives `source,title,link,publishedAt,snippet,tier`.
 - **Recommended action:** Normalise feed entries (`url ← link`, `date ← publishedAt`), keep only http(s) links, and sort by parsed timestamp.
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed in 33f494a (`src/lib/feed.js`, unit-tested)
 
 ### BUG-02: URL "Domain age" is a random number that changes the score
 - **Severity:** Medium
@@ -102,6 +108,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** `domainAgeDays = Math.floor(Math.random() * 3000) + 100`. It is shown as "Domain age (est.) ~N years", marked "good" when over 1 year, and feeds the base score (`60 + domainAgeDays/100`). The same URL therefore gets a different score on every scan, and the user sees a fabricated domain age.
 - **Recommended action:** Remove the random value. Show the domain age as "Unknown (WHOIS unavailable)" with info status, keep the WHOIS links, and use a fixed neutral base (70, about the old mean).
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed in 33f494a
 
 ### BUG-03: "New version available" banner shows forever after any commit
 - **Severity:** Medium
@@ -109,42 +116,49 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** The stored SHA is only written when it is absent and never updated on dismiss. After the first visit, every later commit to `main`, including the automated feed refresh every 12 hours, makes the banner appear on every page load permanently. The banner links to `/releases`, but the repo has no releases.
 - **Recommended action:** Check only commits that touch `src/` (`/commits?sha=main&path=src&per_page=1`), store the SHA when the banner is dismissed, and link to the commit history.
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed in cf139e8
 
 ### BUG-04: Scan history labels code scans as "Image"
 - **Severity:** Low
 - **Location:** `src/App.jsx:3321-3326`
 - **Description:** The `inputSummary` fallback for anything other than url or text is `file?.name ?? 'Image'`, so code-snippet scans are recorded as "Image".
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed in 33f494a
 
 ### BUG-05: Pseudo source IDs are rendered as links
 - **Severity:** Low
 - **Location:** `src/components/ResultsPanel.jsx:234-235`
 - **Description:** Only `'text-analysis'` is excluded, so `date-filter`, `image-exif` and `image-hash` become links to `https://image-exif/` and similar.
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed in 60bacc7
 
 ### BUG-06: Curly-quote regexes lost their smart quotes
 - **Severity:** Low
 - **Location:** `src/App.jsx:949`, `src/App.jsx:1487`, `src/App.jsx:1531`, `src/App.jsx:1640`
 - **Description:** `[""]` contains two ASCII `"` characters (verified with `od -c`), even though the comments promise `“”`. As a result, typographic quotes in pasted articles are never detected as citations.
 - **Plan:** Auto-fix in PR (use `[“”"]`).
+- **Status:** Fixed in 33f494a
 
 ### BUG-07: Placeholder / wrong links in UI
 - **Severity:** Low
 - **Location:** `src/components/Footer.jsx:15-16`, `src/components/ResultsPanel.jsx:744`
 - **Description:** The footer has a "Contact" link to `contact@howsus.example.com` (a placeholder) and a "Privacy" link to `#privacy` (no such anchor). The PDF footer names `howsus.github.io`, but the app is at `a13xg.github.io/How-Sus`.
 - **Plan:** Auto-fix in PR (link to GitHub issues and the README privacy section, and fix the domain).
+- **Status:** Fixed in cf139e8 (footer links) and 60bacc7 (PDF footer domain)
 
 ### BUG-08: 64-bit Mach-O magic missing
 - **Severity:** Low
 - **Location:** `src/App.jsx:2063-2084`
 - **Description:** Only the 32-bit Mach-O magics `FEEDFACE` and `CEFAEDFE` are present. The common 64-bit `FEEDFACF` and `CFFAEDFE` signatures go undetected as executables.
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed in 33f494a
 
 ### QUAL-01: Lint fails on main (16 errors)
 - **Severity:** Medium
 - **Location:** `eslint.config.js`, `vite.config.js:6,12`, `src/App.jsx:3146`, `src/components/Header.jsx:43`, `src/components/VisualizationSection.jsx:57`, and 10 components that import `motion`
 - **Description:** Core `no-unused-vars` does not see `<motion.div>` JSX usage. The Vite config uses Node globals under browser globals. There are two setState-in-effect cases (share-link restore and Header modal init) and `Math.random()` during render in the skeleton.
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed in b6110eb (and 63d5755 for the new ESLint 10 rule). `npm run lint` now passes with 0 problems
 
 ### QUAL-02: Monolithic `App.jsx` (3,504 lines)
 - **Severity:** Low
@@ -152,6 +166,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** All analyzers, constants and the root component live in one file, which makes them untestable and hard to review.
 - **Recommended action:** Extract pure helpers into `src/lib/`. This PR extracts the domain, feed and HTML-escaping helpers it fixes (so they can be tested). A full split of the analyzers is left as a recommendation.
 - **Plan:** Partial auto-fix. The rest is Recommend only (large mechanical move with UI-only verification).
+- **Status:** Partially fixed: domain, feed and HTML helpers extracted to `src/lib/`. Deferred: full split of the analyzers
 
 ### QUAL-03: Simulated data presented as findings
 - **Severity:** Medium
@@ -159,6 +174,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** The "similar sources" list, engagement levels, timeline times and many cross-check "sources" are generated from a hash of the domain or from `Math.random()`. In the UI they look like real observations. For a tool about authenticity, this is misleading.
 - **Recommended action:** Label them clearly as simulated or illustrative, or remove them. That is a product decision.
 - **Plan:** Recommend only.
+- **Status:** Deferred: needs a product decision
 
 ### PERF-01: 788 kB main bundle
 - **Severity:** Low
@@ -166,12 +182,14 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** jsPDF (with html2canvas and DOMPurify) is imported eagerly but only used when the user clicks "PDF".
 - **Recommended action:** Lazy-load jsPDF with `import()` inside the click handler.
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed in 60bacc7 (main chunk 788 kB → 551 kB; jsPDF is now a 399 kB on-demand chunk)
 
 ### TEST-01: No automated tests
 - **Severity:** Medium
 - **Location:** repo-wide (`wiki/Developer-Guide.md:146` says "No automated test suite currently")
 - **Recommended action:** Add a zero-dependency `node --test` suite for the pure libraries (sentiment, readability, dark patterns, formality, code analyzer) and the new domain, feed and escape helpers.
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed in a4d2f6b (18 tests). Adding them also found a gap: the classic `bash -i >& /dev/tcp/…` reverse shell was not detected despite the README's claim, so a detection rule was added
 
 ### CI-01: No CI for pull requests or pushes
 - **Severity:** Medium
@@ -179,6 +197,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** Only the deploy and data-refresh workflows exist. Nothing runs lint or build on PRs, and there is no Dependabot config file (security updates arrive, but GitHub Actions are not tracked).
 - **Recommended action:** Add `ci.yml` (lint, test, build on Node 20.19 and 22, with npm cache, read-only permissions and concurrency), `.github/dependabot.yml` (npm and github-actions), and CodeQL (public repo).
 - **Plan:** Auto-fix in PR.
+- **Status:** Fixed in e674f27
 
 ### CI-02: Refreshed feed data is never deployed
 - **Severity:** Medium
@@ -187,6 +206,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Evidence:** `gh run list --workflow deploy.yml` shows the last run on 2026-05-07, while `refresh-data` runs succeed daily.
 - **Recommended action:** Add `workflow_run: { workflows: ["Refresh Corroboration Feed"], types: [completed] }` to `deploy.yml`, or have the refresh job call `gh workflow run deploy.yml` (needs `actions: write`).
 - **Plan:** Recommend only. The audit rules forbid extending deploy workflows.
+- **Status:** Deferred: the audit must not modify the deploy workflow (exact snippet given above)
 
 ### CI-03: Data-refresh commit noise and a dead Reuters feed
 - **Severity:** Low
@@ -194,6 +214,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** More than 470 of the 517 commits on `main` are `chore(data): refresh corroboration feed`. The Reuters feed URL returns HTTP 404 on every run (`feedStatus`), yet the README advertises Reuters as a source.
 - **Recommended action:** Commit the feed to a separate data branch, or build it at deploy time. Replace or remove the Reuters source; which source to use is an editorial choice.
 - **Plan:** Recommend only. The docs are corrected to say Reuters is currently failing.
+- **Status:** Deferred: data-flow and editorial decision. Docs now note the Reuters 404 (3dd4d28)
 
 ### DOC-01: README / wiki inaccuracies
 - **Severity:** Low
@@ -205,6 +226,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
   - There are no test or CI docs.
   - Microlink is not disclosed in the privacy notes.
 - **Plan:** Auto-fix in PR (no screenshots exist yet, so they are added too).
+- **Status:** Fixed in 3dd4d28
 
 ### LIC-01: No LICENSE file
 - **Severity:** Low
@@ -212,18 +234,21 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** The README declares the MIT License, but no `LICENSE` file exists. GitHub reports `license: null`, so the code is legally "all rights reserved".
 - **Recommended action:** The owner adds a `LICENSE` file with their chosen licence and copyright line.
 - **Plan:** Recommend only (a legal decision). The README wording is adjusted and the broken badge removed.
+- **Status:** Deferred: the owner must choose and add a LICENSE. README wording corrected and broken badge removed (3dd4d28)
 
 ### HYG-01: Stray `changes.bundle` in history
 - **Severity:** Info
 - **Location:** git history (added and then removed around commit `11f1dba`)
 - **Description:** A git bundle was committed and later removed. It is not in the tree, and no secrets were found in a history grep (`sk-…`, `AIza…`, `ghp_…`, private keys).
 - **Plan:** Recommend only (no history rewrite).
+- **Status:** Deferred: informational, no action needed
 
 ### A11Y-01: Escape key resets results even while typing
 - **Severity:** Low
 - **Location:** `src/lib/useKeyboardShortcuts.js:15`
 - **Description:** Pressing Escape anywhere, including inside the text area, clears the completed scan. Shift+Enter bypasses InputSection validation.
 - **Plan:** Recommend only (UX decision).
+- **Status:** Deferred: UX decision
 
 ## 5. Action plan
 
@@ -240,3 +265,21 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 11. Add the CI workflow, `dependabot.yml` and CodeQL.
 12. Update the README and wiki, add screenshots and badges.
 13. Verify (clean install, lint, test, build, preview smoke), watch CI, and update this doc with statuses and the outcome.
+
+## 6. Outcome
+
+Audit PR: #21 (`audit/7DEC`). Before is `main` at 8326303; after is the head of `audit/7DEC`. Node 24.13 locally; CI on Node 20.19 and 22.
+
+| Check | Before | After |
+|---|---|---|
+| `npm ci` | OK | OK |
+| `npm run lint` | FAIL (16 errors) | PASS (0 problems, ESLint 10) |
+| `npm test` | not defined | PASS (18/18, `node --test`) |
+| `npm run build` | OK, 788 kB main chunk | OK, 551 kB main chunk (+399 kB lazy jsPDF chunk) |
+| `npm audit` | 14 vulns (1 critical, 9 high) | 0 vulnerabilities |
+| Preview smoke (`vite preview`) | n/a | `/` and `/data/corroboration-feed.json` return 200. Home, URL scan and text scan render with no page errors (headless Chromium) |
+| GitHub CI | none for PRs | `CI` (Node 20.19 and 22) and `CodeQL` green |
+
+Totals: 25 findings. 16 fixed, 3 partially fixed (SEC-03, DEP-02, QUAL-02) and 6 deferred to a human (QUAL-03, CI-02, CI-03, LIC-01, HYG-01, A11Y-01). See each finding's Status line.
+
+Additional observation from the screenshots: on text scans, the "Duplicate Detection Network" and "Verification Timeline" cards keep showing loading skeletons, because text results have no duplicates or timeline (`src/components/VisualizationSection.jsx`). This is cosmetic and left for a UX pass.
