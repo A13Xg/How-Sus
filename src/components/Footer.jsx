@@ -12,8 +12,8 @@ import './Footer.css';
 
 const LINKS = [
   { label: 'GitHub',   href: 'https://github.com/A13Xg/How-Sus', external: true },
-  { label: 'Contact',  href: 'mailto:contact@howsus.example.com', external: false },
-  { label: 'Privacy',  href: '#privacy',  external: false },
+  { label: 'Issues',   href: 'https://github.com/A13Xg/How-Sus/issues', external: true },
+  { label: 'Privacy',  href: 'https://github.com/A13Xg/How-Sus#privacy', external: true },
 ];
 
 export default function Footer() {
@@ -52,7 +52,7 @@ export default function Footer() {
 
         {/* About */}
         <p className="footer-sub">
-          Fully client-side · No data leaves your browser · Results are heuristic estimates only
+          Analysis runs in your browser · URL scans request a screenshot from Microlink.io · AI analysis (optional) sends content to the provider you choose · Results are heuristic estimates only
         </p>
 
         {/* Capabilities */}

@@ -41,7 +41,7 @@ import { analyzeReadability } from './lib/readability.js';
 import { detectDarkPatterns } from './lib/darkPatterns.js';
 import { useLocalStorage } from './lib/useLocalStorage.js';
 import { useSettings } from './lib/settings.js';
-import { checkForUpdates } from './lib/updateChecker.js';
+import { checkForUpdates, setStoredSha, COMMITS_URL } from './lib/updateChecker.js';
 import logger from './lib/logger.js';
 import useKeyboardShortcuts from './lib/useKeyboardShortcuts.js';
 import { analyzeFormality } from './lib/formalityAnalyzer.js';
@@ -3094,6 +3094,7 @@ function App() {
   const [settings, updateSettings, resetSettings] = useSettings();
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [hasUpdate, setHasUpdate] = useState(false);
+  const [latestSha, setLatestSha] = useState(null);
   const scanIntervalRef = useRef(null);
 
   useEffect(() => {
@@ -3130,7 +3131,10 @@ function App() {
   // ── Update check ──────────────────────────────────────────────────────────
   useEffect(() => {
     if (!settings.autoUpdateCheck) return;
-    checkForUpdates().then(({ hasUpdate: newVersion }) => setHasUpdate(newVersion));
+    checkForUpdates().then(({ hasUpdate: newVersion, latestSha: sha }) => {
+      setHasUpdate(newVersion);
+      setLatestSha(sha);
+    });
   }, [settings.autoUpdateCheck]);
 
   // ── Session persistence ───────────────────────────────────────────────────
@@ -3380,10 +3384,19 @@ function App() {
             exit={{ opacity: 0, x: 60 }}
           >
             🎉 A new version of HowSus is available!{' '}
-            <a href="https://github.com/A13Xg/How-Sus/releases" target="_blank" rel="noreferrer noopener">
+            <a href={COMMITS_URL} target="_blank" rel="noreferrer noopener">
               See what's new
             </a>
-            <button onClick={() => setHasUpdate(false)} aria-label="Dismiss update notice">✕</button>
+            <button
+              onClick={() => {
+                // Remember this version so the banner does not reappear for it
+                if (latestSha) setStoredSha(latestSha);
+                setHasUpdate(false);
+              }}
+              aria-label="Dismiss update notice"
+            >
+              ✕
+            </button>
           </motion.div>
         )}
       </AnimatePresence>

@@ -1,12 +1,18 @@
 /**
- * updateChecker.js — Checks for new commits on main branch via GitHub API.
+ * updateChecker.js — Checks for new *application* commits on main via the
+ * GitHub API.
+ *
+ * Only commits touching `src/` count, so the twice-daily automated
+ * corroboration-feed refresh does not trigger the "new version" banner.
+ * The latest SHA is remembered when the user dismisses the banner.
  */
 import logger from './logger.js';
 
 export const APP_VERSION = '1.0.0';
 export const APP_BUILD_DATE = '2025-07-16T00:00:00.000Z';
 
-const GITHUB_API_URL = 'https://api.github.com/repos/A13Xg/How-Sus/commits/main';
+const GITHUB_API_URL = 'https://api.github.com/repos/A13Xg/How-Sus/commits?sha=main&path=src&per_page=1';
+export const COMMITS_URL = 'https://github.com/A13Xg/How-Sus/commits/main/src';
 const STORED_SHA_KEY = 'howsus-known-sha';
 
 export function getStoredSha() {
@@ -25,7 +31,8 @@ export async function checkForUpdates() {
     const res = await fetch(GITHUB_API_URL, { signal: controller.signal });
     clearTimeout(timeout);
     if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
-    const data = await res.json();
+    const body = await res.json();
+    const data = Array.isArray(body) ? body[0] : body;
     if (!data || typeof data !== 'object' || typeof data.sha !== 'string') {
       throw new Error('Unexpected GitHub API response shape');
     }
