@@ -48,6 +48,7 @@ import { analyzeFormality } from './lib/formalityAnalyzer.js';
 import { analyzeCode } from './lib/codeAnalyzer.js';
 import { normalizeHostname, hostMatchesAny, hasTld } from './lib/domain.js';
 import { normalizeFeedEntry, computeSourceFreshness } from './lib/feed.js';
+import { validateInput } from './lib/validateInput.js';
 
 // ─── Constants ────────────────────────────────────────────────────────────────
 const SUSPICIOUS_DOMAINS = ['fakenews', 'hoax', 'clickbait', 'viral', 'shocking', 'unbelievable'];
@@ -3324,7 +3325,8 @@ function App() {
 
   // ── Keyboard shortcuts ─────────────────────────────────────────────────────
   useKeyboardShortcuts({
-    onScan: () => { if (!isScanning && inputData.value) handleScan(); },
+    // Same validation as the Scan button (InputSection)
+    onScan: () => { if (!isScanning && !validateInput(inputData)) handleScan(); },
     onReset: handleReset,
     onFocusUrl: () => document.getElementById('url-input')?.focus(),
   });

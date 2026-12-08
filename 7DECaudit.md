@@ -206,7 +206,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Evidence:** `gh run list --workflow deploy.yml` shows the last run on 2026-05-07, while `refresh-data` runs succeed daily.
 - **Recommended action:** Add `workflow_run: { workflows: ["Refresh Corroboration Feed"], types: [completed] }` to `deploy.yml`, or have the refresh job call `gh workflow run deploy.yml` (needs `actions: write`).
 - **Plan:** Recommend only. The audit rules forbid extending deploy workflows.
-- **Status:** Deferred: the audit must not modify the deploy workflow (exact snippet given above)
+- **Status:** Fixed at merge: `deploy.yml` now also runs on `workflow_run` after a successful "Refresh Corroboration Feed" on `main` (deploy Node bumped to 22)
 
 ### CI-03: Data-refresh commit noise and a dead Reuters feed
 - **Severity:** Low
@@ -214,7 +214,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** More than 470 of the 517 commits on `main` are `chore(data): refresh corroboration feed`. The Reuters feed URL returns HTTP 404 on every run (`feedStatus`), yet the README advertises Reuters as a source.
 - **Recommended action:** Commit the feed to a separate data branch, or build it at deploy time. Replace or remove the Reuters source; which source to use is an editorial choice.
 - **Plan:** Recommend only. The docs are corrected to say Reuters is currently failing.
-- **Status:** Deferred: data-flow and editorial decision. Docs now note the Reuters 404 (3dd4d28)
+- **Status:** Partially fixed at merge: the dead Reuters feed is replaced by The Guardian World RSS (tier 2) and the docs updated. Commit noise is still deferred (data-flow decision)
 
 ### DOC-01: README / wiki inaccuracies
 - **Severity:** Low
@@ -248,7 +248,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Location:** `src/lib/useKeyboardShortcuts.js:15`
 - **Description:** Pressing Escape anywhere, including inside the text area, clears the completed scan. Shift+Enter bypasses InputSection validation.
 - **Plan:** Recommend only (UX decision).
-- **Status:** Deferred: UX decision
+- **Status:** Fixed at merge: Escape inside a field now only leaves the field, and Shift+Enter uses the same validation as the Scan button (`src/lib/validateInput.js`, tested)
 
 ## 5. Action plan
 
@@ -274,12 +274,12 @@ Audit PR: #21 (`audit/7DEC`). Before is `main` at 8326303; after is the head of 
 |---|---|---|
 | `npm ci` | OK | OK |
 | `npm run lint` | FAIL (16 errors) | PASS (0 problems, ESLint 10) |
-| `npm test` | not defined | PASS (18/18, `node --test`) |
+| `npm test` | not defined | PASS (20/20, `node --test`) |
 | `npm run build` | OK, 788 kB main chunk | OK, 551 kB main chunk (+399 kB lazy jsPDF chunk) |
 | `npm audit` | 14 vulns (1 critical, 9 high) | 0 vulnerabilities |
 | Preview smoke (`vite preview`) | n/a | `/` and `/data/corroboration-feed.json` return 200. Home, URL scan and text scan render with no page errors (headless Chromium) |
 | GitHub CI | none for PRs | `CI` (Node 20.19 and 22) and `CodeQL` green |
 
-Totals: 25 findings. 16 fixed, 3 partially fixed (SEC-03, DEP-02, QUAL-02) and 6 deferred to a human (QUAL-03, CI-02, CI-03, LIC-01, HYG-01, A11Y-01). See each finding's Status line.
+Totals: 25 findings. 18 fixed (CI-02 and A11Y-01 at merge), 4 partially fixed (SEC-03, DEP-02, QUAL-02, CI-03) and 3 deferred to a human (QUAL-03, LIC-01, HYG-01). See each finding's Status line.
 
 Additional observation from the screenshots: on text scans, the "Duplicate Detection Network" and "Verification Timeline" cards keep showing loading skeletons, because text results have no duplicates or timeline (`src/components/VisualizationSection.jsx`). This is cosmetic and left for a UX pass.

@@ -11,8 +11,16 @@ export const SHORTCUTS = [
 
 export default function useKeyboardShortcuts({ onScan, onReset, onFocusUrl }) {
   const handler = useCallback((e) => {
-    const inInput = ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName);
-    if (e.key === 'Escape') { onReset?.(); return; }
+    const active = document.activeElement;
+    const inInput = ['INPUT', 'TEXTAREA', 'SELECT'].includes(active?.tagName) || !!active?.isContentEditable;
+    if (e.key === 'Escape') {
+      // Another handler (e.g. a modal) already consumed it
+      if (e.defaultPrevented) return;
+      // Inside a field, Escape only leaves the field; it must not wipe results
+      if (inInput) { active.blur(); return; }
+      onReset?.();
+      return;
+    }
     if (e.shiftKey && e.key === 'Enter') { e.preventDefault(); onScan?.(); return; }
     if (inInput) return;
     if ((e.ctrlKey || e.metaKey) && e.key === 'k') {

@@ -94,7 +94,7 @@ No environment variables are needed for local development. The build reads `GITH
 |----------|---------|--------------|
 | `ci.yml` | push to `main`, pull requests | `npm ci`, lint, test, build, `npm audit --omit=dev` on Node 20.19 and 22 |
 | `codeql.yml` | push, pull requests, weekly | CodeQL code scanning (JavaScript) |
-| `deploy.yml` | push to `main` | Builds and deploys to GitHub Pages |
+| `deploy.yml` | push to `main`, after each successful feed refresh | Builds and deploys to GitHub Pages |
 | `refresh-data.yml` | every 12 h | Refreshes `public/data/corroboration-feed.json` |
 
 Dependabot (`.github/dependabot.yml`) keeps npm packages and GitHub Actions up to date.
@@ -102,7 +102,7 @@ Dependabot (`.github/dependabot.yml`) keeps npm packages and GitHub Actions up t
 ### Data Refresh
 
 ```bash
-npm run refresh:data  # fetches latest headlines from BBC, NPR, PBS, DW (the Reuters feed URL currently returns 404)
+npm run refresh:data  # fetches latest headlines from BBC, NPR, PBS, DW and The Guardian
 ```
 
 ---
@@ -143,7 +143,7 @@ HowSus is a fully static single-page application. No backend, no server — all 
 │  ┌──────────▼──────────┐                            │
 │  │   Static Data        │                            │
 │  │  corroboration-feed  │                            │
-│  │  .json (BBC,Reuters, │                            │
+│  │  .json (BBC,Guardian,│                            │
 │  │  NPR, PBS, DW)       │                            │
 │  └─────────────────────┘                            │
 └─────────────────────────────────────────────────────┘
@@ -299,7 +299,7 @@ The corroboration feed is refreshed daily via GitHub Actions:
 ```yaml
 # .github/workflows/refresh-data.yml
 # Runs: scripts/refresh-corroboration-feed.mjs
-# Sources: Reuters (currently 404), BBC, NPR, PBS, Deutsche Welle RSS feeds
+# Sources: BBC, NPR, PBS, Deutsche Welle and The Guardian RSS feeds
 # Output: public/data/corroboration-feed.json
 ```
 
