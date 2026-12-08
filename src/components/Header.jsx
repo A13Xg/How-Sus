@@ -37,16 +37,23 @@ export default function Header({ aiConfig, resolvedProvider, detectedProvider, p
     return `AI ${active}`;
   }, [aiConfig.apiKey, resolvedProvider, providers]);
 
-  // Move focus into the input when the dropdown opens
-  useEffect(() => {
-    if (showModal) {
+  // Seed the form from the saved config each time the dropdown opens
+  const toggleModal = () => {
+    if (!showModal) {
       setTempKey(aiConfig.apiKey || '');
       setTempProvider(aiConfig.provider || 'auto');
       setTempModel(aiConfig.model || '');
       setUseCustomModel(false);
-      setTimeout(() => inputRef.current?.focus(), 50);
     }
-  }, [showModal, aiConfig]);
+    setShowModal((v) => !v);
+  };
+
+  // Move focus into the input when the dropdown opens
+  useEffect(() => {
+    if (!showModal) return undefined;
+    const t = setTimeout(() => inputRef.current?.focus(), 50);
+    return () => clearTimeout(t);
+  }, [showModal]);
 
   // Close on Escape
   useEffect(() => {
@@ -121,7 +128,7 @@ export default function Header({ aiConfig, resolvedProvider, detectedProvider, p
             <motion.button
               ref={btnRef}
               className={`api-key-btn ${aiConfig.apiKey ? 'has-key' : ''}`}
-              onClick={() => setShowModal((v) => !v)}
+              onClick={toggleModal}
               aria-haspopup="dialog"
               aria-expanded={showModal}
               aria-label={

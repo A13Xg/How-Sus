@@ -9,11 +9,11 @@ const outputDir = path.join(repoRoot, 'public', 'data');
 const outputPath = path.join(outputDir, 'corroboration-feed.json');
 
 const FEEDS = [
-  { name: 'Reuters World', url: 'https://www.reutersagency.com/feed/?best-topics=world&post_type=best', tier: 1 },
   { name: 'BBC World', url: 'https://feeds.bbci.co.uk/news/world/rss.xml', tier: 1 },
   { name: 'NPR News', url: 'https://feeds.npr.org/1001/rss.xml', tier: 1 },
   { name: 'PBS Headlines', url: 'https://www.pbs.org/newshour/feeds/rss/headlines', tier: 1 },
   { name: 'DW Top Stories', url: 'https://rss.dw.com/rdf/rss-en-top', tier: 2 },
+  { name: 'Guardian World', url: 'https://www.theguardian.com/world/rss', tier: 2 },
 ];
 
 function decodeXml(text) {

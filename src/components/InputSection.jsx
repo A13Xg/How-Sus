@@ -21,6 +21,7 @@
 import React, { useRef, useState, useCallback, useId, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { detectLanguage } from '../lib/codeAnalyzer.js';
+import { validateInput as validate } from '../lib/validateInput.js';
 import './InputSection.css';
 
 const TABS = [
@@ -36,41 +37,6 @@ const LANG_BADGES = [
   { id: 'python',      label: 'Python',     color: '#3b82f6' },
   { id: 'powershell',  label: 'PowerShell', color: '#8b5cf6' },
 ];
-
-/** Validate input and return an error string, or null if valid. */
-function validate(inputData) {
-  if (inputData.type === 'url') {
-    const v = inputData.value.trim();
-    if (!v) return 'Please enter a URL.';
-    try {
-      new URL(v.startsWith('http') ? v : `https://${v}`);
-    } catch {
-      return 'Please enter a valid URL (e.g. https://example.com/article).';
-    }
-    return null;
-  }
-  if (inputData.type === 'text') {
-    const v = inputData.value.trim();
-    if (!v) return 'Please paste some text to analyze.';
-    if (v.length < 10) return 'Text is too short — please provide at least 10 characters.';
-    return null;
-  }
-  if (inputData.type === 'image') {
-    if (!inputData.file) return 'Please select or drop an image file.';
-    return null;
-  }
-  if (inputData.type === 'code') {
-    const v = inputData.value.trim();
-    if (!v) return 'Please paste a code snippet to analyze.';
-    if (v.length < 5) return 'Snippet is too short — please provide at least a few characters.';
-    return null;
-  }
-  if (inputData.type === 'file') {
-    if (!inputData.file) return 'Please select or drop a file to inspect.';
-    return null;
-  }
-  return null;
-}
 
 export default function InputSection({ inputData, onInputChange, onScan, onReset, scanning, scanPhase }) {
   const fileInputRef = useRef(null);

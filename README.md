@@ -1,9 +1,18 @@
 # HowSus — Security & Authenticity Analyzer
 
-> A fully client-side, browser-based tool to analyze the authenticity and security of URLs, text, code snippets, images, and files. Runs entirely on GitHub Pages with no backend or server required.
+> A client-side, browser-based tool to analyze the authenticity and security of URLs, text, code snippets, images, and files. Runs on GitHub Pages with no backend of its own.
 
+[![CI](https://github.com/A13Xg/How-Sus/actions/workflows/ci.yml/badge.svg)](https://github.com/A13Xg/How-Sus/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/A13Xg/How-Sus/actions/workflows/codeql.yml/badge.svg)](https://github.com/A13Xg/How-Sus/actions/workflows/codeql.yml)
 [![GitHub Pages](https://img.shields.io/badge/Live%20App-GitHub%20Pages-blue)](https://a13xg.github.io/How-Sus/)
-[![License](https://img.shields.io/github/license/A13Xg/How-Sus)](LICENSE)
+![Node](https://img.shields.io/badge/node-%5E20.19%20%7C%7C%20%3E%3D22.12-339933?logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)
+
+| Home | URL scan |
+|------|----------|
+| ![HowSus home screen](docs/screenshots/home.png) | ![URL scan results](docs/screenshots/url-scan.png) |
+| **Text scan** | **Mobile** |
+| ![Text scan results](docs/screenshots/text-scan.png) | <img src="docs/screenshots/mobile.png" alt="HowSus on a mobile viewport" width="260"> |
 
 ---
 
@@ -50,7 +59,7 @@ HowSus analyzes content using multiple heuristic engines running entirely in you
 ## Getting Started
 
 ### Prerequisites
-- Node.js 18+ and npm
+- Node.js `^20.19.0 || >=22.12.0` (required by Vite 8) and npm
 
 ### Local Development
 
@@ -68,10 +77,32 @@ npm run build        # outputs to dist/
 npm run preview      # preview the production build
 ```
 
+### Lint & Test
+
+```bash
+npm run lint         # ESLint (flat config, React hooks rules)
+npm test             # node:test unit tests in test/ (no extra dependencies)
+```
+
+### Configuration
+
+No environment variables are needed for local development. The build reads `GITHUB_ACTIONS` and `GITHUB_REPOSITORY` (set automatically by GitHub Actions) to choose the Pages base path. AI API keys are entered in the app at runtime and are never stored or committed.
+
+### CI
+
+| Workflow | Trigger | What it does |
+|----------|---------|--------------|
+| `ci.yml` | push to `main`, pull requests | `npm ci`, lint, test, build, `npm audit --omit=dev` on Node 20.19 and 22 |
+| `codeql.yml` | push, pull requests, weekly | CodeQL code scanning (JavaScript) |
+| `deploy.yml` | push to `main`, after each successful feed refresh | Builds and deploys to GitHub Pages |
+| `refresh-data.yml` | every 12 h | Refreshes `public/data/corroboration-feed.json` |
+
+Dependabot (`.github/dependabot.yml`) keeps npm packages and GitHub Actions up to date.
+
 ### Data Refresh
 
 ```bash
-npm run refresh:data  # fetches latest headlines from BBC, NPR, PBS, Reuters, DW
+npm run refresh:data  # fetches latest headlines from BBC, NPR, PBS, DW and The Guardian
 ```
 
 ---
@@ -105,13 +136,14 @@ HowSus is a fully static single-page application. No backend, no server — all 
 │  │  darkPatterns.js     │  │  Microlink.io         │ │
 │  │  formalityAnalyzer.js│  └──────────────────────┘ │
 │  │  codeAnalyzer.js     │                           │
+│  │  domain.js · feed.js │                           │
 │  │  logger.js           │                           │
 │  └──────────┬──────────┘                            │
 │             │                                       │
 │  ┌──────────▼──────────┐                            │
 │  │   Static Data        │                            │
 │  │  corroboration-feed  │                            │
-│  │  .json (BBC,Reuters, │                            │
+│  │  .json (BBC,Guardian,│                            │
 │  │  NPR, PBS, DW)       │                            │
 │  └─────────────────────┘                            │
 └─────────────────────────────────────────────────────┘
@@ -150,6 +182,9 @@ How-Sus/
 │       └── corroboration-feed.json     # Curated news headlines (auto-refreshed)
 ├── scripts/
 │   └── refresh-corroboration-feed.mjs # Feed refresh script (GitHub Actions)
+├── test/                               # node:test unit tests (npm test)
+├── docs/screenshots/                   # README screenshots
+├── wiki/                               # User & developer guides
 └── src/
     ├── main.jsx                        # React entry point + ErrorBoundary
     ├── App.jsx                         # Root component + analysis pipeline
@@ -175,6 +210,10 @@ How-Sus/
         ├── readability.js              # Flesch-Kincaid readability
         ├── darkPatterns.js             # Manipulative framing detection
         ├── formalityAnalyzer.js        # Language formality scoring  [NEW]
+        ├── codeAnalyzer.js             # Bash/Python/PowerShell static analysis
+        ├── domain.js                   # Label-safe hostname / TLD matching
+        ├── feed.js                     # Corroboration feed normalisation & freshness
+        ├── html.js                     # HTML escaping for report export
         ├── logger.js                   # Circular-buffer logger
         ├── settings.js                 # User settings (localStorage)
         ├── updateChecker.js            # GitHub commit update checker
@@ -191,7 +230,7 @@ How-Sus/
 A weighted combination of heuristic signals:
 
 **URL Analysis:**
-- Base: 90 (trusted domain), 20 (suspicious domain), or 60 + (domain age / 100)
+- Base: 90 (trusted domain, exact or subdomain match), 20 (suspicious domain), or 70 (unknown). Domain age is not estimated because WHOIS is unavailable in the browser
 - Adjustments: -10 (no HTTPS), -15 (clickbait URL patterns), -20 (suspicious domain), -10 (risky TLD), -20 (IP address hostname)
 - Bonuses from: cross-source consistency, language formality, source freshness
 
@@ -246,9 +285,9 @@ Tier-weighted corroboration system:
 Add your OpenAI or Google Gemini API key in the header to unlock AI-powered analysis:
 
 - **OpenAI:** Key starts with `sk-...` — uses `gpt-4o-mini` by default
-- **Google Gemini:** Key starts with `AIza...` — uses `gemini-1.5-flash` by default
+- **Google Gemini:** Key starts with `AIza...` — uses `gemini-2.0-flash` by default
 - Provider is auto-detected from key format
-- Keys are stored **only in browser session memory** (never localStorage, never sent to our servers)
+- Keys are kept **only in React state for the current page session** (never localStorage; sent only to the provider you selected)
 - AI is sent only the URL, first 600 characters of text, or image file name
 
 ---
@@ -260,7 +299,7 @@ The corroboration feed is refreshed daily via GitHub Actions:
 ```yaml
 # .github/workflows/refresh-data.yml
 # Runs: scripts/refresh-corroboration-feed.mjs
-# Sources: Reuters, BBC, NPR, PBS, Deutsche Welle RSS feeds
+# Sources: BBC, NPR, PBS, Deutsche Welle and The Guardian RSS feeds
 # Output: public/data/corroboration-feed.json
 ```
 
@@ -301,8 +340,19 @@ npm run refresh:data
 - **No real-time data** — corroboration feed is refreshed daily, not live
 - **No backend verification** — domain age, WHOIS, and reverse image search are unavailable in static hosting
 - **AI is optional** — quality of AI analysis depends on model and content type
-- **Images analyzed locally** — no image data is sent anywhere unless AI analysis is enabled
-- All analysis is done in your browser. Content is never sent to HowSus servers (there are none).
+- **Images and files analyzed locally**: image and file bytes are never uploaded (AI analysis only receives the file name)
+
+### Privacy
+
+All heuristic analysis runs in your browser and HowSus has no servers of its own. A few features do contact third parties:
+
+| Feature | Sent to | What is sent |
+|---------|---------|--------------|
+| URL scan screenshot | `api.microlink.io` | The URL being scanned |
+| Optional AI analysis | OpenAI or Google (your key) | The URL, first 600 chars of text, or the file name |
+| Update check | `api.github.com` | Nothing user-specific (public commits request) |
+
+Scan history, settings and bookmarks are stored in your browser's `localStorage`.
 
 ---
 
@@ -314,11 +364,11 @@ npm run refresh:data
 4. Push to branch: `git push origin feature/my-feature`
 5. Open a Pull Request
 
-Please run `npm run lint` before submitting.
+Please run `npm run lint`, `npm test` and `npm run build` before submitting. CI runs the same checks on every pull request.
 
 ---
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
+The project is intended to be MIT-licensed, but no `LICENSE` file has been committed yet. Until one is added, all rights are reserved by the author.
 

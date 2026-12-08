@@ -41,11 +41,14 @@ import { analyzeReadability } from './lib/readability.js';
 import { detectDarkPatterns } from './lib/darkPatterns.js';
 import { useLocalStorage } from './lib/useLocalStorage.js';
 import { useSettings } from './lib/settings.js';
-import { checkForUpdates } from './lib/updateChecker.js';
+import { checkForUpdates, setStoredSha, COMMITS_URL } from './lib/updateChecker.js';
 import logger from './lib/logger.js';
 import useKeyboardShortcuts from './lib/useKeyboardShortcuts.js';
 import { analyzeFormality } from './lib/formalityAnalyzer.js';
 import { analyzeCode } from './lib/codeAnalyzer.js';
+import { normalizeHostname, hostMatchesAny, hasTld } from './lib/domain.js';
+import { normalizeFeedEntry, computeSourceFreshness } from './lib/feed.js';
+import { validateInput } from './lib/validateInput.js';
 
 // ─── Constants ────────────────────────────────────────────────────────────────
 const SUSPICIOUS_DOMAINS = ['fakenews', 'hoax', 'clickbait', 'viral', 'shocking', 'unbelievable'];
@@ -144,7 +147,9 @@ function getSourceTier(sourceOrDomain) {
   if (!sourceOrDomain) return 3;
   const lower = sourceOrDomain.toLowerCase();
   for (const [domain, tier] of Object.entries(DOMAIN_TIERS)) {
-    if (lower.includes(domain)) return tier;
+    // Match whole labels only: "bbc.com" must not match "bbc.com.evil.xyz"
+    const escaped = domain.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (new RegExp(`(?:^|[^a-z0-9.-])(?:[a-z0-9-]+\\.)*${escaped}(?![a-z0-9.-])`).test(lower)) return tier;
   }
   if (/\b(reuters|ap news|bbc|npr|pbs|nature|science)\b/i.test(lower)) return 1;
   if (/\b(guardian|new york times|washington post|bloomberg|wsj|dw |deutsche welle|economist)\b/i.test(lower)) return 2;
@@ -469,7 +474,7 @@ function tokenizeText(value) {
  * @returns {{ entries: Array, matchedKeywords: string[] }}
  */
 function selectFeedEntriesWithKeywords(feedData, text, limit = 10) {
-  const entries = Array.isArray(feedData?.entries) ? feedData.entries : [];
+  const entries = Array.isArray(feedData?.entries) ? feedData.entries.map(normalizeFeedEntry) : [];
   if (!entries.length) return { entries: [], matchedKeywords: [] };
 
   const tokens = tokenizeText(text);
@@ -870,56 +875,7 @@ function buildCrossCheckForImage(exifFindings, fileName = '') {
   };
 }
 
-/**
- * computeSourceFreshness — evaluates how fresh the matched feed entries are.
- *
- * Returns a freshness score 0-100 where:
- * - 100 = all matched sources are < 1 day old
- * - 50  = sources are 1-30 days old
- * - 0   = all sources are >90 days old or no date available
- *
- * @param {Array} feedEntries - matched corroboration feed entries
- * @returns {{ score: number, label: string, newestDate: string|null, oldestDate: string|null }}
- */
-function computeSourceFreshness(feedEntries) {
-  if (!feedEntries || feedEntries.length === 0) {
-    return { score: 0, label: 'No sources', newestDate: null, oldestDate: null };
-  }
-
-  const now = Date.now();
-  const daysOld = feedEntries
-    .map((e) => {
-      if (!e.date) return null;
-      try {
-        const t = new Date(e.date).getTime();
-        if (isNaN(t)) return null;
-        return Math.max(0, (now - t) / 86_400_000);
-      } catch { return null; }
-    })
-    .filter((d) => d !== null);
-
-  if (daysOld.length === 0) return { score: 30, label: 'Unknown date', newestDate: null, oldestDate: null };
-
-  const avgDays = daysOld.reduce((a, b) => a + b, 0) / daysOld.length;
-
-  // Score: 100 for <1 day, linear decay to 0 at 90 days
-  const score = Math.max(0, Math.round(100 - (avgDays / 90) * 100));
-  const label =
-    avgDays < 1 ? 'Very fresh (< 1 day)' :
-    avgDays < 7 ? 'Recent (< 1 week)' :
-    avgDays < 30 ? 'Moderate (< 1 month)' :
-    avgDays < 90 ? 'Aging (< 3 months)' :
-    'Stale (> 3 months)';
-
-  const dateEntries = feedEntries.filter((e) => e.date).map((e) => e.date).sort();
-  return {
-    score,
-    label,
-    newestDate: dateEntries[0] || null,
-    oldestDate: dateEntries[dateEntries.length - 1] || null,
-    avgDaysOld: Math.round(avgDays),
-  };
-}
+// computeSourceFreshness lives in ./lib/feed.js
 
 /**
  * computeClaimDensity — measures how many verifiable claims exist per 100 words.
@@ -946,7 +902,7 @@ function computeClaimDensity(text) {
     /\$\s*\d+(?:,\d{3})*(?:\.\d+)?(?:\s*(?:million|billion|thousand))?/gi,                       // Dollar amounts
     /\b\d+(?:,\d{3})*(?:\s*(?:million|billion|thousand))\b/gi,                                   // Large numbers
     /\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+)+\b/g,                                                      // Named entities
-    /[""][^""]{15,}[""]|"[^"]{15,}"/g,                                                          // Quotations
+    /[\u201c\u201d"][^\u201c\u201d"]{15,}[\u201c\u201d"]/g,                                                          // Quotations
     /\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+\d{4}/gi, // Dates
     /\baccording to\s+[A-Z]/g,                                                                   // Attribution
   ];
@@ -1041,7 +997,7 @@ function buildWebSecurityFindings(urlObj, domain, hasHttps) {
   }
 
   // ── 3. Short URL / redirect detection ────────────────────────────────────
-  const isShortUrl = SHORT_URL_DOMAINS.some((sd) => domain.endsWith(sd) || domain === sd);
+  const isShortUrl = hostMatchesAny(domain, SHORT_URL_DOMAINS);
   if (isShortUrl) {
     findings.push({
       label: 'Short URL / redirect service',
@@ -1059,7 +1015,7 @@ function buildWebSecurityFindings(urlObj, domain, hasHttps) {
 
   // ── 4. Phishing brand impersonation ──────────────────────────────────────
   const matchedBrand = PHISHING_BRANDS.find(
-    (b) => domain.includes(b) && !PHISHING_LEGITIMATE_DOMAINS.has(domain),
+    (b) => domain.includes(b) && !hostMatchesAny(domain, PHISHING_LEGITIMATE_DOMAINS),
   );
   if (matchedBrand) {
     findings.push({
@@ -1181,14 +1137,16 @@ function buildWebSecurityFindings(urlObj, domain, hasHttps) {
 function analyzeUrl(url, dateFrom, dateTo, feedData) {
   try {
     const urlObj = new URL(url.startsWith('http') ? url : `https://${url}`);
-    const domain = urlObj.hostname.replace('www.', '');
-    const isTrusted = TRUSTED_DOMAINS.some((d) => domain.includes(d));
+    const domain = normalizeHostname(urlObj.hostname);
+    const isTrusted = hostMatchesAny(domain, TRUSTED_DOMAINS);
     const isSuspicious = SUSPICIOUS_DOMAINS.some((d) => domain.includes(d));
     const hasHttps = urlObj.protocol === 'https:';
     const pathKeywords = SUSPICIOUS_KEYWORDS.some((k) =>
       url.toLowerCase().includes(k.replace(/\s/g, '-'))
     );
-    const domainAgeDays = Math.floor(Math.random() * 3000) + 100;
+    // Domain age needs WHOIS, which a static site cannot query (CORS), so it is
+    // reported as unknown rather than estimated.
+    const domainAgeDays = null;
 
     const { entries: feedEntries, matchedKeywords } = selectFeedEntriesWithKeywords(feedData, `${domain} ${url}`, 10);
     const crossCheck = buildCrossCheckForUrl({ domain, isTrusted, isSuspicious, hasHttps, pathKeywords, feedEntries, matchedKeywords });
@@ -1198,7 +1156,7 @@ function analyzeUrl(url, dateFrom, dateTo, feedData) {
     const formalityResult = analyzeFormality(`${domain} ${urlPathText}`);
     const sourceFreshness = computeSourceFreshness(feedEntries);
 
-    let score = isTrusted ? 90 : isSuspicious ? 20 : Math.max(30, Math.min(85, 60 + domainAgeDays / 100));
+    let score = isTrusted ? 90 : isSuspicious ? 20 : 70; // 70 = neutral baseline for unknown domains
     if (!hasHttps) score -= 10;
     if (pathKeywords) score -= 15;
     if (isSuspicious) score -= 20;
@@ -1208,8 +1166,7 @@ function analyzeUrl(url, dateFrom, dateTo, feedData) {
     score = Math.max(5, Math.min(100, Math.round(score)));
 
     // Additional TLD score adjustment
-    const tld = domain.split('.').pop().toLowerCase();
-    if (SUSPICIOUS_TLDS.includes(tld)) score -= 10;
+    if (hasTld(domain, SUSPICIOUS_TLDS)) score -= 10;
     const isIp = /^(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$/.test(domain);
     if (isIp) score -= 20;
     const paramCount = [...urlObj.searchParams].length;
@@ -1239,7 +1196,7 @@ function analyzeUrl(url, dateFrom, dateTo, feedData) {
       imageAnalysis: null,
       aiAnalysis: null,
       skippedFeatures: [
-        { name: 'Live WHOIS lookup', reason: 'Requires server-side proxy — heuristic age estimate used instead', skipped: true },
+        { name: 'Live WHOIS lookup', reason: 'Requires server-side proxy — domain age reported as unknown', skipped: true },
         { name: 'Real-time fact-check API', reason: 'No API key configured — static corroboration feed used', skipped: true },
         { name: 'Reverse image search', reason: 'Not applicable for URL analysis type', skipped: false, na: true },
       ],
@@ -1267,15 +1224,13 @@ function analyzeUrl(url, dateFrom, dateTo, feedData) {
           ],
         },
         {
-          label: 'Domain age (est.)',
-          value: `~${Math.round(domainAgeDays / 365)} years`,
-          status: domainAgeDays > 365 ? 'good' : 'warn',
-          explanation: 'Estimated domain age via heuristic. Real WHOIS lookup is unavailable in static environments.',
+          label: 'Domain age',
+          value: 'Unknown — WHOIS unavailable in the browser',
+          status: 'info',
+          explanation: 'Domain age requires a WHOIS lookup, which cannot be performed from a static site because of CORS. Use the links below to check it manually.',
           dataPath: [
-            `Note: real-time WHOIS is unavailable (skipped — server-side proxy required)`,
-            `Heuristic age estimate: ~${Math.round(domainAgeDays / 365)} years (${domainAgeDays} days)`,
-            `Threshold: domains > 1 year old are considered established`,
-            domainAgeDays > 365 ? 'Status: established domain' : 'Status: relatively new domain (higher uncertainty)',
+            'Real-time WHOIS is unavailable (skipped — server-side proxy required)',
+            'No estimate is made and domain age has no score impact',
           ],
           searchUrl: `https://who.is/whois/${encodeURIComponent(domain)}`,
           searchUrls: [
@@ -1484,7 +1439,7 @@ function analyzeText(text, feedData) {
   const suspiciousMatches = SUSPICIOUS_KEYWORDS.filter((k) => lower.includes(k));
   const capsRatio = (text.match(/[A-Z]/g) || []).length / Math.max(text.replace(/\s/g, '').length, 1);
   const exclamCount = (text.match(/!/g) || []).length;
-  const hasQuotes = /[""][^""]+[""]/.test(text) || /"[^"]+"/.test(text);
+  const hasQuotes = /[\u201c\u201d"][^\u201c\u201d"]+[\u201c\u201d"]/.test(text);
   const hasNumbers = /\d/.test(text);
   const { entries: feedEntries, matchedKeywords } = selectFeedEntriesWithKeywords(feedData, text, 10);
   const crossCheck = buildCrossCheckForText(text, suspiciousMatches, hasQuotes, hasNumbers, feedEntries, matchedKeywords);
@@ -1528,7 +1483,7 @@ function analyzeText(text, feedData) {
   const hasDateRefs = dateRefs.length > 0;
 
   // Quote attribution
-  const quoteAttrib = text.match(/[""][^""]{10,}[""][\s,]+(?:said|according to|stated|wrote|reported|confirmed|noted)/gi) || [];
+  const quoteAttrib = text.match(/[\u201c\u201d"][^\u201c\u201d"]{10,}[\u201c\u201d"][\s,]+(?:said|according to|stated|wrote|reported|confirmed|noted)/gi) || [];
   const hasQuoteAttribution = quoteAttrib.length > 0;
 
   // Statistical claims
@@ -1637,7 +1592,7 @@ function analyzeText(text, feedData) {
         status: hasQuotes ? 'good' : 'warn',
         explanation: 'Quoted text (in quotation marks) indicates the author is citing sources rather than paraphrasing.',
         excerpt: hasQuotes
-          ? (text.match(/[""][^""]{10,60}[""]|"[^"]{10,60}"/)?.[0] || 'Quote found')
+          ? (text.match(/[\u201c\u201d"][^\u201c\u201d"]{10,60}[\u201c\u201d"]/)?.[0] || 'Quote found')
           : 'No quoted text detected',
         dataPath: [
           `Searched for text enclosed in " " or \u201c\u201d quotation marks (min 10 chars)`,
@@ -1878,9 +1833,9 @@ function analyzeText(text, feedData) {
         const suspiciousLinks = extractedLinks.filter((u) => {
           try {
             const h = new URL(u).hostname;
-            return SHORT_URL_DOMAINS.some((d) => h === d || h.endsWith('.' + d))
-              || /\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}/.test(h)
-              || BULLETPROOF_TLDS.some((t) => h.endsWith(t));
+            return hostMatchesAny(h, SHORT_URL_DOMAINS)
+              || /^\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(h)
+              || hasTld(h, BULLETPROOF_TLDS);
           } catch { return false; }
         });
         if (extractedLinks.length === 0) return [];
@@ -2066,6 +2021,8 @@ const MAGIC_SIGNATURES = [
   { sig: 'CAFEBABE',     mime: 'application/x-java',     label: 'Java Class File',                  executable: true },
   { sig: 'FEEDFACE',     mime: 'application/x-macho',    label: 'Mach-O Executable (macOS)',        executable: true },
   { sig: 'CEFAEDFE',     mime: 'application/x-macho',    label: 'Mach-O Executable (macOS)',        executable: true },
+  { sig: 'FEEDFACF',     mime: 'application/x-macho',    label: 'Mach-O 64-bit Executable (macOS)', executable: true },
+  { sig: 'CFFAEDFE',     mime: 'application/x-macho',    label: 'Mach-O 64-bit Executable (macOS)', executable: true },
   { sig: '504B0304',     mime: 'application/zip',        label: 'ZIP Archive',                      archive: true },
   { sig: '526172211A07', mime: 'application/x-rar',      label: 'RAR Archive',                      archive: true },
   { sig: '377ABCAF271C', mime: 'application/x-7z',       label: '7-Zip Archive',                    archive: true },
@@ -2504,7 +2461,7 @@ async function analyzeImage(file) {
   }
 
   // ─── 2. File Hash Fingerprint (SHA-256 via Web Crypto API) ───────────────
-  let fileHash = null;
+  let fileHash; // assigned in both try and catch
   try {
     const buffer = await file.arrayBuffer();
     const hashBuffer = await crypto.subtle.digest('SHA-256', buffer);
@@ -2517,8 +2474,8 @@ async function analyzeImage(file) {
   }
 
   // ─── 3. MIME Type Sniffing (magic bytes) ────────────────────────────────
-  let detectedMime = null;
-  let mimeMatchesExt = true;
+  let detectedMime; // assigned in both try and catch
+  let mimeMatchesExt;
   try {
     const header = await file.slice(0, 16).arrayBuffer();
     const bytes = new Uint8Array(header);
@@ -3087,6 +3044,27 @@ Reply in JSON only with this shape:
   }
 }
 
+/** Input types a share link may restore. */
+const SHAREABLE_INPUT_TYPES = ['url', 'text', 'code'];
+
+/**
+ * readShareLinkInput — decodes a `#share=<base64>` hash into partial inputData.
+ * Returns {} when there is no (valid) share link.
+ */
+function readShareLinkInput() {
+  try {
+    const hash = typeof window !== 'undefined' ? window.location.hash : '';
+    if (!hash.startsWith('#share=')) return {};
+    const data = JSON.parse(decodeURIComponent(atob(hash.slice(7))));
+    if (SHAREABLE_INPUT_TYPES.includes(data?.t) && typeof data.v === 'string' && data.v) {
+      return { type: data.t, value: data.v.slice(0, 5000) };
+    }
+  } catch (err) {
+    logger.warn('Malformed or stale share link — ignoring', { error: err?.message });
+  }
+  return {};
+}
+
 // ─── Root component ───────────────────────────────────────────────────────────
 function App() {
   // ── State ──────────────────────────────────────────────────────────────────
@@ -3095,13 +3073,16 @@ function App() {
     provider: 'auto',
     model: '',
   });
-  const [inputData, setInputData] = useState({
+  // Initial input is seeded from a `#share=` link when present (decoded once,
+  // synchronously, so no setState is needed inside an effect).
+  const [inputData, setInputData] = useState(() => ({
     type: 'url',
     value: '',
     dateFrom: '',
     dateTo: '',
     file: null,
-  });
+    ...readShareLinkInput(),
+  }));
   // 'idle' | 'scanning' | 'complete' | 'error'
   const [scanPhase, setScanPhase] = useState('idle');
   const [scanProgress, setScanProgress] = useState(0);
@@ -3114,6 +3095,7 @@ function App() {
   const [settings, updateSettings, resetSettings] = useSettings();
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [hasUpdate, setHasUpdate] = useState(false);
+  const [latestSha, setLatestSha] = useState(null);
   const scanIntervalRef = useRef(null);
 
   useEffect(() => {
@@ -3137,19 +3119,9 @@ function App() {
         }
       });
 
-    // Decode share link from URL hash on initial load
-    try {
-      const hash = window.location.hash;
-      if (hash.startsWith('#share=')) {
-        const data = JSON.parse(decodeURIComponent(atob(hash.slice(7))));
-        if (data.t && data.v) {
-          setInputData((prev) => ({ ...prev, type: data.t, value: data.v }));
-        }
-        // Remove hash so the page can be refreshed cleanly
-        history.replaceState(null, '', window.location.pathname + window.location.search);
-      }
-    } catch (err) {
-      logger.warn('Malformed or stale share link — ignoring', { error: err?.message });
+    // Remove a consumed share hash so the page can be refreshed cleanly
+    if (window.location.hash.startsWith('#share=')) {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
     }
 
     return () => {
@@ -3160,7 +3132,10 @@ function App() {
   // ── Update check ──────────────────────────────────────────────────────────
   useEffect(() => {
     if (!settings.autoUpdateCheck) return;
-    checkForUpdates().then(({ hasUpdate: newVersion }) => setHasUpdate(newVersion));
+    checkForUpdates().then(({ hasUpdate: newVersion, latestSha: sha }) => {
+      setHasUpdate(newVersion);
+      setLatestSha(sha);
+    });
   }, [settings.autoUpdateCheck]);
 
   // ── Session persistence ───────────────────────────────────────────────────
@@ -3321,9 +3296,9 @@ function App() {
       inputSummary:
         inputData.type === 'url'
           ? inputData.value.slice(0, 80)
-          : inputData.type === 'text'
+          : inputData.type === 'text' || inputData.type === 'code'
           ? `${inputData.value.slice(0, 60)}…`
-          : inputData.file?.name ?? 'Image',
+          : inputData.file?.name ?? (inputData.type === 'file' ? 'File' : 'Image'),
       score: result.authenticityScore,
     };
     setScanHistory((prev) => [historyEntry, ...prev.slice(0, (settings.scanHistorySize ?? 10) - 1)]);
@@ -3350,7 +3325,8 @@ function App() {
 
   // ── Keyboard shortcuts ─────────────────────────────────────────────────────
   useKeyboardShortcuts({
-    onScan: () => { if (!isScanning && inputData.value) handleScan(); },
+    // Same validation as the Scan button (InputSection)
+    onScan: () => { if (!isScanning && !validateInput(inputData)) handleScan(); },
     onReset: handleReset,
     onFocusUrl: () => document.getElementById('url-input')?.focus(),
   });
@@ -3369,7 +3345,8 @@ function App() {
     a.href = url;
     a.download = 'howsus-scan-history.csv';
     a.click();
-    URL.revokeObjectURL(url);
+    // Revoke after the download has started (immediate revoke can cancel it)
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
   }, [scanHistory]);
 
   // ── Memoised props to avoid unnecessary downstream re-renders ─────────────
@@ -3409,10 +3386,19 @@ function App() {
             exit={{ opacity: 0, x: 60 }}
           >
             🎉 A new version of HowSus is available!{' '}
-            <a href="https://github.com/A13Xg/How-Sus/releases" target="_blank" rel="noreferrer noopener">
+            <a href={COMMITS_URL} target="_blank" rel="noreferrer noopener">
               See what's new
             </a>
-            <button onClick={() => setHasUpdate(false)} aria-label="Dismiss update notice">✕</button>
+            <button
+              onClick={() => {
+                // Remember this version so the banner does not reappear for it
+                if (latestSha) setStoredSha(latestSha);
+                setHasUpdate(false);
+              }}
+              aria-label="Dismiss update notice"
+            >
+              ✕
+            </button>
           </motion.div>
         )}
       </AnimatePresence>
