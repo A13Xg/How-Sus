@@ -1,12 +1,7 @@
 {
-  "generatedAt": "2026-12-08T00:43:10.865Z",
+  "generatedAt": "2026-12-08T12:32:42.124Z",
   "source": "github-actions-static-refresh",
   "feedStatus": [
-    {
-      "source": "Reuters World",
-      "ok": false,
-      "error": "HTTP 404"
-    },
     {
       "source": "BBC World",
       "ok": true,
@@ -26,32 +21,101 @@
       "source": "DW Top Stories",
       "ok": true,
       "error": null
+    },
+    {
+      "source": "Guardian World",
+      "ok": true,
+      "error": null
     }
   ],
-  "entryCount": 70,
+  "entryCount": 90,
   "entries": [
     {
       "source": "BBC World",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 15:21:07 GMT",
-      "snippet": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 12:29:47 GMT",
+      "snippet": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 13:10:26 GMT",
-      "snippet": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 05:53:15 GMT",
+      "snippet": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 21:16:30 GMT",
-      "snippet": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 12:18:11 GMT",
+      "snippet": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 10:17:17 GMT",
+      "snippet": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "North Koreans told to use app to donate for warships",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 04:19:33 GMT",
+      "snippet": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 11:15:45 GMT",
+      "snippet": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 07 Dec 2026 21:42:06 GMT",
+      "snippet": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 08:09:19 GMT",
+      "snippet": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Indigenous deaths in custody jump to record level in Australia",
+      "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 02:28:45 GMT",
+      "snippet": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 09:21:13 GMT",
+      "snippet": "The court found the Kenyan government in breach of public participation and data protection rules.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 11:35:44 GMT",
+      "snippet": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
       "tier": 1
     },
     {
@@ -64,18 +128,18 @@
     },
     {
       "source": "BBC World",
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 20:04:54 GMT",
-      "snippet": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 07 Dec 2026 23:00:49 GMT",
+      "snippet": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-      "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 13:43:25 GMT",
-      "snippet": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+      "title": "Snubs and surprises from this year's Golden Globe nominations",
+      "link": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 07 Dec 2026 21:19:41 GMT",
+      "snippet": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
       "tier": 1
     },
     {
@@ -88,106 +152,82 @@
     },
     {
       "source": "BBC World",
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 11:28:46 GMT",
-      "snippet": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 22:51:59 GMT",
+      "snippet": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "Former South African football star found murdered in Johannesburg",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 17:16:57 GMT",
-      "snippet": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 21:27:27 GMT",
+      "snippet": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 14:50:45 GMT",
-      "snippet": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "title": "What do Australian teenagers think of the social media ban one year on?",
+      "link": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Mon, 07 Dec 2026 11:51:28 GMT",
+      "snippet": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "One of last WW2 Navajo Code Talkers dies",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 11:16:10 GMT",
-      "snippet": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 02:39:16 GMT",
+      "snippet": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
       "tier": 1
     },
     {
       "source": "BBC World",
-      "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
-      "link": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 11:52:38 GMT",
-      "snippet": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Sun, 06 Dec 2026 13:04:25 GMT",
+      "snippet": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 10:47:52 GMT",
-      "snippet": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "source": "NPR News",
+      "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+      "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+      "publishedAt": "Tue, 08 Dec 2026 06:57:52 -0500",
+      "snippet": "The Supreme Court will hear a case focused on two provisions of Arizona&apos;s voting law. And, the White House said Trump&apos;s arch is expected to be funded with $300 million from a TikTok settlement.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 10:49:32 GMT",
-      "snippet": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "source": "NPR News",
+      "title": "A Supreme Court case tests the limits of a state&apos;s power over voter registration",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
+      "publishedAt": "Tue, 08 Dec 2026 05:00:00 -0500",
+      "snippet": "A Supreme Court case out of Arizona is testing the limits of states&apos; power to conduct mass purges of voter rolls and require U.S. citizenship documents when registering voters for federal elections.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
-      "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 11:52:50 GMT",
-      "snippet": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
+      "source": "NPR News",
+      "title": "Inside one company&apos;s plans to mass-produce nuclear power",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+      "publishedAt": "Tue, 08 Dec 2026 05:00:00 -0500",
+      "snippet": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "New 23-hour-a-day Wall Street trading kicks off",
-      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 11:56:44 GMT",
-      "snippet": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "source": "NPR News",
+      "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+      "publishedAt": "Tue, 08 Dec 2026 05:00:00 -0500",
+      "snippet": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "South Africa's ports face fresh disruption after cyber threat",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 08:37:10 GMT",
-      "snippet": "The threat has been contained but it will likely add more pressure to a struggling port network.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 06 Dec 2026 16:45:42 GMT",
-      "snippet": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-      "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 11:11:22 GMT",
-      "snippet": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 06 Dec 2026 17:18:09 GMT",
-      "snippet": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "source": "NPR News",
+      "title": "Trump celebrates Kennedy Center Honors that was moved across town",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
+      "publishedAt": "Tue, 08 Dec 2026 03:04:48 -0500",
+      "snippet": "President Donald Trump was in the audience Monday to help celebrate five recipients of the 49th annual Kennedy Center Honors, held at Capital One Arena in Washington.",
       "tier": 1
     },
     {
@@ -208,66 +248,26 @@
     },
     {
       "source": "NPR News",
+      "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+      "publishedAt": "Mon, 07 Dec 2026 16:38:10 -0500",
+      "snippet": "The White House has confirmed reports that it plans to fund President Trump&apos;s D.C. arch with $300 million from a recent settlement with TikTok over children&apos;s privacy violations.",
+      "tier": 1
+    },
+    {
+      "source": "NPR News",
+      "title": "How AOC&apos;s rise could offer a roadmap for a new generation of political outsiders",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-5946873/alexandria-ocasio-cortez-congress-dsa",
+      "publishedAt": "Mon, 07 Dec 2026 16:33:09 -0500",
+      "snippet": "Alexandria Ocasio-Cortez has set a template for how a political outsider can build influence within a system they want to change — one that could offer a roadmap for a crop of incoming DSA lawmakers.",
+      "tier": 1
+    },
+    {
+      "source": "NPR News",
       "title": "How 23/5 stock trading could change the markets",
       "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
       "publishedAt": "Mon, 07 Dec 2026 16:13:50 -0500",
       "snippet": "NPR&apos;s Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Tesla and SpaceX call off a merger — at least for now",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-      "publishedAt": "Mon, 07 Dec 2026 10:38:23 -0500",
-      "snippet": "A merger between the two companies would have consolidated Elon Musk&apos;s power over both.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "As Germany&apos;s far-right AfD prepares to govern its first state, resistance is growing",
-      "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-      "publishedAt": "Mon, 07 Dec 2026 10:38:13 -0500",
-      "snippet": "With the far-right Alternative for Germany&apos;s Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-      "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-      "publishedAt": "Mon, 07 Dec 2026 08:51:42 -0500",
-      "snippet": "Malaysia&apos;s home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Gadi Eisenkot set to become Israel&apos;s new PM. And, Chuck Schumer won&apos;t seek reelection",
-      "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-      "publishedAt": "Mon, 07 Dec 2026 07:09:08 -0500",
-      "snippet": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he&apos;ll retire in 2028.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "He loved his public radio job. Then Alabama passed the &apos;Gulf of America&apos; law",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
-      "publishedAt": "Mon, 07 Dec 2026 05:01:00 -0500",
-      "snippet": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump&apos;s lead and renamed the body of water on its southern shore.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Holidays have you feeling bloated? Read this before reaching for supplements",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
-      "publishedAt": "Mon, 07 Dec 2026 05:00:00 -0500",
-      "snippet": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Former employees reveal the playbook aggressive skincare stores use to target shoppers",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
-      "publishedAt": "Mon, 07 Dec 2026 05:00:00 -0500",
-      "snippet": "From exploiting customers&apos; insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a week.",
       "tier": 1
     },
     {
@@ -280,7 +280,7 @@
     },
     {
       "source": "PBS Headlines",
-      "title": "How friendly fire brought down a U.S. fighter jet near Strait of Hormuz",
+      "title": "How friendly fire brought down a U.S. fighter jet near the Strait of Hormuz",
       "link": "https://www.pbs.org/newshour/show/how-friendly-fire-brought-down-a-u-s-fighter-jet-near-strait-of-hormuz",
       "publishedAt": "Mon, 07 Dec 2026 18:55:49 -0500",
       "snippet": "We're learning more about the rescue of an F-16 fighter pilot whose jet was mistakenly shot down by another U.S. aircraft over the Persian Gulf. Nick Schifrin reports.",
@@ -440,6 +440,94 @@
     },
     {
       "source": "DW Top Stories",
+      "title": "Germany&apos;s AfD becomes first far-right party to lead a state since WWII",
+      "link": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "In the second round of voting, Ulrich Siegmund became Germany&apos;s first far-right state premier since the defeat of Nazism in 1945. Follow DW.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Who is Ulrich Siegmund, Germany&apos;s first AfD premier?",
+      "link": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "From salesman to state premier: Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Soaring prices: Can central banks bring inflation under control?",
+      "link": "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Inflation in the eurozone and the United States has remained high, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Australian police charge accountant with spying for China",
+      "link": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "A Sydney man has been arrested for allegedly spying for China&apos;s intelligence agency. The incident comes as recently fraught ties between Canberra and Beijing seem to be improving.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Ukraine: Zelenskyy says US &apos;pressure&apos; on Russia can stop the war",
+      "link": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Speaking in London, Zelenskyy said Russia is the \"weakest\" it has been on the battlefield in years. On Tuesday, the Ukrainian president headed for Finland to host an international security summit. DW has the latest.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "UK youth social media ban set to start in May",
+      "link": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Under 16-year-olds in the UK will be banned from using several social media platforms, the government says. The move comes as many countries across the world have already enforced or are mulling similar bans.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Why Fields Medal winner Peter Scholze refuses to use AI",
+      "link": "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "AI systems are now producing proposed proofs for some of mathematics&apos; hardest problems. Fields Medal winner Peter Scholze says he has never typed a prompt. He explains why, and what he thinks the machines are missing.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+      "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "US President Donald Trump&apos;s warning comes as Republicans and Democrats continue to be at odds over a government spending plan, with a Friday deadline looming.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "India news: Bangladesh claims Indian drones violated its airspace",
+      "link": "https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was \"unacceptable.\" DW has the lastest.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "French billionaire Vincent Bollore slapped at opening of graft trial",
+      "link": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "The assailant appeared to reference an old dispute between the media tycoon and a former French prime minister after they fell out over a West African railway project.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Belgian murderer escapes prison by swapping clothes with teen daughter",
+      "link": "https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "A Belgian prisoner has been added to the country&apos;s \"most wanted\" list after she escaped prison during an unsupervised family visit. Her 15-year-old daughter has been taken for questioning.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
       "title": "Audi greenlights US plant amid German auto sector woes",
       "link": "https://www.dw.com/en/audi-greenlights-us-plant-amid-german-auto-sector-woes/a-80162698?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
@@ -503,91 +591,163 @@
       "tier": 2
     },
     {
-      "source": "DW Top Stories",
-      "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
-      "link": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Germany&apos;s foreign minister is visiting Beijing, with trade imbalances, access to rare earths and China&apos;s support for Russia dominating the agenda.",
+      "source": "Guardian World",
+      "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+      "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+      "publishedAt": "Tue, 08 Dec 2026 11:38:35 GMT",
+      "snippet": "Firehiwot, 20, a steeplechaser, found dead at her house in Addis Ababa, as police say husband has taken his own life The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplecha",
       "tier": 2
     },
     {
-      "source": "DW Top Stories",
-      "title": "Nigeria is declared free of Ebola virus, WHO confirms",
-      "link": "https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "The Nigerian government declared the country Ebola-free after 42 days had passed, the required monitoring period, without a new case of the disease.",
+      "source": "Guardian World",
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "publishedAt": "Tue, 08 Dec 2026 05:00:51 GMT",
+      "snippet": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah gov",
       "tier": 2
     },
     {
-      "source": "DW Top Stories",
-      "title": "Malaysia begins deporting 1,450 Myanmar nationals",
-      "link": "https://www.dw.com/en/malaysia-begins-deporting-1-450-myanmar-nationals/a-80155639?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Three Myanmar navy ships will carry people from a Malaysian naval base. Despite assurances that returns are voluntary, rights advocates say people sent back in an earlier operation were given no choice.",
+      "source": "Guardian World",
+      "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+      "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+      "publishedAt": "Fri, 04 Dec 2026 07:00:39 GMT",
+      "snippet": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife tr",
       "tier": 2
     },
     {
-      "source": "DW Top Stories",
-      "title": "Ukraine: Zelenskyy meets with UK&apos;s Andy Burnham in London",
-      "link": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians.",
+      "source": "Guardian World",
+      "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+      "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "publishedAt": "Thu, 03 Dec 2026 16:13:15 GMT",
+      "snippet": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage",
       "tier": 2
     },
     {
-      "source": "DW Top Stories",
-      "title": "Syria 2 years after Assad&apos;s ouster: Progress, but obstacles remain",
-      "link": "https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Two years after the end of the Assad dictatorship, Syria&apos;s new leadership has international recognition and reconstruction aid. But inside the country, problems with security, justice, politics and human rights remain.",
+      "source": "Guardian World",
+      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+      "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "publishedAt": "Thu, 03 Dec 2026 05:00:42 GMT",
+      "snippet": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles b",
       "tier": 2
     },
     {
-      "source": "DW Top Stories",
-      "title": "Germany: &apos;White Tiger&apos; online abuser gets over 9 years in jail",
-      "link": "https://www.dw.com/en/germany-white-tiger-online-abuser-gets-over-9-years-in-jail/a-80157407?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "A German-Iranian man has been convicted of abusing children and young people online, causing one to kill themselves.",
+      "source": "Guardian World",
+      "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+      "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+      "publishedAt": "Tue, 08 Dec 2026 10:24:55 GMT",
+      "snippet": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney has increased his control of Canada’s parliament after his Liberal party won two electoral districts in federal byelections, although a surprising loss in Montr",
       "tier": 2
     },
     {
-      "source": "DW Top Stories",
-      "title": "Malaysia confirms MH370 search has resumed",
-      "link": "https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "The search for the flight, which went missing over a decade ago, will be held over a period of 60 days. It is being carried out by a private US and UK-based firm with the understanding of the Malaysian government.",
+      "source": "Guardian World",
+      "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+      "link": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+      "publishedAt": "Mon, 07 Dec 2026 17:22:04 GMT",
+      "snippet": "Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the Everglades A Canadian pilot who recently dropped leaflets over Cuba’s capital while flying a small plane on Friday is said to be missing after a crash in the Florida Everglad",
       "tier": 2
     },
     {
-      "source": "DW Top Stories",
-      "title": "Germany news: Merz ally warns against backing far right in state vote",
-      "link": "https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "A top conservative says members of his CDU who vote for a far-right candidate in Saxony-Anhalt will be expelled. A court has handed down a verdict in the trial of a man accused of sadistic online crimes.",
+      "source": "Guardian World",
+      "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+      "link": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+      "publishedAt": "Mon, 07 Dec 2026 11:00:24 GMT",
+      "snippet": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive a",
       "tier": 2
     },
     {
-      "source": "DW Top Stories",
-      "title": "India: Supreme Court allows Bilkis Bano to join convicts&apos; appeals",
-      "link": "https://www.dw.com/en/india-supreme-court-allows-bilkis-bano-to-join-convicts-appeals/live-80154444?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "The top court allowed Bilkis Bano to be heard in the appeals of convicts granted bail, after she said she got no notice. Meanwhile the Congress has won most seats in Ladakh&apos;s first polls since the councils were expanded.",
+      "source": "Guardian World",
+      "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+      "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+      "publishedAt": "Sat, 05 Dec 2026 06:33:58 GMT",
+      "snippet": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and droppi",
       "tier": 2
     },
     {
-      "source": "DW Top Stories",
-      "title": "Thailand: PM Anutin faces no-confidence motion",
-      "link": "https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "The opposition has accused PM Anutin Charnvirakul of abusing power and manipulating the 2024 Senate elections.",
+      "source": "Guardian World",
+      "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+      "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+      "publishedAt": "Fri, 04 Dec 2026 18:38:47 GMT",
+      "snippet": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and",
       "tier": 2
     },
     {
-      "source": "DW Top Stories",
-      "title": "Gadi Eisenkot: A former IDF general and Israel&apos;s next prime minister",
-      "link": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Gadi Eisenkot looks set to take on Israel&apos;s top job. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.",
+      "source": "Guardian World",
+      "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+      "link": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+      "publishedAt": "Tue, 08 Dec 2026 04:47:01 GMT",
+      "snippet": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online South Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many customers believe wi",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
+      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+      "publishedAt": "Tue, 08 Dec 2026 01:19:54 GMT",
+      "snippet": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
+      "title": "North Korea calls on its citizens to crowdfund warship construction",
+      "link": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+      "publishedAt": "Mon, 07 Dec 2026 05:58:28 GMT",
+      "snippet": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of cit",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
+      "title": "Australia lags behind Asian trading partners in electrification, report finds",
+      "link": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+      "publishedAt": "Sun, 06 Dec 2026 14:01:00 GMT",
+      "snippet": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports are ",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "publishedAt": "Sat, 05 Dec 2026 13:01:34 GMT",
+      "snippet": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "publishedAt": "Tue, 08 Dec 2026 12:06:25 GMT",
+      "snippet": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling informati",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
+      "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+      "publishedAt": "Tue, 08 Dec 2026 09:26:48 GMT",
+      "snippet": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullo",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
+      "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
+      "link": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+      "publishedAt": "Tue, 08 Dec 2026 08:38:37 GMT",
+      "snippet": "Potential breach affecting Australia and New Zealand prompts Woolworths to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the second cyber-attack on th",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
+      "title": "WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
+      "publishedAt": "Tue, 08 Dec 2026 08:05:41 GMT",
+      "snippet": "Beloved 36-metre jarrah tree may need to be felled if experts deem structural damage from chainsaw attack too extensive Get our breaking news email , free app or daily news podcast The life of the vandalised 500-year-old King Jarrah remains hanging in the balance as structural en",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
+      "title": "Visits to BoM website halve since contentious redesign that cost $96.5m",
+      "link": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+      "publishedAt": "Tue, 08 Dec 2026 07:44:51 GMT",
+      "snippet": "Drop reflects people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Visits to the Bureau of Meteorology’s website h",
       "tier": 2
     }
   ]
