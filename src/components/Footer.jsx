@@ -52,7 +52,7 @@ export default function Footer() {
 
         {/* About */}
         <p className="footer-sub">
-          Analysis runs in your browser · URL scans request a screenshot from Microlink.io · AI analysis (optional) sends content to the provider you choose · Results are heuristic estimates only
+          Analysis runs in your browser · Optional URL screenshots use Microlink.io · AI analysis (optional) sends content to the provider you choose · Results are heuristic estimates only
         </p>
 
         {/* Capabilities */}

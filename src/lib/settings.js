@@ -16,6 +16,8 @@ export const DEFAULT_SETTINGS = {
   highContrast: false,
   customTrustedDomains: [],
   customBlockedDomains: [],
+  // Opt-in: fetching a page screenshot sends the scanned URL to Microlink.io
+  urlScreenshots: false,
 };
 
 function loadSettings() {

@@ -191,6 +191,7 @@ export default function InputSection({ inputData, onInputChange, onScan, onReset
                 </div>
               ) : inputData.type === 'url' ? (
                 <input
+                  id="url-input"
                   className={`text-input url-input ${validationError ? 'input-error' : ''}`}
                   type="url"
                   value={inputData.value}

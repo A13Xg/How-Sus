@@ -32,7 +32,7 @@ const SCAN_STEPS = [
   { id: 'meta',      label: 'Metadata',                       icon: '📋', detail: 'Fetching source metadata & headers…'  },
   { id: 'domain',    label: 'Domain Check',                   icon: '🌐', detail: 'TLD · HTTPS · age heuristic…'         },
   { id: 'content',   label: 'Content Scan',                   icon: '🔎', detail: 'Keywords · sentiment · dark patterns…' },
-  { id: 'duplicate', label: 'Dupe Detection',                 icon: '🔁', detail: 'Platform spread · similarity scoring…' },
+  { id: 'duplicate', label: 'Feed Match',                     icon: '🔁', detail: 'Related headlines in the corroboration feed…' },
   { id: 'timeline',  label: 'Timeline',                       icon: '📅', detail: 'Source freshness · verification timeline…' },
   { id: 'ai',        label: 'AI Analysis',                    icon: '🤖', detail: 'Story validity · confidence scoring…'  },
   { id: 'compile',   label: 'Compiling',                      icon: '✅', detail: 'Computing authenticity score…'         },
@@ -154,31 +154,31 @@ export default function VisualizationSection({ scanPhase, progress, currentStep,
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: isComplete ? 0.2 : 0 }}
             >
-              {/* Duplicate network */}
-              <div className="viz-sub-card">
-                <h3>Duplicate Detection Network</h3>
-                {isScanning || !showDuplicates ? (
-                  <SubCardSkeleton rows={5} />
-                ) : (
+              {/* Similar-source network — only when an analyzer returned real matches */}
+              {showDuplicates && (
+                <div className="viz-sub-card">
+                  <h3>Similar Sources</h3>
                   <Suspense fallback={<SubCardSkeleton rows={5} />}>
                     <NetworkGraph duplicates={results.duplicates} />
                     <p className="viz-sub-note">
                       {results.duplicates.length} similar source{results.duplicates.length !== 1 ? 's' : ''} found
                     </p>
                   </Suspense>
-                )}
-              </div>
+                </div>
+              )}
 
               {/* Verification timeline — hidden for image type (no timeline data) */}
               {inputType !== 'image' && (
                 <div className="viz-sub-card">
                   <h3>Verification Timeline</h3>
-                  {isScanning || !showTimeline ? (
+                  {isScanning ? (
                     <SubCardSkeleton rows={4} />
-                  ) : (
+                  ) : showTimeline ? (
                     <Suspense fallback={<SubCardSkeleton rows={4} />}>
                       <TimelineGraph events={results.timeline} />
                     </Suspense>
+                  ) : (
+                    <p className="viz-sub-note">No timeline events for this scan.</p>
                   )}
                 </div>
               )}

@@ -74,7 +74,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Evidence:** `fetch(\`https://api.microlink.io/?url=...\`)` runs unconditionally for URL scans.
 - **Recommended action:** Correct the footer and README wording. Whether to make the Microlink screenshot opt-in is a product decision, so it stays a recommendation.
 - **Plan:** Auto-fix the wording in PR. Opt-in screenshot: Recommend only.
-- **Status:** Partially fixed in cf139e8 (footer) and 3dd4d28 (README Privacy section). Deferred: making Microlink opt-in is a product decision
+- **Status:** Fixed. Footer in cf139e8, README in 3dd4d28; follow-up: Microlink screenshots are now opt-in (off by default, Settings → Privacy & Data)
 
 ### DEP-01: Vulnerable dependencies
 - **Severity:** High (1 critical, 9 high in total)
@@ -91,7 +91,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** framer-motion 12→15, eslint/@eslint/js 9→10. Both are majors with API or config changes. The animation changes can only be checked visually.
 - **Recommended action:** Apply in-range minor updates now. Try eslint 10 if peer dependencies allow it, and leave framer-motion 15 for a human to check visually.
 - **Plan:** In-range updates: Auto-fix. Majors: Recommend only, unless they verify cleanly.
-- **Status:** Partially fixed: in-range updates in bec35a5; ESLint 10 in 63d5755. Deferred: framer-motion 15 (major, animations can only be checked visually)
+- **Status:** Fixed: in-range updates in bec35a5; ESLint 10 in 63d5755; follow-up: framer-motion 15.0.2 (no breaking change applies; the score-gauge `strokeDashoffset` animation was checked in headless Chrome and renders the expected value)
 
 ### BUG-01: Feed entry fields never match, so freshness and source links are dead
 - **Severity:** Medium
@@ -174,7 +174,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** The "similar sources" list, engagement levels, timeline times and many cross-check "sources" are generated from a hash of the domain or from `Math.random()`. In the UI they look like real observations. For a tool about authenticity, this is misleading.
 - **Recommended action:** Label them clearly as simulated or illustrative, or remove them. That is a product decision.
 - **Plan:** Recommend only.
-- **Status:** Deferred: needs a product decision
+- **Status:** Fixed in follow-up: fabricated data removed rather than labelled. `generateDuplicates` and the random timeline are gone; URL cross-check entries now come only from measured signals (trusted list, HTTPS, suspicious domain/URL wording) and real feed matches (at least two shared content terms, no padding with unrelated headlines); text cross-check sources are named as heuristics; the timeline uses real feed timestamps; consistency is smoothed toward 50 on thin evidence
 
 ### PERF-01: 788 kB main bundle
 - **Severity:** Low
@@ -214,7 +214,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** More than 470 of the 517 commits on `main` are `chore(data): refresh corroboration feed`. The Reuters feed URL returns HTTP 404 on every run (`feedStatus`), yet the README advertises Reuters as a source.
 - **Recommended action:** Commit the feed to a separate data branch, or build it at deploy time. Replace or remove the Reuters source; which source to use is an editorial choice.
 - **Plan:** Recommend only. The docs are corrected to say Reuters is currently failing.
-- **Status:** Partially fixed at merge: the dead Reuters feed is replaced by The Guardian World RSS (tier 2) and the docs updated. Commit noise is still deferred (data-flow decision)
+- **Status:** Fixed: Reuters replaced by The Guardian World RSS at merge; follow-up: the feed is now fetched at build time by `deploy.yml` (every 12 h and on push) and `refresh-data.yml` is removed, so feed updates no longer create commits. The script refuses to overwrite the committed fallback snapshot with an empty feed
 
 ### DOC-01: README / wiki inaccuracies
 - **Severity:** Low
@@ -234,7 +234,7 @@ All 11 open PRs are Dependabot security or version bumps to `package-lock.json`.
 - **Description:** The README declares the MIT License, but no `LICENSE` file exists. GitHub reports `license: null`, so the code is legally "all rights reserved".
 - **Recommended action:** The owner adds a `LICENSE` file with their chosen licence and copyright line.
 - **Plan:** Recommend only (a legal decision). The README wording is adjusted and the broken badge removed.
-- **Status:** Deferred: the owner must choose and add a LICENSE. README wording corrected and broken badge removed (3dd4d28)
+- **Status:** Fixed in follow-up: MIT `LICENSE` added (the licence the README always declared), `license` field in `package.json`, README badge and section restored
 
 ### HYG-01: Stray `changes.bundle` in history
 - **Severity:** Info
@@ -280,6 +280,20 @@ Audit PR: #21 (`audit/7DEC`). Before is `main` at 8326303; after is the head of 
 | Preview smoke (`vite preview`) | n/a | `/` and `/data/corroboration-feed.json` return 200. Home, URL scan and text scan render with no page errors (headless Chromium) |
 | GitHub CI | none for PRs | `CI` (Node 20.19 and 22) and `CodeQL` green |
 
-Totals: 25 findings. 18 fixed (CI-02 and A11Y-01 at merge), 4 partially fixed (SEC-03, DEP-02, QUAL-02, CI-03) and 3 deferred to a human (QUAL-03, LIC-01, HYG-01). See each finding's Status line.
+Totals: 25 findings. 23 fixed (CI-02 and A11Y-01 at merge; SEC-03, DEP-02, QUAL-03, CI-03 and LIC-01 in the follow-up), 1 partially fixed (QUAL-02: helpers extracted, analyzers not split) and 1 informational with no action needed (HYG-01). See each finding's Status line.
 
 Additional observation from the screenshots: on text scans, the "Duplicate Detection Network" and "Verification Timeline" cards keep showing loading skeletons, because text results have no duplicates or timeline (`src/components/VisualizationSection.jsx`). This is cosmetic and left for a UX pass.
+
+### Follow-up (deferred items)
+
+Decisions taken by the maintainer's delegate: MIT licence; remove fabricated data rather than label it; build the feed at deploy time instead of committing it; make Microlink opt-in; upgrade framer-motion to 15.
+
+Further problems found and fixed while doing this:
+- The custom trusted / blocked domain lists in Settings were saved but never used by the analyzer. URL scans now honour them (a blocked entry wins).
+- The "Animations" setting did nothing. It now forces reduced motion app-wide through `MotionConfig`; on, it follows the OS preference.
+- The update-check interval setting did nothing. The check now repeats at the chosen interval.
+- Ctrl+K focused `#url-input`, which did not exist. The URL field now has that id.
+- URL scans flagged "Language formality" as critical from a few slug words (e.g. bbc.com). It is now informational unless the URL itself contains slang or shouting.
+- Feed matching no longer counts stop words or URL fragments (`www`, `com`, `html`) as topic matches.
+
+Verification: lint 0 problems, `npm test` 24/24, build OK, `npm audit` 0 vulnerabilities. Headless Chrome against `vite preview`: URL (trusted and suspicious), text scans and the Settings drawer render with no page errors; gauge offset matches the score; Escape in a field keeps results, Escape outside resets, Ctrl+K focuses the URL field. README screenshots re-captured.
