@@ -47,7 +47,7 @@ A: Image analysis with EXIF extraction and canvas operations can take 1-3 second
 A: The core analysis works offline. The corroboration feed (pre-loaded on app start), AI analysis (requires internet), and update checking (requires internet) do not.
 
 **Q: How is the corroboration feed updated?**
-A: A GitHub Actions job runs on schedule and fetches headlines from the BBC, NPR, PBS, Deutsche Welle and The Guardian RSS feeds. The result is committed to `public/data/corroboration-feed.json`. You can refresh it locally with `npm run refresh:data`.
+A: A GitHub Actions job runs on schedule and fetches headlines from the BBC, NPR, PBS, Deutsche Welle and The Guardian RSS feeds. The deploy workflow fetches them at build time every 12 hours and ships them as `public/data/corroboration-feed.json` (the committed copy is only a fallback snapshot). You can refresh it locally with `npm run refresh:data`.
 
 **Q: What keyboard shortcuts are available?**
 A: See [Keyboard Shortcuts](Keyboard-Shortcuts).

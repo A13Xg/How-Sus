@@ -7,6 +7,7 @@
 [![GitHub Pages](https://img.shields.io/badge/Live%20App-GitHub%20Pages-blue)](https://a13xg.github.io/How-Sus/)
 ![Node](https://img.shields.io/badge/node-%5E20.19%20%7C%7C%20%3E%3D22.12-339933?logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 | Home | URL scan |
 |------|----------|
@@ -94,8 +95,7 @@ No environment variables are needed for local development. The build reads `GITH
 |----------|---------|--------------|
 | `ci.yml` | push to `main`, pull requests | `npm ci`, lint, test, build, `npm audit --omit=dev` on Node 20.19 and 22 |
 | `codeql.yml` | push, pull requests, weekly | CodeQL code scanning (JavaScript) |
-| `deploy.yml` | push to `main`, after each successful feed refresh | Builds and deploys to GitHub Pages |
-| `refresh-data.yml` | every 12 h | Refreshes `public/data/corroboration-feed.json` |
+| `deploy.yml` | push to `main`, every 12 h | Fetches the latest corroboration feed, builds and deploys to GitHub Pages |
 
 Dependabot (`.github/dependabot.yml`) keeps npm packages and GitHub Actions up to date.
 
@@ -260,7 +260,10 @@ Measures how much supporting evidence was gathered:
 Tier-weighted corroboration system:
 - **Tier 1 (weight 1.0):** Reuters, AP, BBC, NPR, PBS, PolitiFact, Snopes, FactCheck.org, ABC Australia, Nature, Science
 - **Tier 2 (weight 0.75):** The Guardian, NYT, WaPo, Bloomberg, WSJ, Economist, DW, CNN, NBC, CBS, USA Today, The Atlantic, New Yorker
-- Score = `(Tier-weighted corroborating count / Total tier-weighted count) × 100`
+- Tier 3 (weight 0.5): HowSus's own heuristic signals
+- Score = `50 + 50 × (S − C) / (S + C + 2)`, where S and C are the tier-weighted totals of corroborating and conflicting entries. The `+ 2` pulls the score toward 50 when there is little evidence.
+
+Every cross-check entry comes from something HowSus measured (the trusted-domain list, HTTPS, suspicious domain or URL wording, claim structure in text) or from a real headline in the corroboration feed that shares at least two content terms with the input. HowSus does not invent sources, similarity matches or engagement figures, and it does not track cross-platform spread (that needs server-side APIs).
 
 ### Image Forensic Pipeline
 
@@ -294,14 +297,11 @@ Add your OpenAI or Google Gemini API key in the header to unlock AI-powered anal
 
 ## Static Data Refresh
 
-The corroboration feed is refreshed daily via GitHub Actions:
+The corroboration feed is fetched at build time. `deploy.yml` runs every 12 hours (and on every push to `main`), runs `scripts/refresh-corroboration-feed.mjs` and ships the result with the site, so feed updates no longer create commits.
 
-```yaml
-# .github/workflows/refresh-data.yml
-# Runs: scripts/refresh-corroboration-feed.mjs
-# Sources: BBC, NPR, PBS, Deutsche Welle and The Guardian RSS feeds
-# Output: public/data/corroboration-feed.json
-```
+- Sources: BBC, NPR, PBS, Deutsche Welle and The Guardian RSS feeds
+- Output: `public/data/corroboration-feed.json`
+- The copy committed in the repo is a fallback snapshot. It is used for local development and when every feed fails at build time; the script never overwrites it with an empty feed.
 
 To refresh manually:
 ```bash
@@ -337,7 +337,8 @@ npm run refresh:data
 ## Limitations & Disclaimer
 
 - **Heuristic analysis only** — not a substitute for professional fact-checking
-- **No real-time data** — corroboration feed is refreshed daily, not live
+- **No real-time data** — the corroboration feed is refreshed every 12 hours, not live
+- **Feed matches are related coverage, not verification** — a matching headline means the topic is being reported, not that a claim is true
 - **No backend verification** — domain age, WHOIS, and reverse image search are unavailable in static hosting
 - **AI is optional** — quality of AI analysis depends on model and content type
 - **Images and files analyzed locally**: image and file bytes are never uploaded (AI analysis only receives the file name)
@@ -348,7 +349,7 @@ All heuristic analysis runs in your browser and HowSus has no servers of its own
 
 | Feature | Sent to | What is sent |
 |---------|---------|--------------|
-| URL scan screenshot | `api.microlink.io` | The URL being scanned |
+| URL scan screenshot (off by default; Settings → Privacy & Data) | `api.microlink.io` | The URL being scanned |
 | Optional AI analysis | OpenAI or Google (your key) | The URL, first 600 chars of text, or the file name |
 | Update check | `api.github.com` | Nothing user-specific (public commits request) |
 
@@ -370,5 +371,5 @@ Please run `npm run lint`, `npm test` and `npm run build` before submitting. CI 
 
 ## License
 
-The project is intended to be MIT-licensed, but no `LICENSE` file has been committed yet. Until one is added, all rights are reserved by the author.
+[MIT](LICENSE)
 

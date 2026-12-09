@@ -26,7 +26,7 @@
  * }
  */
 import React, { useState, useCallback, useRef, useMemo, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence, MotionConfig } from 'framer-motion';
 import Header from './components/Header';
 import InputSection from './components/InputSection';
 import VisualizationSection from './components/VisualizationSection';
@@ -47,7 +47,12 @@ import useKeyboardShortcuts from './lib/useKeyboardShortcuts.js';
 import { analyzeFormality } from './lib/formalityAnalyzer.js';
 import { analyzeCode } from './lib/codeAnalyzer.js';
 import { normalizeHostname, hostMatchesAny, hasTld } from './lib/domain.js';
-import { normalizeFeedEntry, computeSourceFreshness } from './lib/feed.js';
+import {
+  computeSourceFreshness,
+  selectFeedEntries as selectFeedEntriesWithKeywords,
+  buildFeedTimeline,
+  smoothedConsistency,
+} from './lib/feed.js';
 import { validateInput } from './lib/validateInput.js';
 
 // ─── Constants ────────────────────────────────────────────────────────────────
@@ -227,7 +232,7 @@ const SCAN_STEPS = [
   'Checking domain reputation (TLD · HTTPS · age heuristic)…',
   'Running content analysis (keywords · sentiment · dark patterns)…',
   'Checking security headers and permissions…',
-  'Detecting duplicate content (platform spread · similarity scoring)…',
+  'Matching related headlines in the corroboration feed…',
   'Verifying timeline and source freshness…',
   'Analyzing content safety signals…',
   'Running AI story-validity analysis…',
@@ -309,127 +314,120 @@ function buildSources(domain, isTrusted, hasHttps, dateFrom, dateTo) {
 }
 
 /**
- * generateDuplicates — generates heuristic duplicate-detection entries with social media context.
- *
- * Each entry includes platform-specific post type, simulated engagement level, and the
- * reason the content was flagged as a match.
- *
- * NOTE: These are heuristic / simulated entries. In production, replace with calls to
- * content-fingerprinting APIs (e.g. Diffbot, GDELT, CrowdTangle) for actual cross-platform
- * spread detection.
- *
- * @param {string} domain - the scanned domain (used for deterministic seeding)
- * @returns {Array} enriched duplicate entries
+ * feedCorroboration — a corroborating cross-check entry for a matched feed
+ * headline. Confidence grows with the number of shared content terms.
  */
-function generateDuplicates(domain) {
-  const platforms = [
-    { name: 'Twitter / X',  postTypes: ['tweet', 'thread', 'repost', 'quote tweet'],  category: 'social',     searchBase: 'twitter.com' },
-    { name: 'Facebook',     postTypes: ['post', 'share', 'group post', 'page post'],   category: 'social',     searchBase: 'facebook.com' },
-    { name: 'Reddit',       postTypes: ['thread', 'comment', 'crosspost', 'link post'],category: 'forum',      searchBase: 'reddit.com' },
-    { name: 'Telegram',     postTypes: ['channel post', 'forwarded message', 'group'], category: 'messaging',  searchBase: 'telegram.org' },
-    { name: 'Instagram',    postTypes: ['post', 'story', 'reel', 'caption'],           category: 'social',     searchBase: 'instagram.com' },
-    { name: 'YouTube',      postTypes: ['video', 'short', 'community post'],           category: 'video',      searchBase: 'youtube.com' },
-    { name: 'TikTok',       postTypes: ['video', 'duet', 'stitch'],                    category: 'video',      searchBase: 'tiktok.com' },
-    { name: 'Mastodon',     postTypes: ['toot', 'boost', 'thread'],                    category: 'social',     searchBase: 'mastodon.social' },
-    { name: 'WhatsApp',     postTypes: ['forwarded message', 'group forward'],          category: 'messaging',  searchBase: null },
-    { name: 'Discord',      postTypes: ['message', 'announcement', 'embed link'],      category: 'messaging',  searchBase: 'discord.com' },
+function feedCorroboration(entry, idx) {
+  const terms = entry.matchedTerms || [];
+  const title = entry.title?.slice(0, 80) || '';
+  return {
+    source: entry.source || `Feed source ${idx + 1}`,
+    claim: `Related headline: "${entry.title}"`,
+    matchedText: entry.snippet ? entry.snippet.slice(0, 160) : entry.title,
+    evidence: [
+      `Feed headline: ${entry.title}`,
+      `Shared terms: ${terms.slice(0, 6).join(', ') || 'N/A'}`,
+      `Source: ${entry.source || 'curated feed'}`,
+      entry.date ? `Published: ${entry.date}` : 'Date unknown',
+      entry.url ? `Article URL: ${entry.url}` : null,
+    ].filter(Boolean),
+    confidence: Math.min(90, 50 + terms.length * 8),
+    note: 'Shares content terms with a headline in the corroboration feed (refreshed every 12 h). Related coverage, not proof of the claim.',
+    tier: entry.tier || getSourceTier(entry.source || ''),
+    searchUrl: `https://www.google.com/search?q=${encodeURIComponent(title)}`,
+    searchUrls: [
+      { url: `https://www.google.com/search?q=${encodeURIComponent(title)}`, label: 'Google Search' },
+      { url: `https://news.google.com/search?q=${encodeURIComponent(title)}&hl=en`, label: 'Google News' },
+      entry.url ? { url: entry.url, label: `Source: ${entry.source || 'Feed'}` } : null,
+      { url: `https://www.snopes.com/search/${encodeURIComponent(title.slice(0, 60))}/`, label: 'Snopes' },
+      { url: `https://www.politifact.com/search/?q=${encodeURIComponent(title.slice(0, 60))}`, label: 'PolitiFact' },
+    ].filter(Boolean),
+  };
+}
+
+/** Weighted consistency for a cross-check, smoothed toward 50 on thin evidence. */
+function crossCheckConsistency(corroborating, conflicting) {
+  const w = (list) => list.reduce((acc, e) => acc + tierWeight(e.tier || 3), 0);
+  return smoothedConsistency(w(corroborating), w(conflicting));
+}
+
+/**
+ * buildCrossCheckForUrl — cross-check entries for a URL scan.
+ *
+ * Every entry comes from a signal HowSus actually measured (trusted-domain
+ * list, HTTPS, suspicious domain or URL wording) or from a real headline in
+ * the corroboration feed. No outlet is named unless its content was matched.
+ */
+function buildCrossCheckForUrl({ domain, isTrusted, isSuspicious, hasHttps, pathKeywords, feedEntries = [], matchedKeywords = [] }) {
+  const corroborating = [];
+  const conflicting = [];
+  const q = encodeURIComponent(domain);
+  const reputationLinks = [
+    { url: `https://news.google.com/search?q=${q}&hl=en`, label: 'Google News' },
+    { url: `https://mediabiasfactcheck.com/?s=${q}`, label: 'Media Bias/Fact Check' },
+    { url: `https://www.snopes.com/search/${q}/`, label: 'Snopes' },
+    { url: `https://www.factcheck.org/?s=${q}`, label: 'FactCheck.org' },
   ];
-  const seed = hashString(domain);
-  const count = Math.min(6, Math.floor(((seed % 5) + 1)));
-
-  const matchReasons = [
-    'Identical headline phrasing detected (>90% token overlap)',
-    'Identical image hash matched across platforms',
-    'Core claim shares >80% token similarity',
-    'URL structure and metadata fingerprint match',
-    'Author attribution cross-referenced across platforms',
-    'Statistical claims and numerical data match',
-    'Publication timestamp within 1 hour of original appearance',
-    'Quoted text block reproduced verbatim',
-    'Domain alias / mirror site detected',
-  ];
-
-  const engagementLevels = [
-    { level: 'high',     label: 'High engagement',     detail: '1,000+ interactions (likes, shares, comments)' },
-    { level: 'moderate', label: 'Moderate engagement', detail: '100–1,000 interactions' },
-    { level: 'low',      label: 'Low engagement',      detail: 'Fewer than 100 interactions' },
-  ];
-
-  return Array.from({ length: count }, (_, i) => {
-    const platform  = platforms[(seed + i * 3) % platforms.length];
-    const postType  = platform.postTypes[(seed + i) % platform.postTypes.length];
-    const engObj    = engagementLevels[(seed + i * 7) % engagementLevels.length];
-    const reason    = matchReasons[(seed + i * 11) % matchReasons.length];
-    const matchPct  = Math.round(((seed + i * 17) % 30) + 60);
-    const daysAgo   = Math.round(((seed + i * 131) % 28) + 1);
-    const dateStr   = new Date(Date.now() - daysAgo * 86_400_000).toLocaleDateString();
-    const searchQ   = encodeURIComponent(`site:${platform.searchBase || platform.name.toLowerCase().replace(/[^a-z]/g, '')} "${domain}"`);
-
-    return {
-      url: platform.searchBase
-        ? `https://www.google.com/search?q=${searchQ}`
-        : null,
-      source: platform.name,
-      matchPercentage: matchPct,
-      date: dateStr,
-      daysAgo,
-      postType,
-      category: platform.category,
-      engagement: engObj.level,
-      engagementLabel: engObj.label,
-      engagementDetail: engObj.detail,
-      matchReason: reason,
-      context: `${platform.name} ${postType}: ${reason}. ${engObj.label} (${engObj.detail}) observed ${daysAgo} day${daysAgo !== 1 ? 's' : ''} ago.`,
-      searchUrl: platform.searchBase
-        ? `https://www.google.com/search?q=${searchQ}`
-        : null,
-    };
+  const signal = (source, claim, evidence, confidence, tier, note) => ({
+    source, claim, matchedText: `Domain: ${domain}`, evidence, confidence, note, tier,
+    searchUrl: `https://www.google.com/search?q=${encodeURIComponent(`"${domain}" reliability`)}`,
+    searchUrls: reputationLinks,
   });
-}
 
-/**
- * generateTimeline — generates a placeholder verification timeline.
- *
- * In production, replace each step with a real API timestamp:
- *  - "First appearance": earliest date from search index for the content hash
- *  - "Social media spread": earliest repost/share timestamp from social APIs
- *  - "Fact-check initiated": submission timestamp from fact-check API
- *  - "Analysis complete": current timestamp
- *
- * @param {string} domain - the scanned domain (used in the "First appearance" label)
- * @returns {Array<{label:string, detail:string, time:string}>}
- */
-function generateTimeline(domain) {
-  const steps = [
-    { label: 'First appearance', detail: `Detected on ${domain}` },
-    { label: 'Social media spread', detail: 'Shared across platforms' },
-    { label: 'Fact-check initiated', detail: 'Automated scan triggered' },
-    { label: 'Analysis complete', detail: 'Results compiled' },
-  ];
-  // Backfill timestamps evenly over the past few hours (placeholder)
-  return steps.map((s, i) => ({
-    ...s,
-    time: new Date(Date.now() - (steps.length - i) * 3_600_000 * (Math.random() * 12 + 1)).toLocaleString(),
-  }));
-}
-
-/**
- * hashString — 32-bit FNV-like integer hash of a string.
- *
- * Used to generate deterministic-but-varied heuristic data (e.g. which sources
- * appear in cross-check results) without relying on Math.random(), making the
- * output stable for the same domain across re-renders.
- *
- * @param {string} value - any string
- * @returns {number} non-negative 32-bit integer
- */
-function hashString(value) {
-  let hash = 0;
-  for (let i = 0; i < value.length; i += 1) {
-    hash = (hash << 5) - hash + value.charCodeAt(i);
-    hash |= 0; // Convert to 32-bit integer
+  if (isTrusted) {
+    corroborating.push(signal(
+      'Trusted-domain list',
+      `"${domain}" is on HowSus's list of established news, reference and government domains.`,
+      [`Domain: ${domain}`, 'Trusted list match: Yes (whole-label match)'],
+      85, 1, 'Built-in list check. Reputation of the outlet, not verification of this specific page.',
+    ));
   }
-  return Math.abs(hash);
+  if (hasHttps && !isSuspicious) {
+    corroborating.push(signal(
+      'Connection security',
+      'The page is served over HTTPS.',
+      ['Protocol: https:'],
+      60, 3, 'Weak signal: HTTPS is common on both reliable and unreliable sites.',
+    ));
+  }
+  if (isSuspicious) {
+    conflicting.push(signal(
+      'Suspicious-domain keywords',
+      `"${domain}" contains wording typical of clickbait or hoax domains.`,
+      [`Domain: ${domain}`, 'Suspicious domain keyword match: Yes'],
+      80, 2, 'Built-in keyword list check on the domain name.',
+    ));
+  }
+  if (pathKeywords) {
+    conflicting.push(signal(
+      'Sensational URL wording',
+      'The URL path contains sensational or clickbait keywords.',
+      ['Suspicious keyword found in URL path'],
+      70, 2, 'Built-in keyword list check on the URL path.',
+    ));
+  }
+  if (!hasHttps) {
+    conflicting.push(signal(
+      'Connection security',
+      'The page is served over plain HTTP.',
+      ['Protocol: http:'],
+      60, 3, 'HTTP-only pages can be altered in transit.',
+    ));
+  }
+  feedEntries.slice(0, 3).forEach((entry, idx) => corroborating.push(feedCorroboration(entry, idx)));
+
+  const consistencyScore = crossCheckConsistency(corroborating, conflicting);
+  logger.debug('URL cross-check complete', { domain, corroboratingCount: corroborating.length, conflictingCount: conflicting.length, consistencyScore });
+
+  return {
+    consistencyScore,
+    corroboratingCount: corroborating.length,
+    conflictingCount: conflicting.length,
+    corroborating,
+    conflicting,
+    matchedKeywords,
+    methodology: 'measured-domain-signals-and-feed-matches',
+  };
 }
 
 /**
@@ -440,204 +438,6 @@ function hashString(value) {
  */
 function normalizeSentence(sentence) {
   return sentence.replace(/\s+/g, ' ').trim();
-}
-
-/**
- * tokenizeText — converts text to a lowercased list of tokens for keyword matching.
- *
- * Strips URLs, punctuation, and short tokens, then limits to 48 tokens to keep
- * keyword matching O(n) regardless of input size.
- *
- * @param {string} value - any text input
- * @returns {string[]} array of lowercase tokens (length ≥ 3 characters, max 48)
- */
-function tokenizeText(value) {
-  return (value || '')
-    .toLowerCase()
-    .replace(/https?:\/\//g, ' ')  // Remove URL schemes before tokenising
-    .replace(/[^a-z0-9\s]/g, ' ')  // Strip punctuation, keep alphanumeric + spaces
-    .split(/\s+/)
-    .filter((token) => token.length >= 3)  // Skip very short tokens (noise)
-    .slice(0, 128);                        // Cap at 128 tokens for broader matching
-}
-
-/**
- * selectFeedEntriesWithKeywords — ranks corroboration feed entries by keyword overlap.
- *
- * Scores each feed entry by counting how many tokenized terms from `text` appear
- * in the entry's title or snippet. Returns the top-ranked entries (or a simple
- * head slice if no tokens match) along with the matched keyword set.
- *
- * @param {object|null} feedData         - parsed corroboration-feed.json (may be null)
- * @param {string}      text             - user input or domain string to match against
- * @param {number}      [limit=8]        - maximum number of entries to return
- * @returns {{ entries: Array, matchedKeywords: string[] }}
- */
-function selectFeedEntriesWithKeywords(feedData, text, limit = 10) {
-  const entries = Array.isArray(feedData?.entries) ? feedData.entries.map(normalizeFeedEntry) : [];
-  if (!entries.length) return { entries: [], matchedKeywords: [] };
-
-  const tokens = tokenizeText(text);
-  // If no usable tokens, fall back to first N entries (no ranking possible)
-  if (!tokens.length) return { entries: entries.slice(0, limit), matchedKeywords: [] };
-
-  const matchSet = new Set();
-  const scored = entries
-    .map((entry) => {
-      const hay = `${entry.title || ''} ${entry.snippet || ''}`.toLowerCase();
-      let overlap = 0;
-      for (const token of tokens) {
-        if (hay.includes(token)) { overlap++; matchSet.add(token); }
-      }
-      return { entry, overlap };
-    })
-    .filter((item) => item.overlap > 0)      // Discard entries with zero overlap
-    .sort((a, b) => b.overlap - a.overlap)   // Best matches first
-    .slice(0, limit)
-    .map((item) => item.entry);
-
-  return {
-    // Fall back to head slice when no overlap was found
-    entries: scored.length ? scored : entries.slice(0, limit),
-    matchedKeywords: [...matchSet].slice(0, 20),
-  };
-}
-
-function buildCrossCheckForUrl({ domain, isTrusted, isSuspicious, hasHttps, pathKeywords, feedEntries = [], matchedKeywords = [] }) {
-  const trustedPool = [
-    { source: 'Reuters', tier: 1, url: 'reuters.com' },
-    { source: 'AP News', tier: 1, url: 'apnews.com' },
-    { source: 'BBC News', tier: 1, url: 'bbc.com' },
-    { source: 'NPR', tier: 1, url: 'npr.org' },
-    { source: 'PBS NewsHour', tier: 1, url: 'pbs.org' },
-    { source: 'PolitiFact', tier: 1, url: 'politifact.com' },
-    { source: 'Snopes', tier: 1, url: 'snopes.com' },
-    { source: 'FactCheck.org', tier: 1, url: 'factcheck.org' },
-    { source: 'The Guardian', tier: 2, url: 'theguardian.com' },
-    { source: 'Bloomberg', tier: 2, url: 'bloomberg.com' },
-    { source: 'Deutsche Welle', tier: 2, url: 'dw.com' },
-  ];
-  const altPool = [
-    { source: 'Independent Blog', tier: 3 },
-    { source: 'Community Forum', tier: 3 },
-    { source: 'Social Media Thread', tier: 3 },
-    { source: 'Mirror Site', tier: 3 },
-  ];
-  const seed = hashString(domain);
-  const corroborating = [];
-  const conflicting = [];
-
-  // HTTPS is a domain reputation signal — counted in baselineCorroboration but
-  // not mentioned in cross-check claims as a signal of another source's credibility.
-  const baselineCorroboration = isTrusted ? 3 : isSuspicious ? 0 : 1;
-  const baseConflicts = isSuspicious ? 3 : pathKeywords ? 2 : 1;
-
-  // Domain reputation sub-factors (HTTPS, path keywords) feed into corroboration count
-  const domainBonus = hasHttps ? 1 : 0;
-  const corroboratingCount = Math.min(4, baselineCorroboration + domainBonus + (seed % 2));
-  const conflictingCount = Math.min(4, baseConflicts + (!hasHttps ? 1 : 0) + ((seed >> 1) % 2));
-
-  for (let i = 0; i < corroboratingCount; i += 1) {
-    const entry = trustedPool[(seed + i) % trustedPool.length];
-    const tier = entry.tier;
-    const confidence = 62 + ((seed + i * 7) % 34);
-    const query = `site:${entry.url} "${domain}"`;
-    corroborating.push({
-      source: entry.source,
-      claim: `Domain "${domain}" reporting patterns align with standards observed by ${entry.source}. Domain shows ${isTrusted ? 'trusted' : 'neutral'} reputation signals.`,
-      matchedText: `Domain: ${domain} | Trusted list: ${isTrusted ? 'Yes' : 'No'}`,
-      evidence: [
-        `Domain: ${domain}`,
-        `Trusted list match: ${isTrusted ? 'Yes' : 'No'}`,
-        `Suspicious patterns: ${isSuspicious ? 'Yes' : 'No'}`,
-        `Domain reputation tier: ${isTrusted ? 'known-trusted' : isSuspicious ? 'suspicious' : 'unknown'}`,
-      ],
-      confidence,
-      note: 'Heuristic domain reputation signal analysis.',
-      tier,
-      searchUrl: `https://www.google.com/search?q=${encodeURIComponent(query)}`,
-      searchUrls: [
-        { url: `https://www.google.com/search?q=${encodeURIComponent(`"${domain}" reliability site:${entry.url}`)}`, label: `Search ${entry.source}` },
-        { url: `https://news.google.com/search?q=${encodeURIComponent(domain)}&hl=en`, label: 'Google News' },
-        { url: `https://www.snopes.com/search/${encodeURIComponent(domain)}/`, label: 'Snopes' },
-        { url: `https://www.factcheck.org/?s=${encodeURIComponent(domain)}`, label: 'FactCheck.org' },
-      ],
-    });
-  }
-
-  feedEntries.slice(0, 3).forEach((entry, idx) => {
-    const tier = entry.tier || getSourceTier(entry.source || '');
-    const confidence = 68 + ((seed + idx * 17) % 23);
-    const title = entry.title?.slice(0, 80) || domain;
-    corroborating.push({
-      source: entry.source || `Feed source ${idx + 1}`,
-      claim: `Feed keyword overlap detected: "${entry.title}"`,
-      matchedText: entry.snippet ? entry.snippet.slice(0, 160) : entry.title,
-      evidence: [
-        `Feed headline: ${entry.title}`,
-        `Matched keywords: ${matchedKeywords.slice(0, 6).join(', ') || 'N/A'}`,
-        `Source: ${entry.source || 'curated feed'}`,
-        `Published: ${entry.date || 'unknown'}`,
-        entry.url ? `Source URL: ${entry.url}` : null,
-      ].filter(Boolean),
-      confidence,
-      note: 'Matched against static corroboration feed refreshed by GitHub Actions.',
-      tier,
-      searchUrl: `https://www.google.com/search?q=${encodeURIComponent(title)}`,
-      searchUrls: [
-        { url: `https://www.google.com/search?q=${encodeURIComponent(title)}`, label: 'Google Search' },
-        { url: `https://news.google.com/search?q=${encodeURIComponent(title)}&hl=en`, label: 'Google News' },
-        entry.url ? { url: entry.url, label: `Source: ${entry.source || 'Feed'}` } : null,
-        { url: `https://www.snopes.com/search/${encodeURIComponent(title.slice(0, 60))}/`, label: 'Snopes' },
-        { url: `https://www.politifact.com/search/?q=${encodeURIComponent(title.slice(0, 60))}`, label: 'PolitiFact' },
-      ].filter(Boolean),
-    });
-  });
-
-  for (let i = 0; i < conflictingCount; i += 1) {
-    const entry = altPool[(seed + i * 3) % altPool.length];
-    const confidence = 48 + ((seed + i * 11) % 37);
-    conflicting.push({
-      source: entry.source,
-      claim: `${entry.source} presents divergent framing for domain "${domain}". ${pathKeywords ? 'Clickbait URL patterns detected.' : 'Metadata inconsistencies found.'}`,
-      matchedText: pathKeywords
-        ? `URL path contains suspicious patterns. Domain: ${domain}`
-        : `Inconsistent publication metadata for domain: ${domain}`,
-      evidence: [
-        `Conflicting signal: ${pathKeywords ? 'Sensational URL path keywords' : 'Metadata inconsistency'}`,
-        `Domain age estimate: limited`,
-        `Suspicious patterns: ${isSuspicious ? 'Yes' : 'No'}`,
-        !hasHttps ? 'HTTP-only connection (risk signal for domain reputation)' : null,
-      ].filter(Boolean),
-      confidence,
-      note: pathKeywords ? 'Headline wording mismatch and sensational phrasing.' : 'Inconsistent publication metadata.',
-      tier: entry.tier,
-      searchUrl: `https://www.google.com/search?q=${encodeURIComponent(`"${domain}" fact check`)}`,
-      searchUrls: [
-        { url: `https://www.google.com/search?q=${encodeURIComponent(`"${domain}" fact check misinformation`)}`, label: 'Google Search' },
-        { url: `https://www.snopes.com/search/${encodeURIComponent(domain)}/`, label: 'Snopes' },
-        { url: `https://www.politifact.com/search/?q=${encodeURIComponent(domain)}`, label: 'PolitiFact' },
-        { url: `https://www.factcheck.org/?s=${encodeURIComponent(domain)}`, label: 'FactCheck.org' },
-        { url: `https://mediabiasfactcheck.com/?s=${encodeURIComponent(domain)}`, label: 'Media Bias/Fact Check' },
-      ],
-    });
-  }
-
-  const corrWeight = corroborating.reduce((acc, e) => acc + tierWeight(e.tier || 3), 0);
-  const totalWeight = [...corroborating, ...conflicting].reduce((acc, e) => acc + tierWeight(e.tier || 3), 0);
-  const consistencyScore = totalWeight > 0 ? Math.round((corrWeight / totalWeight) * 100) : 50;
-
-  logger.debug('URL cross-check complete', { domain, corroboratingCount: corroborating.length, conflictingCount: conflicting.length, consistencyScore });
-
-  return {
-    consistencyScore,
-    corroboratingCount: corroborating.length,
-    conflictingCount: conflicting.length,
-    corroborating,
-    conflicting,
-    matchedKeywords,
-    methodology: 'heuristic-domain-signal-analysis',
-  };
 }
 
 function buildCrossCheckForText(text, suspiciousMatches, hasQuotes, hasNumbers, feedEntries = [], matchedKeywords = []) {
@@ -666,15 +466,14 @@ function buildCrossCheckForText(text, suspiciousMatches, hasQuotes, hasNumbers, 
 
   sentences.forEach((claim, idx) => {
     const shortened = `${claim.slice(0, 120)}${claim.length > 120 ? '\u2026' : ''}`;
-    const confidenceBase = 55 + ((idx * 13 + claim.length) % 38);
+    const signalCount = [hasQuotes, hasNumbers, hasEntities, hasDates, hasByline].filter(Boolean).length;
+    const confidenceBase = Math.min(90, 45 + signalCount * 9);
     const isSuspicious = suspiciousMatches.some((kw) => claim.toLowerCase().includes(kw));
     const claimQuery = shortened.slice(0, 80);
 
-    if (!isSuspicious && (hasQuotes || hasNumbers || hasEntities || hasDates || idx % 3 !== 2)) {
-      const sourceOpts = ['NewsWire Digest', 'Fact-Check Archive', 'Public Statement Tracker', 'Event Record DB'];
-      const src = sourceOpts[idx % sourceOpts.length];
+    if (!isSuspicious && signalCount > 0) {
       corroborating.push({
-        source: src,
+        source: 'Claim structure (heuristic)',
         claim: shortened,
         matchedText: shortened,
         evidence: [
@@ -686,8 +485,8 @@ function buildCrossCheckForText(text, suspiciousMatches, hasQuotes, hasNumbers, 
           hasByline ? 'Author byline detected' : 'No byline found',
         ],
         confidence: confidenceBase,
-        note: 'Claim structure overlaps with factual reporting patterns.',
-        tier: getSourceTier(src),
+        note: 'Heuristic: the text has the structure of sourced reporting (quotes, figures, names, dates). This does not verify the claim; use the search links.',
+        tier: 3,
         searchUrl: `https://www.google.com/search?q=${encodeURIComponent(claimQuery)}`,
         searchUrls: [
           { url: `https://www.google.com/search?q=${encodeURIComponent(claimQuery)}`, label: 'Google Search' },
@@ -699,7 +498,7 @@ function buildCrossCheckForText(text, suspiciousMatches, hasQuotes, hasNumbers, 
         ],
       });
     } else {
-      const src = isSuspicious ? 'Misinformation Pattern Detector' : ['Forum Repost', 'Unverified Thread', 'Anonymous Digest'][idx % 3];
+      const src = isSuspicious ? 'Misinformation pattern (heuristic)' : 'Unsupported claim (heuristic)';
       const kwMatched = isSuspicious ? suspiciousMatches.filter((kw) => claim.toLowerCase().includes(kw)) : [];
       conflicting.push({
         source: src,
@@ -708,15 +507,15 @@ function buildCrossCheckForText(text, suspiciousMatches, hasQuotes, hasNumbers, 
           ? `Suspicious keywords found in: "${shortened.slice(0, 80)}…" — Matched: ${kwMatched.join(', ')}`
           : shortened,
         evidence: [
-          isSuspicious ? `Suspicious keywords matched: ${kwMatched.join(', ')}` : 'Unusual phrasing pattern',
+          isSuspicious ? `Suspicious keywords matched: ${kwMatched.join(', ')}` : 'No supporting structure found',
           !hasQuotes ? 'No direct quotes or citations' : 'Quotes present',
           `Sentence ${idx + 1} of ${sentences.length}`,
           isSuspicious ? `Full suspicious keyword list checked: ${suspiciousMatches.slice(0, 5).join(', ')}` : null,
         ].filter(Boolean),
-        confidence: Math.max(40, confidenceBase - 12),
+        confidence: isSuspicious ? Math.min(90, 55 + kwMatched.length * 10) : 45,
         note: isSuspicious
           ? `Flagged language matches known misinformation patterns: "${kwMatched.slice(0, 3).join('", "')}"`
-          : 'Unverified phrasing pattern detected.',
+          : 'No quotes, figures, names, dates or byline support this sentence.',
         tier: 3,
         searchUrl: `https://www.google.com/search?q=${encodeURIComponent(`fact check ${claimQuery.slice(0, 60)}`)}`,
         searchUrls: [
@@ -730,34 +529,7 @@ function buildCrossCheckForText(text, suspiciousMatches, hasQuotes, hasNumbers, 
     }
   });
 
-  feedEntries.slice(0, 3).forEach((entry, idx) => {
-    const tier = entry.tier || getSourceTier(entry.source || '');
-    const confidence = 63 + ((idx * 9 + (entry.title || '').length) % 28);
-    const title = entry.title?.slice(0, 80) || '';
-    corroborating.push({
-      source: entry.source || `Feed source ${idx + 1}`,
-      claim: `Feed match: "${entry.title}"`,
-      matchedText: entry.snippet ? entry.snippet.slice(0, 160) : entry.title,
-      evidence: [
-        `Matched feed headline: ${entry.title}`,
-        `Matched terms: ${matchedKeywords.slice(0, 6).join(', ') || 'N/A'}`,
-        `Feed source: ${entry.source || 'curated'}`,
-        entry.date ? `Published: ${entry.date}` : 'Date unknown',
-        entry.url ? `Article URL: ${entry.url}` : null,
-      ].filter(Boolean),
-      confidence,
-      note: 'Keyword terms appeared in curated static feed headlines.',
-      tier,
-      searchUrl: `https://www.google.com/search?q=${encodeURIComponent(title)}`,
-      searchUrls: [
-        { url: `https://www.google.com/search?q=${encodeURIComponent(title)}`, label: 'Google Search' },
-        { url: `https://news.google.com/search?q=${encodeURIComponent(title)}&hl=en`, label: 'Google News' },
-        entry.url ? { url: entry.url, label: `Source: ${entry.source || 'Feed'}` } : null,
-        { url: `https://www.snopes.com/search/${encodeURIComponent(title.slice(0, 50))}/`, label: 'Snopes' },
-        { url: `https://www.politifact.com/search/?q=${encodeURIComponent(title.slice(0, 50))}`, label: 'PolitiFact' },
-      ].filter(Boolean),
-    });
-  });
+  feedEntries.slice(0, 3).forEach((entry, idx) => corroborating.push(feedCorroboration(entry, idx)));
 
   if (corroborating.length === 0 && conflicting.length === 0) {
     conflicting.push({
@@ -773,13 +545,10 @@ function buildCrossCheckForText(text, suspiciousMatches, hasQuotes, hasNumbers, 
     });
   }
 
-  const corrWeight = corroborating.reduce((acc, e) => acc + tierWeight(e.tier || 3), 0);
-  const totalWeight = [...corroborating, ...conflicting].reduce((acc, e) => acc + tierWeight(e.tier || 3), 0);
-
   logger.debug('Text cross-check complete', { corroboratingCount: corroborating.length, conflictingCount: conflicting.length });
 
   return {
-    consistencyScore: totalWeight > 0 ? Math.round((corrWeight / totalWeight) * 100) : 50,
+    consistencyScore: crossCheckConsistency(corroborating, conflicting),
     corroboratingCount: corroborating.length,
     conflictingCount: conflicting.length,
     corroborating,
@@ -1134,12 +903,14 @@ function buildWebSecurityFindings(urlObj, domain, hasHttps) {
 }
 
 /** Analyze a URL and return a scanResults-shaped object. */
-function analyzeUrl(url, dateFrom, dateTo, feedData) {
+function analyzeUrl(url, dateFrom, dateTo, feedData, { customTrusted = [], customBlocked = [] } = {}) {
   try {
     const urlObj = new URL(url.startsWith('http') ? url : `https://${url}`);
     const domain = normalizeHostname(urlObj.hostname);
-    const isTrusted = hostMatchesAny(domain, TRUSTED_DOMAINS);
-    const isSuspicious = SUSPICIOUS_DOMAINS.some((d) => domain.includes(d));
+    // User-defined lists (Settings) extend the built-in ones; a blocked entry wins.
+    const isBlockedByUser = hostMatchesAny(domain, customBlocked);
+    const isTrusted = !isBlockedByUser && hostMatchesAny(domain, [...TRUSTED_DOMAINS, ...customTrusted]);
+    const isSuspicious = isBlockedByUser || SUSPICIOUS_DOMAINS.some((d) => domain.includes(d));
     const hasHttps = urlObj.protocol === 'https:';
     const pathKeywords = SUSPICIOUS_KEYWORDS.some((k) =>
       url.toLowerCase().includes(k.replace(/\s/g, '-'))
@@ -1173,8 +944,6 @@ function analyzeUrl(url, dateFrom, dateTo, feedData) {
     if (paramCount > 5) score -= 5;
     score = Math.max(5, Math.min(100, Math.round(score)));
 
-    const duplicates = generateDuplicates(domain);
-
     // Domain reputation value includes HTTPS as a sub-factor
     const domainReputationValue = isTrusted
       ? `Trusted source${!hasHttps ? ' · HTTP only (verify link)' : ' · HTTPS secured'}`
@@ -1191,7 +960,7 @@ function analyzeUrl(url, dateFrom, dateTo, feedData) {
       hasHttps,
       domainAgeDays,
       sources: buildSources(domain, isTrusted, hasHttps, dateFrom, dateTo),
-      duplicates,
+      duplicates: [],
       crossCheck,
       imageAnalysis: null,
       aiAnalysis: null,
@@ -1378,8 +1147,10 @@ function analyzeUrl(url, dateFrom, dateTo, feedData) {
         {
           label: 'Language formality',
           value: `${formalityResult.label} (${formalityResult.score}/100)`,
-          status: formalityResult.score >= 55 ? 'good' : formalityResult.score >= 35 ? 'warn' : 'bad',
-          explanation: 'Formal language patterns correlate with professional journalism. Highly informal text may indicate opinion or low-credibility content.',
+          // A URL slug is a handful of words: only real informal markers (slang,
+          // shouting) are worth a warning; otherwise the result is informational.
+          status: formalityResult.informalCount > 0 ? 'warn' : formalityResult.score >= 55 ? 'good' : 'info',
+          explanation: 'Formal language patterns correlate with professional journalism. A URL contains only a few words, so this is a weak signal unless the URL itself uses slang or shouting.',
           excerpt: formalityResult.details.slice(0, 3).join(' | ') || 'No notable formality markers found',
           dataPath: [
             `Analyzed URL path text for formality markers`,
@@ -1410,7 +1181,7 @@ function analyzeUrl(url, dateFrom, dateTo, feedData) {
       ],
       sentiment,
       darkPatterns: darkPatternsResult,
-      timeline: generateTimeline(domain),
+      timeline: buildFeedTimeline(feedEntries),
       error: null,
     };
   } catch (err) {
@@ -1929,7 +1700,7 @@ function analyzeText(text, feedData) {
     sentiment,
     readability,
     darkPatterns: darkPatternsResult,
-    timeline: [],
+    timeline: buildFeedTimeline(feedEntries),
     error: null,
   };
 }
@@ -3131,12 +2902,18 @@ function App() {
 
   // ── Update check ──────────────────────────────────────────────────────────
   useEffect(() => {
-    if (!settings.autoUpdateCheck) return;
-    checkForUpdates().then(({ hasUpdate: newVersion, latestSha: sha }) => {
+    if (!settings.autoUpdateCheck) return undefined;
+    let cancelled = false;
+    const run = () => checkForUpdates().then(({ hasUpdate: newVersion, latestSha: sha }) => {
+      if (cancelled) return;
       setHasUpdate(newVersion);
       setLatestSha(sha);
     });
-  }, [settings.autoUpdateCheck]);
+    run();
+    const minutes = Math.max(5, Number(settings.autoUpdateInterval) || 60);
+    const id = setInterval(run, minutes * 60_000);
+    return () => { cancelled = true; clearInterval(id); };
+  }, [settings.autoUpdateCheck, settings.autoUpdateInterval]);
 
   // ── Session persistence ───────────────────────────────────────────────────
   useEffect(() => {
@@ -3204,7 +2981,10 @@ function App() {
     let result;
     try {
       if (inputData.type === 'url') {
-        result = analyzeUrl(inputData.value, inputData.dateFrom, inputData.dateTo, sourceFeed);
+        result = analyzeUrl(inputData.value, inputData.dateFrom, inputData.dateTo, sourceFeed, {
+          customTrusted: settings.customTrustedDomains || [],
+          customBlocked: settings.customBlockedDomains || [],
+        });
       } else if (inputData.type === 'text') {
         result = analyzeText(inputData.value, sourceFeed);
       } else if (inputData.type === 'image' && inputData.file) {
@@ -3254,8 +3034,8 @@ function App() {
       logger.info('AI step skipped — no API key configured');
     }
 
-    // Attempt screenshot for URLs via Microlink.io (free, CORS-friendly)
-    if (result.type === 'url' && inputData.value) {
+    // Optional screenshot for URLs via Microlink.io (opt-in: sends the URL to a third party)
+    if (result.type === 'url' && inputData.value && settings.urlScreenshots) {
       // Validate URL is http/https before passing to external service
       let safeInputUrl = null;
       try {
@@ -3266,6 +3046,7 @@ function App() {
       } catch (err) { logger.debug('Invalid URL — skipping screenshot', { error: err?.message }); }
 
       if (safeInputUrl) {
+        result = { ...result, screenshotRequested: true };
         logger.info('Fetching URL screenshot via Microlink.io...');
         try {
           const mUrl = `https://api.microlink.io/?url=${encodeURIComponent(safeInputUrl)}&screenshot=true&meta=false&embed=screenshot.url`;
@@ -3306,7 +3087,7 @@ function App() {
     logger.info(`Scan complete — score: ${result.authenticityScore}`);
     setScanResults(result);
     setScanPhase('complete');
-  }, [inputData, aiConfig, isScanning, sourceFeed, setScanHistory, settings.scanHistorySize]);
+  }, [inputData, aiConfig, isScanning, sourceFeed, setScanHistory, settings.scanHistorySize, settings.customTrustedDomains, settings.customBlockedDomains, settings.urlScreenshots]);
 
   const resolvedProvider = resolveProvider(aiConfig.provider, aiConfig.apiKey);
   const detectedProvider = detectProviderFromApiKey(aiConfig.apiKey);
@@ -3361,7 +3142,8 @@ function App() {
 
   // ── Render ─────────────────────────────────────────────────────────────────
   return (
-    <>
+    // "Animations" off forces reduced motion everywhere; on follows the OS setting
+    <MotionConfig reducedMotion={settings.animations === false ? 'always' : 'user'}>
       <ThemeProvider settings={settings} />
       <SettingsPanel
         isOpen={settingsOpen}
@@ -3483,7 +3265,7 @@ function App() {
 
         <Footer />
       </div>
-    </>
+    </MotionConfig>
   );
 }
 

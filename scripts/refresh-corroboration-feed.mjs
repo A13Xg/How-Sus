@@ -107,6 +107,12 @@ async function main() {
   const results = await Promise.all(FEEDS.map(fetchFeed));
   const entries = results.flatMap((r) => r.entries);
 
+  // Never replace the existing snapshot with an empty feed (e.g. network outage)
+  if (entries.length === 0) {
+    console.error('All feeds failed; keeping the existing feed file.', results.map((r) => `${r.source}: ${r.error}`));
+    process.exit(1);
+  }
+
   const payload = {
     generatedAt: new Date().toISOString(),
     source: 'github-actions-static-refresh',

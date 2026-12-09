@@ -41,7 +41,7 @@ No Redux or Zustand. All state lives in `App.jsx` using React hooks:
 2. Start progress simulation (180ms intervals)
 3. Run analysis (`analyzeUrl` / `analyzeText` / `analyzeImage`)
 4. Optional AI analysis (`runAiAnalysis`)
-5. Optional URL screenshot (Microlink.io)
+5. Optional URL screenshot (Microlink.io; off by default, enabled in Settings → Privacy & Data)
 6. Persist to scan history
 7. Set results and complete
 

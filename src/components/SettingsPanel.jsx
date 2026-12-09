@@ -179,6 +179,12 @@ export default function SettingsPanel({ isOpen = false, settings, onUpdate, onRe
             {/* ── Privacy & Data ── */}
             <section className="settings-section">
               <h3>Privacy &amp; Data</h3>
+              <Toggle
+                id="urlScreenshots"
+                label="Page screenshots for URL scans (sends the URL to Microlink.io)"
+                checked={!!settings.urlScreenshots}
+                onChange={(v) => onUpdate('urlScreenshots', v)}
+              />
               <div className="settings-field">
                 <label className="settings-label" htmlFor="history-size">
                   Max scan history: {settings.scanHistorySize}

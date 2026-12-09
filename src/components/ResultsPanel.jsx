@@ -1523,7 +1523,11 @@ export default function ResultsPanel({ results, inputData, aiConfig, confidenceS
             id="screenshot-na"
           >
             <div className="screenshot-unavailable">
-              <p>📵 Screenshot unavailable — the Microlink.io free screenshot service could not capture this URL, or rate limit was reached.</p>
+              <p>
+                {results.screenshotRequested
+                  ? '📵 Screenshot unavailable — the Microlink.io free screenshot service could not capture this URL, or rate limit was reached.'
+                  : '📷 Page screenshots are off. Turn on "Page screenshots" in Settings → Privacy & Data to capture one via Microlink.io (this sends the URL to that service).'}
+              </p>
               <p>
                 <a href={`https://www.screenshotmachine.com?url=${encodeURIComponent(results.domain ? `https://${results.domain}` : '')}`} target="_blank" rel="noreferrer noopener">
                   Try Screenshot Machine ↗
