@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:32:42.124Z",
+  "generatedAt": "2026-12-09T00:44:04.109Z",
   "source": "github-actions-static-refresh",
   "feedStatus": [
     {
@@ -32,10 +32,74 @@
   "entries": [
     {
       "source": "BBC World",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 17:47:05 GMT",
+      "snippet": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
       "title": "Far right takes power in German state for first time since World War Two",
       "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 12:29:47 GMT",
-      "snippet": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "publishedAt": "Tue, 08 Dec 2026 16:56:50 GMT",
+      "snippet": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 18:58:15 GMT",
+      "snippet": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 19:15:56 GMT",
+      "snippet": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 17:18:43 GMT",
+      "snippet": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 15:16:32 GMT",
+      "snippet": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 19:31:06 GMT",
+      "snippet": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "North Koreans told to use app to donate for warships",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 04:19:33 GMT",
+      "snippet": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 16:42:33 GMT",
+      "snippet": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
       "tier": 1
     },
     {
@@ -52,30 +116,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "Tue, 08 Dec 2026 12:18:11 GMT",
       "snippet": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 10:17:17 GMT",
-      "snippet": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "North Koreans told to use app to donate for warships",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 04:19:33 GMT",
-      "snippet": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-      "tier": 1
-    },
-    {
-      "source": "BBC World",
-      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Tue, 08 Dec 2026 11:15:45 GMT",
-      "snippet": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
       "tier": 1
     },
     {
@@ -130,8 +170,16 @@
       "source": "BBC World",
       "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
       "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 23:00:49 GMT",
+      "publishedAt": "Tue, 08 Dec 2026 12:34:08 GMT",
       "snippet": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+      "tier": 1
+    },
+    {
+      "source": "BBC World",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "Tue, 08 Dec 2026 10:17:17 GMT",
+      "snippet": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
       "tier": 1
     },
     {
@@ -143,51 +191,75 @@
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 20:59:09 GMT",
-      "snippet": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "source": "NPR News",
+      "title": "It&apos;s the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+      "publishedAt": "Tue, 08 Dec 2026 19:00:54 -0500",
+      "snippet": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here&apos;s what they found.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-      "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 06 Dec 2026 22:51:59 GMT",
-      "snippet": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "source": "NPR News",
+      "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+      "publishedAt": "Tue, 08 Dec 2026 17:56:49 -0500",
+      "snippet": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "Watch: Destruction as tornadoes hit southern US states",
-      "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 06 Dec 2026 21:27:27 GMT",
-      "snippet": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "source": "NPR News",
+      "title": "&apos;NAZA&apos; filmmakers expose Israeli military&apos;s killing of civilians in Gaza",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+      "publishedAt": "Tue, 08 Dec 2026 15:34:56 -0500",
+      "snippet": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "What do Australian teenagers think of the social media ban one year on?",
-      "link": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Mon, 07 Dec 2026 11:51:28 GMT",
-      "snippet": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+      "source": "NPR News",
+      "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+      "publishedAt": "Tue, 08 Dec 2026 14:00:00 -0500",
+      "snippet": "This year&apos;s Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 06 Dec 2026 02:39:16 GMT",
-      "snippet": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "source": "NPR News",
+      "title": "Trump&apos;s EEOC overturns 1966 rule requiring companies to report workers&apos; race and sex",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+      "publishedAt": "Tue, 08 Dec 2026 13:31:00 -0500",
+      "snippet": "For six decades, the Equal Employment Opportunity Commission used employers&apos; demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
       "tier": 1
     },
     {
-      "source": "BBC World",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "Sun, 06 Dec 2026 13:04:25 GMT",
-      "snippet": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "source": "NPR News",
+      "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+      "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+      "publishedAt": "Tue, 08 Dec 2026 10:48:09 -0500",
+      "snippet": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people&apos;s patience.",
+      "tier": 1
+    },
+    {
+      "source": "NPR News",
+      "title": "Chinese chef&apos;s U.S. death sparks outrage in China as Asian stars pay tribute",
+      "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+      "publishedAt": "Tue, 08 Dec 2026 08:59:29 -0500",
+      "snippet": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+      "tier": 1
+    },
+    {
+      "source": "NPR News",
+      "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+      "publishedAt": "Tue, 08 Dec 2026 08:58:43 -0500",
+      "snippet": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
+      "tier": 1
+    },
+    {
+      "source": "NPR News",
+      "title": "A far-right party will lead a German state for the first time since the Nazi era",
+      "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+      "publishedAt": "Tue, 08 Dec 2026 07:29:28 -0500",
+      "snippet": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany&apos;s Ulrich Siegmund won as governor of Saxony-Anhalt. Germany&apos;s chancellor called it \"a profound turning point.\"",
       "tier": 1
     },
     {
@@ -199,235 +271,163 @@
       "tier": 1
     },
     {
-      "source": "NPR News",
-      "title": "A Supreme Court case tests the limits of a state&apos;s power over voter registration",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
-      "publishedAt": "Tue, 08 Dec 2026 05:00:00 -0500",
-      "snippet": "A Supreme Court case out of Arizona is testing the limits of states&apos; power to conduct mass purges of voter rolls and require U.S. citizenship documents when registering voters for federal elections.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Inside one company&apos;s plans to mass-produce nuclear power",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
-      "publishedAt": "Tue, 08 Dec 2026 05:00:00 -0500",
-      "snippet": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
-      "publishedAt": "Tue, 08 Dec 2026 05:00:00 -0500",
-      "snippet": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Trump celebrates Kennedy Center Honors that was moved across town",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
-      "publishedAt": "Tue, 08 Dec 2026 03:04:48 -0500",
-      "snippet": "President Donald Trump was in the audience Monday to help celebrate five recipients of the 49th annual Kennedy Center Honors, held at Capital One Arena in Washington.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Federal court blocks Trump administration&apos;s posting of unredacted &apos;USAID files&apos;",
-      "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
-      "publishedAt": "Mon, 07 Dec 2026 17:59:54 -0500",
-      "snippet": "That&apos;s how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "First images from NASA&apos;s Roman Space Telescope capture the universe like never before",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-      "publishedAt": "Mon, 07 Dec 2026 16:57:52 -0500",
-      "snippet": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
-      "publishedAt": "Mon, 07 Dec 2026 16:38:10 -0500",
-      "snippet": "The White House has confirmed reports that it plans to fund President Trump&apos;s D.C. arch with $300 million from a recent settlement with TikTok over children&apos;s privacy violations.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "How AOC&apos;s rise could offer a roadmap for a new generation of political outsiders",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-5946873/alexandria-ocasio-cortez-congress-dsa",
-      "publishedAt": "Mon, 07 Dec 2026 16:33:09 -0500",
-      "snippet": "Alexandria Ocasio-Cortez has set a template for how a political outsider can build influence within a system they want to change — one that could offer a roadmap for a crop of incoming DSA lawmakers.",
-      "tier": 1
-    },
-    {
-      "source": "NPR News",
-      "title": "How 23/5 stock trading could change the markets",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
-      "publishedAt": "Mon, 07 Dec 2026 16:13:50 -0500",
-      "snippet": "NPR&apos;s Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
+      "source": "PBS Headlines",
+      "title": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
+      "link": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia",
+      "publishedAt": "Tue, 08 Dec 2026 19:29:17 -0500",
+      "snippet": "The Republican-led Senate voted to effectively affirm the deal with Saudi Arabia, even as some critics argued that the nuclear agreement lacked adequate safeguards and could set the stage for a nuclear arms race in the Middle East. A joint resolution of disapproval Tuesday failed",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs",
-      "link": "https://www.pbs.org/newshour/politics/schumer-says-democrats-will-launch-new-majority-with-bills-on-stock-trading-healthcare-and-tariffs",
-      "publishedAt": "Mon, 07 Dec 2026 18:57:39 -0500",
-      "snippet": "The new majority also wants to \"stop funding that damn war, get people's gas prices lower, and get us out of that mess\" in Iran, Schumer told The Associated Press.",
+      "title": "Shamed for slow election results, California sped up vote counting this year. Here's how",
+      "link": "https://www.pbs.org/newshour/politics/shamed-for-slow-election-results-california-sped-up-vote-counting-this-year-heres-how",
+      "publishedAt": "Tue, 08 Dec 2026 19:18:36 -0500",
+      "snippet": "California election officials point to one thing that allowed nearly all counties to significantly speed up how fast they counted ballots after the November election: state funding.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "How friendly fire brought down a U.S. fighter jet near the Strait of Hormuz",
-      "link": "https://www.pbs.org/newshour/show/how-friendly-fire-brought-down-a-u-s-fighter-jet-near-strait-of-hormuz",
-      "publishedAt": "Mon, 07 Dec 2026 18:55:49 -0500",
-      "snippet": "We're learning more about the rescue of an F-16 fighter pilot whose jet was mistakenly shot down by another U.S. aircraft over the Persian Gulf. Nick Schifrin reports.",
+      "title": "House and Senate Republicans at odds over how to avoid government shutdown",
+      "link": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown",
+      "publishedAt": "Tue, 08 Dec 2026 18:55:39 -0500",
+      "snippet": "Congress is racing to avoid a government shutdown with just days left before federal funding runs out. House Republicans unveiled a short-term spending bill that would keep most of the government funded through mid-March. But lawmakers in the Senate are pursuing a broader deal. P",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Eisenkot moves to form new Israeli government, but Netanyahu not giving up",
-      "link": "https://www.pbs.org/newshour/show/eisenkot-moves-to-form-new-israeli-government-but-netanyahu-not-giving-up",
-      "publishedAt": "Mon, 07 Dec 2026 18:53:49 -0500",
-      "snippet": "Israel is one step closer to a government without its longest-serving prime minister after opposition leader Gadi Eisenkot announced he'd formed a government, setting up a confidence vote in parliament this week. Nick Schifrin reports.",
+      "title": "DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China",
+      "link": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china",
+      "publishedAt": "Tue, 08 Dec 2026 18:50:28 -0500",
+      "snippet": "The Department of Justice charged a Chinese CEO with smuggling powerful AI chips made by Nvidia into China, on behalf of the Singapore-based cloud computing company Megaspeed. It comes after news broke last month of Jensen Huang's affair with a former Megaspeed executive and alle",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "News Wrap: Supreme Court hears case on whether parents can challenge trans youth law",
-      "link": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-hears-case-on-whether-parents-can-challenge-trans-youth-law",
-      "publishedAt": "Mon, 07 Dec 2026 18:50:24 -0500",
-      "snippet": "In our news wrap Monday, the Supreme Court appeared open to allowing parents to challenge state policies involving transgender runaways, Britain's prime minister says the UK will begin supplying Ukraine with long-range cruise missiles, NASA released the first images from its Nanc",
+      "title": "News Wrap: Alexandria Ocasio-Cortez announces 2028 bid for Senate",
+      "link": "https://www.pbs.org/newshour/show/news-wrap-alexandria-ocasio-cortez-announces-2028-bid-for-senate",
+      "publishedAt": "Tue, 08 Dec 2026 18:45:48 -0500",
+      "snippet": "In our news wrap Tuesday, Rep. Alexandria Ocasio-Cortez will run for Chuck Schumer's Senate seat in 2028, New York officials are deploying more forces to patrol the subway system after the killing of a Chinese chef sparked concerns about public safety and the U.S. is ramping up e",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways",
-      "link": "https://www.pbs.org/newshour/show/beating-death-of-chinese-immigrant-chef-sparks-protests-for-justice-and-safer-nyc-subways",
-      "publishedAt": "Mon, 07 Dec 2026 18:45:31 -0500",
-      "snippet": "People in New York and around the world are demanding justice after the death of Jacky Liang, a 42-year-old chef who was brutally assaulted by a group of youths on the subway. Liang, an immigrant from China, died from his injuries on Friday. William Brangham reports and Amna Nawa",
+      "title": "How a Supreme Court case could make it harder to register to vote",
+      "link": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
+      "publishedAt": "Tue, 08 Dec 2026 18:40:29 -0500",
+      "snippet": "The Supreme Court heard arguments in a case that could allow states to add new restrictions to voter registration. At issue are provisions of Arizona's election law passed by the state's GOP-led legislature after President Trump's false claims about fraud in the 2020 election. Am",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Ukraine army chief says battlefield losses fell 25% after reinforcement changes",
-      "link": "https://www.pbs.org/newshour/world/ukraine-army-chief-says-battlefield-losses-fell-25-after-reinforcement-changes",
-      "publishedAt": "Mon, 07 Dec 2026 18:43:54 -0500",
-      "snippet": "The head of Ukraine's army said Sunday the country has reduced battlefield losses and stabilized parts of the front, while acknowledging that the embattled eastern Ukrainian city of Kostiantynivka remains the most difficult battleground.",
+      "title": "Why the cost of building new homes continues to surge",
+      "link": "https://www.pbs.org/newshour/show/why-the-cost-of-building-new-homes-continues-to-surge",
+      "publishedAt": "Tue, 08 Dec 2026 18:35:37 -0500",
+      "snippet": "A nationwide housing shortage has put homeownership out of reach for many Americans. One reason is the soaring cost of building new homes. Economics correspondent Paul Solman takes a closer look.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
-      "link": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch",
-      "publishedAt": "Mon, 07 Dec 2026 18:40:48 -0500",
-      "snippet": "The Trump administration has secretly tapped at least $300 million in settlement payments from TikTok and other defendants to fund the president's controversial makeover of Washington, including the White House ballroom and his proposed triumphal arch. That's according to a new r",
+      "title": "Blue wave gives Democrats new power in state politics",
+      "link": "https://www.pbs.org/newshour/show/blue-wave-gives-democrats-new-power-in-state-politics",
+      "publishedAt": "Tue, 08 Dec 2026 18:30:56 -0500",
+      "snippet": "Democrats' sweeping midterm victories weren't limited to Washington. The blue wave reached state capitals nationwide, dramatically shifting the balance of power. What will Democrats do with this newfound power? And what could it mean for the policies that shape Americans' daily l",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Tamara Keith and Amy Walter on Schumer's retirement plan",
-      "link": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-schumers-retirement-plan",
-      "publishedAt": "Mon, 07 Dec 2026 18:35:10 -0500",
-      "snippet": "NPR's Tamara Keith and Amy Walter of the Cook Political Report with Amy Walter join Amna Nawaz to discuss the latest political news, including Senate Democratic Leader Chuck Schumer announcing that he'll retire at the end of his term, the race to avert a government shutdown as Fr",
+      "title": "As space weapons fuel a new arms race, Chinese test alarms U.S.",
+      "link": "https://www.pbs.org/newshour/show/as-space-weapons-fuel-a-new-arms-race-chinese-test-alarms-u-s",
+      "publishedAt": "Tue, 08 Dec 2026 18:25:26 -0500",
+      "snippet": "The Chinese government is believed to be testing a space-based weapon system that could potentially threaten U.S. national security. China's latest move, which comes as the U.S. and Russia work to develop their own space-based weapons, signals another consequence in the space arm",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "U.S. aid cuts threaten HIV treatment and research in South Africa",
-      "link": "https://www.pbs.org/newshour/show/u-s-aid-cuts-threaten-hiv-treatment-and-research-in-south-africa",
-      "publishedAt": "Mon, 07 Dec 2026 18:30:02 -0500",
-      "snippet": "The Trump administration's cuts to foreign aid have had far-reaching consequences. In South Africa, nearly eight million people are living with HIV, more than in any other country. The cuts are disrupting efforts to treat patients and prevent new infections. They're also threaten",
+      "title": "Ballet's intense demands drive new focus on dancers' mental and physical health",
+      "link": "https://www.pbs.org/newshour/show/ballets-intense-demands-drive-new-focus-on-dancers-mental-and-physical-health",
+      "publishedAt": "Tue, 08 Dec 2026 18:20:09 -0500",
+      "snippet": "Across the sports world, elite athletes like Naomi Osaka, Simone Biles, and Michael Phelps have spoken publicly about the toll competing at such high levels takes on one's mind and body. It's also now part of the ballet world. Senior arts correspondent Jeffrey Brown visited a new",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "How Joplin rebuilt stronger and safer after devastating tornado",
-      "link": "https://www.pbs.org/newshour/show/how-joplin-rebuilt-stronger-and-safer-after-devastating-tornado",
-      "publishedAt": "Mon, 07 Dec 2026 18:25:47 -0500",
-      "snippet": "In 2011, Joplin, Missouri, was devastated by one of the nation's most destructive and deadliest tornadoes. With about $3 billion in property damage, it was also one of the costliest. But today, Joplin has become a model for how cities can rebuild following natural disasters. Jeff",
+      "title": "Syria faces multiple crises and slow progress two years after Assad's regime ended",
+      "link": "https://www.pbs.org/newshour/world/syria-faces-multiple-crises-and-slow-progress-two-years-after-assads-regime-ended",
+      "publishedAt": "Tue, 08 Dec 2026 18:18:55 -0500",
+      "snippet": "Two years after Assad's fall, Syria is facing multiple crises, from sectarian tensions to Israeli incursions, crumbling infrastructure and a deteriorating economy despite the lifting of Western sanctions.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "U.S. temporarily halts avocado inspections in western Mexico over protests",
-      "link": "https://www.pbs.org/newshour/world/u-s-temporarily-halts-avocado-inspections-in-western-mexico-over-protests",
-      "publishedAt": "Mon, 07 Dec 2026 17:18:03 -0500",
-      "snippet": "The United States has once again indefinitely suspended avocado inspections in Mexico's prime avocado-growing region due to security concerns, effectively reducing avocado exports to the U.S. to a trickle.",
+      "title": "There is a term for the fatigue people of color feel over persistent racism in the U.S.",
+      "link": "https://www.pbs.org/newshour/nation/there-is-a-term-for-the-fatigue-people-of-color-feel-over-persistent-racism-in-the-u-s",
+      "publishedAt": "Tue, 08 Dec 2026 18:03:04 -0500",
+      "snippet": "\"Racial battle fatigue\" is a cumulative mental, emotional and physical toll of encountering racism repeatedly, researchers say.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Two Cleveland Guardians pitchers convicted in gambling conspiracy",
-      "link": "https://www.pbs.org/newshour/nation/two-cleveland-guardians-pitchers-convicted-in-gambling-conspiracy",
-      "publishedAt": "Mon, 07 Dec 2026 17:13:02 -0500",
-      "snippet": "Cleveland Guardians pitcher Emmanuel Clase has been convicted of conspiring with sports gamblers by purposely throwing certain pitches outside the strike zone while pitcher Luis Ortiz was convicted on a money laundering count but acquitted of other conspiracy charges.",
+      "title": "Lawsuit says ChatGPT helped Canada school shooter avoid detection as she plotted killings",
+      "link": "https://www.pbs.org/newshour/world/lawsuit-says-chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-killings",
+      "publishedAt": "Tue, 08 Dec 2026 17:37:54 -0500",
+      "snippet": "Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada's history.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
-      "link": "https://www.pbs.org/newshour/world/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida",
-      "publishedAt": "Mon, 07 Dec 2026 16:30:35 -0500",
-      "snippet": "The U.S. decision stems from a major diplomatic falling-out between the countries since President Donald Trump returned to office.",
+      "title": "One of the men accused in Tasia Fortune's death is released over lack of evidence",
+      "link": "https://www.pbs.org/newshour/nation/one-of-the-men-accused-in-tasia-fortunes-death-is-released-over-lack-of-evidence",
+      "publishedAt": "Tue, 08 Dec 2026 17:24:39 -0500",
+      "snippet": "A judge in Mississippi ordered the release of one of three Black men charged in the hanging of a Black woman found in a tree this summer, issuing the decision after a prosecutor said Tuesday there wasn't enough evidence to move forward for now.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Congress poised to vote on aviation safety reforms to prevent another D.C. midair collision",
-      "link": "https://www.pbs.org/newshour/nation/congress-poised-to-vote-on-aviation-safety-reforms-to-prevent-another-d-c-midair-collision",
-      "publishedAt": "Mon, 07 Dec 2026 16:17:22 -0500",
-      "snippet": "All military and civilian aircraft flying in crowded airspace would be required to be equipped with systems that help pilots locate nearby aircraft — except for high-security missions — under a compromise bill that key lawmakers in Congress announced on Monday.",
+      "title": "WATCH LIVE: Speaker Emerita Nancy Pelosi gives farewell speech on the House floor",
+      "link": "https://www.pbs.org/newshour/politics/watch-live-speaker-emerita-nancy-pelosi-gives-farewell-speech-on-the-house-floor",
+      "publishedAt": "Tue, 08 Dec 2026 16:37:57 -0500",
+      "snippet": "On Tuesday, the California Democrat will deliver her farewell speech on the House floor.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
-      "link": "https://www.pbs.org/newshour/world/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years",
-      "publishedAt": "Mon, 07 Dec 2026 16:01:43 -0500",
-      "snippet": "The renewed search began Sunday and will be carried out intermittently for 60 days in the southern Indian Ocean by a deep-sea search vessel.",
+      "title": "NYPD and National Guard increase subway presence after fatal attack on Chinese chef",
+      "link": "https://www.pbs.org/newshour/nation/nypd-and-national-guard-increase-subway-presence-after-fatal-attack-on-chinese-chef",
+      "publishedAt": "Tue, 08 Dec 2026 16:18:15 -0500",
+      "snippet": "New York has expanded its police and National Guard presence in the city's subway system following the beating death of a Chinese chef, officials announced Tuesday as anger and sympathy over the killing reverberated across the globe.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case",
-      "link": "https://www.pbs.org/newshour/nation/new-york-gunman-showed-no-mercy-in-killing-10-black-people-prosecutor-says-in-death-penalty-case",
-      "publishedAt": "Mon, 07 Dec 2026 15:57:03 -0500",
-      "snippet": "Jurors have heard opening statements in the hate crimes trial of a man who is already serving a life prison sentence for killing 10 Black people at a western New York grocery store in 2022.",
+      "title": "Nvidia and China agreed to 'non-public' conditions for key technology, testimony shows",
+      "link": "https://www.pbs.org/newshour/politics/nvidia-and-china-agreed-to-non-public-conditions-for-key-technology-testimony-shows",
+      "publishedAt": "Tue, 08 Dec 2026 16:12:14 -0500",
+      "snippet": "Nvidia agreed to \"non-public\" conditions with Chinese regulators in order to get them to approve a key deal for the U.S. company, according to a transcript of congressional testimony from the company's top lawyer that was released Monday.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
-      "link": "https://www.pbs.org/newshour/nation/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-world-war-ii-has-died",
-      "publishedAt": "Mon, 07 Dec 2026 15:03:13 -0500",
-      "snippet": "Thomas Begay, one of the last surviving Navajo Code Talkers who used their language to communicate military secrets during World War II, has died",
+      "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+      "link": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+      "publishedAt": "Tue, 08 Dec 2026 15:47:32 -0500",
+      "snippet": "The Federal Reserve is nearly certain to lift its key interest rate this week and will likely signal at least one additional rate hike to come next year to combat worsening inflation.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "WATCH: Trump bestows Kennedy Center Honors Medallions on this year's awardees",
-      "link": "https://www.pbs.org/newshour/politics/watch-live-trump-bestows-kennedy-center-honors-medallions-on-this-years-awardees",
-      "publishedAt": "Mon, 07 Dec 2026 15:00:57 -0500",
-      "snippet": "On Monday, in an arena a couple of miles away from the center, the president is set to celebrate the artists receiving the 2026 Kennedy Center Honors.",
+      "title": "LISTEN LIVE: Supreme Court considers 3rd-country deportations under Trump",
+      "link": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump",
+      "publishedAt": "Tue, 08 Dec 2026 15:38:29 -0500",
+      "snippet": "About 30,000 people have been deported to countries other than their own since President Donald Trump returned to the White House last year. The Supreme Court is set to hear arguments Wednesday on the practice, which is a key piece of his administration's deportation strategy.",
       "tier": 1
     },
     {
       "source": "PBS Headlines",
-      "title": "WATCH: NASA unveils Nancy Grace Roman Space Telescope's first images of the cosmos",
-      "link": "https://www.pbs.org/newshour/science/watch-live-nasa-unveils-nancy-grace-roman-space-telescopes-first-images-of-the-cosmos",
-      "publishedAt": "Mon, 07 Dec 2026 14:53:16 -0500",
-      "snippet": "A stunning new view of a familiar nebula. Hundreds of millions of glittering stars at the heart of the Milky Way. A cosmic web of distant galaxies held together by dark matter. These are among the first images NASA released Monday from its cutting-edge Nancy Grace Roman Space Tel",
-      "tier": 1
-    },
-    {
-      "source": "PBS Headlines",
-      "title": "Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything'",
-      "link": "https://www.pbs.org/newshour/arts/golden-globes-snubs-and-surprises-from-tom-cruise-to-you-can-see-everything",
-      "publishedAt": "Mon, 07 Dec 2026 14:46:27 -0500",
-      "snippet": "The Golden Globe nominations have their share of snubs and surprises. Tom Cruise and Emily Blunt received nods for their roles in \"Digger\" and \"Disclosure Day.\" Robert Pattinson was overlooked for several films but recognized for \"Primetime.\"",
+      "title": "LISTEN: Supreme Court hears RNC appeal over Arizona citizenship proof and voter-roll purges",
+      "link": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges",
+      "publishedAt": "Tue, 08 Dec 2026 15:04:59 -0500",
+      "snippet": "The Supreme Court wrestled Tuesday with a strict Arizona law that requires proof of citizenship for voter registration and voter-roll purges aimed at noncitizens, including close to an election.",
       "tier": 1
     },
     {
@@ -440,10 +440,90 @@
     },
     {
       "source": "DW Top Stories",
+      "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+      "link": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it that protests could escalate into a wider, more dangerous conflict?",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
+      "link": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "A Russian social media channel has leaked documents on Senegal&apos;s military cooperation with France. This could further divide political rivals and deepen the domestic crisis.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Is the North Korea-Russia alliance on the rocks?",
+      "link": "https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Reports of a complete rift between Moscow and Pyongyang may be overblown, but changes on the battlefield in Ukriane mean the alliance may hold less appeal.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Germany treads carefully in &apos;de-risking&apos; China partnership",
+      "link": "https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "For Europe and Germany, China is a critical, but risky, trade and technology partner. A delicate balancing act is underway between protecting markets and not pushing Chinese partners too hard.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "What Barrow&apos;s third term means for Gambia",
+      "link": "https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Ten years since he ousted longtime ruler Yahya Jammeh, President Adama Barrow is now a firm part of the establishment. His third term could reshape Gambian politics as challenges such as youth unemployment persist.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "AfD in power: What their rule will mean for Saxony-Anhalt",
+      "link": "https://www.dw.com/en/afd-in-power-what-their-rule-will-mean-for-saxony-anhalt/a-80164897?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "The small eastern state of Saxony-Anhalt is now making history as the AfD takes over the government. What do they want to change?",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Who owns what? Humboldt Forum explores responsibility issues",
+      "link": "https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Amid complex restitution debates, Berlin&apos;s Humboldt Forum launches reflections on ownership with its new thematic focus, \"Mine. Yours. Ours!?.\"",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Serbia: Muted presidential race after a political earthquake",
+      "link": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Just weeks after the sweeping change brought by the Student List&apos;s victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Pakistan attacks Afghan site after terror attack on mine project",
+      "link": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Pakistan says it has killed dozens of militants in an overnight strike in Afghanistan&apos;s Nimroz province. The attack comes after Islamabad blamed an assault on a mining site in Balochistan on Afghanistan-based militants.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
+      "title": "Ethiopian athlete, 20, dies with husband named as suspect",
+      "link": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-top-1022-rdf",
+      "publishedAt": null,
+      "snippet": "Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspect in the case. Gesese&apos;s death comes amid increasing concern over the killing of female athletes in East Africa in recent years.",
+      "tier": 2
+    },
+    {
+      "source": "DW Top Stories",
       "title": "Germany&apos;s AfD becomes first far-right party to lead a state since WWII",
       "link": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
-      "snippet": "In the second round of voting, Ulrich Siegmund became Germany&apos;s first far-right state premier since the defeat of Nazism in 1945. Follow DW.",
+      "snippet": "In the second round of voting, Ulrich Siegmund became Germany&apos;s first far-right state premier since the Nazis were defeated in 1945. Follow DW.",
       "tier": 2
     },
     {
@@ -472,10 +552,10 @@
     },
     {
       "source": "DW Top Stories",
-      "title": "Ukraine: Zelenskyy says US &apos;pressure&apos; on Russia can stop the war",
-      "link": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-top-1022-rdf",
+      "title": "Ukraine updates: Zelenskyy, Finnish PM host civil defense summit",
+      "link": "https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
-      "snippet": "Speaking in London, Zelenskyy said Russia is the \"weakest\" it has been on the battlefield in years. On Tuesday, the Ukrainian president headed for Finland to host an international security summit. DW has the latest.",
+      "snippet": "Zelenskyy and Finnish PM Petteri Orpo hosted a civil defense summit in Helsinki where European nations and NGOs on pledged more than €100 million. Meanwhile, Ukraine will crack down on draft dodgers. DW has the latest.",
       "tier": 2
     },
     {
@@ -507,95 +587,15 @@
       "title": "India news: Bangladesh claims Indian drones violated its airspace",
       "link": "https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-top-1022-rdf",
       "publishedAt": null,
-      "snippet": "Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was \"unacceptable.\" DW has the lastest.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "French billionaire Vincent Bollore slapped at opening of graft trial",
-      "link": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "The assailant appeared to reference an old dispute between the media tycoon and a former French prime minister after they fell out over a West African railway project.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Belgian murderer escapes prison by swapping clothes with teen daughter",
-      "link": "https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "A Belgian prisoner has been added to the country&apos;s \"most wanted\" list after she escaped prison during an unsupervised family visit. Her 15-year-old daughter has been taken for questioning.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Audi greenlights US plant amid German auto sector woes",
-      "link": "https://www.dw.com/en/audi-greenlights-us-plant-amid-german-auto-sector-woes/a-80162698?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Audi CEO Gernot Döllner had announced the plant in Georgia alongside US President Donald Trump at a rally, drawing criticism. At the same time, Audi proposed to continue production at its German Neckarsulm factory.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "China condemns killing of immigrant chef Liang Jie Cai in New York",
-      "link": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Liang, also known as Jacky, was allegedly attacked by youths in New York&apos;s subway while coming home from a restaurant shift. Beijing has called for justice for the 42-year-old Chinese citizen.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Will Balochistan militancy harm Pakistan&apos;s foreign investment push?",
-      "link": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Pakistani authorities want to attract more investors to mining and infrastructure projects, but a recent militant attack has provided a grim reminder of security risks.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Roya Karimi: From child bride to top bodybuilder",
-      "link": "https://www.dw.com/en/roya-karimi-from-child-bride-to-top-bodybuilder/a-80159770?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "In Afghanistan, Roya Karimi escaped a forced marriage. In Norway, she&apos;s built a new life for herself, encouraging Afghan women to strive for freedom and pursue their dreams.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Why music is good for the brain",
-      "link": "https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "The \"Notes and Neurons\" concert series explores how music can support brain health, emotional connection and even prevent disease. Researchers hope to gain new insights with the help of audiences.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Far-right AfD takes aim at Germany&apos;s Holocaust remembrance culture",
-      "link": "https://www.dw.com/en/far-right-afd-takes-aim-at-germany-s-holocaust-remembrance-culture/a-80159376?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Germany has long sought to remember Nazi-era crimes to avert future atrocities. But as the far-right Alternative for Germany (AfD) gains clout, historians, survivors and minority groups say the past is being questioned.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Europe drives global arms sales to a record high",
-      "link": "https://www.dw.com/en/europe-drives-global-arms-sales-to-a-record-high/a-80158880?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Every European arms maker in a global top 100 ranking increased its military sales in 2025. Meanwhile, two US firms focused on military AI made their debut to the list of weapon makers grew faster than any other company.",
-      "tier": 2
-    },
-    {
-      "source": "DW Top Stories",
-      "title": "Taliban crackdown forces Afghan women into informal jobs",
-      "link": "https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131?maca=en-rss-en-top-1022-rdf",
-      "publishedAt": null,
-      "snippet": "Millions of Afghan women face shrinking opportunities under Taliban rule. Yet, some are building livelihoods through handicrafts, carpet weaving and small businesses to support their families.",
+      "snippet": "Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was \"unacceptable.\"",
       "tier": 2
     },
     {
       "source": "Guardian World",
       "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
       "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-      "publishedAt": "Tue, 08 Dec 2026 11:38:35 GMT",
-      "snippet": "Firehiwot, 20, a steeplechaser, found dead at her house in Addis Ababa, as police say husband has taken his own life The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplecha",
+      "publishedAt": "Tue, 08 Dec 2026 12:40:52 GMT",
+      "snippet": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplech",
       "tier": 2
     },
     {
@@ -634,8 +634,8 @@
       "source": "Guardian World",
       "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
       "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-      "publishedAt": "Tue, 08 Dec 2026 10:24:55 GMT",
-      "snippet": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney has increased his control of Canada’s parliament after his Liberal party won two electoral districts in federal byelections, although a surprising loss in Montr",
+      "publishedAt": "Tue, 08 Dec 2026 16:52:36 GMT",
+      "snippet": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney ’s Liberal government has increased its parliamentary majority after a series of byelections in Canada but also lost a previously safe district that progressive",
       "tier": 2
     },
     {
@@ -672,6 +672,22 @@
     },
     {
       "source": "Guardian World",
+      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+      "publishedAt": "Tue, 08 Dec 2026 20:05:39 GMT",
+      "snippet": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured N",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
+      "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
+      "link": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
+      "publishedAt": "Tue, 08 Dec 2026 15:27:35 GMT",
+      "snippet": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake’ Audi has been plunged into a battle with staff unions after announcing it wants to cut 12,500 jobs as part of 100,000 reductions being made by Volkswagen as it attempts ",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
       "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
       "link": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
       "publishedAt": "Tue, 08 Dec 2026 04:47:01 GMT",
@@ -696,18 +712,26 @@
     },
     {
       "source": "Guardian World",
-      "title": "Australia lags behind Asian trading partners in electrification, report finds",
-      "link": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
-      "publishedAt": "Sun, 06 Dec 2026 14:01:00 GMT",
-      "snippet": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports are ",
+      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "link": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+      "publishedAt": "Tue, 08 Dec 2026 21:58:33 GMT",
+      "snippet": "Home delivery and direct-to-boot shopping services suspended as grocer giant ‘rapidly’ investigates hack and website remains down Get our breaking news email , free app or daily news podcast Woolworths’ website and apps remain offline and customers are being refunded for their on",
       "tier": 2
     },
     {
       "source": "Guardian World",
-      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-      "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-      "publishedAt": "Sat, 05 Dec 2026 13:01:34 GMT",
-      "snippet": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-",
+      "title": "‘Renting is impossible’: Australian retirees feel the squeeze as super lags behind rent hikes",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
+      "publishedAt": "Tue, 08 Dec 2026 14:07:36 GMT",
+      "snippet": "Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls Get our breaking news email , free app or daily news podcast As a single mum with two kids, doing casual teaching for most of her career, Sharon ",
+      "tier": 2
+    },
+    {
+      "source": "Guardian World",
+      "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
+      "link": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
+      "publishedAt": "Tue, 08 Dec 2026 13:01:39 GMT",
+      "snippet": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email , free app or daily news podcast Heavy menstrual bleeding was the primary reason for almost 35,000 hosp",
       "tier": 2
     },
     {
@@ -720,34 +744,10 @@
     },
     {
       "source": "Guardian World",
-      "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-      "publishedAt": "Tue, 08 Dec 2026 09:26:48 GMT",
-      "snippet": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullo",
-      "tier": 2
-    },
-    {
-      "source": "Guardian World",
-      "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
-      "link": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-      "publishedAt": "Tue, 08 Dec 2026 08:38:37 GMT",
-      "snippet": "Potential breach affecting Australia and New Zealand prompts Woolworths to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the second cyber-attack on th",
-      "tier": 2
-    },
-    {
-      "source": "Guardian World",
-      "title": "WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
-      "publishedAt": "Tue, 08 Dec 2026 08:05:41 GMT",
-      "snippet": "Beloved 36-metre jarrah tree may need to be felled if experts deem structural damage from chainsaw attack too extensive Get our breaking news email , free app or daily news podcast The life of the vandalised 500-year-old King Jarrah remains hanging in the balance as structural en",
-      "tier": 2
-    },
-    {
-      "source": "Guardian World",
-      "title": "Visits to BoM website halve since contentious redesign that cost $96.5m",
-      "link": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
-      "publishedAt": "Tue, 08 Dec 2026 07:44:51 GMT",
-      "snippet": "Drop reflects people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Visits to the Bureau of Meteorology’s website h",
+      "title": "Pigeon hair, rust and beans: Pinterest predictions suggest no end to cost-of-living crisis in 2027",
+      "link": "https://www.theguardian.com/media/2026/dec/08/pigeon-hair-rust-and-beans-pinterest-predicts-2027-trends",
+      "publishedAt": "Tue, 08 Dec 2026 11:00:48 GMT",
+      "snippet": "Pinterest data also highlights thriving ‘bird subculture’ on social media platform, and that users are seeking ‘interconnectivity’ in offline interactions Household financial pressures may be manifesting in people’s mood boards, based on trends forecast in the social image-sharin",
       "tier": 2
     }
   ]
